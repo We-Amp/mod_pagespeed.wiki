@@ -6,6 +6,7 @@ Issues that still need to be fixed:
 
 Fixed issues that need cherry-picking:
 * [#1050](https://github.com/pagespeed/mod_pagespeed/issues/1050) empty resources
-* [#1060](https://github.com/pagespeed/mod_pagespeed/issues/1060) suprioius warning)
+* [#1060](https://github.com/pagespeed/mod_pagespeed/issues/1060) spurious warning
+* [#1043](https://github.com/pagespeed/mod_pagespeed/issues/1043) source maps and javascript
 
 Still need examining: all nginx issues, apache issues before 1060
