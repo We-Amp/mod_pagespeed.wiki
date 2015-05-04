@@ -1,0 +1,5 @@
+Below are features we want to have in PageSpeed, but haven't gotten to yet.  If you're interested in getting started contributing to PageSpeed, here are good places to start:
+
+* Add [SRI](http://www.w3.org/TR/SRI/) support [https://github.com/pagespeed/ngx_pagespeed/issues/961](#961).  When PageSpeed puts resources on a CDN, put a hash in the html so the CDN can't modify the file.
+
+* 
