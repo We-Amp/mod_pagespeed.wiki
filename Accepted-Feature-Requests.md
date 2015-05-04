@@ -5,4 +5,4 @@ Below are features we want to have in PageSpeed, but haven't gotten to yet.  If 
 * Add support for [Redis](http://redis.io/) as a caching backend, similar to  the existing memcached 
 support. [#777](https://github.com/pagespeed/ngx_pagespeed/issues/777)
 
-* Add FreeBSD support [#1073](https://github.com/pagespeed/mod_pagespeed/issues/1073)
+* Add FreeBSD support [#1073](https://github.com/pagespeed/mod_pagespeed/issues/1073) and OSX support [#612](https://github.com/pagespeed/mod_pagespeed/issues/612)
