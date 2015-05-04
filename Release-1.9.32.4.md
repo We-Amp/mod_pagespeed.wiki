@@ -11,4 +11,4 @@ Fixed issues that need cherry-picking:
 * [#1043](https://github.com/pagespeed/mod_pagespeed/issues/1043) source maps and javascript
 * [#1040](https://github.com/pagespeed/mod_pagespeed/issues/1040) inline google font css
 
-Still need examining: all nginx issues, apache issues before 1040
+Still need examining: all nginx issues, apache issues before 1037
