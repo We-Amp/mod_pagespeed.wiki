@@ -3,6 +3,7 @@ Issues that still need to be fixed:
 * [#1048](https://github.com/pagespeed/mod_pagespeed/issues/1048) waiting for completion
 * [#1070](https://github.com/pagespeed/mod_pagespeed/issues/1070) blacklist opera mini for lazyload images
 * [#1044](https://github.com/pagespeed/mod_pagespeed/issues/1044) resource corruption
+* [#1039](https://github.com/pagespeed/mod_pagespeed/issues/1039) leaked rewrite drivers on destruction
 
 Fixed issues that need cherry-picking:
 * [#1050](https://github.com/pagespeed/mod_pagespeed/issues/1050) empty resources
