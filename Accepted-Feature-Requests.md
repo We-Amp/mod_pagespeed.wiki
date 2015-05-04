@@ -1,5 +1,8 @@
 Below are features we want to have in PageSpeed, but haven't gotten to yet.  If you're interested in getting started contributing to PageSpeed, here are good places to start:
 
-* Add [SRI](http://www.w3.org/TR/SRI/) support [#961](https://github.com/pagespeed/ngx_pagespeed/issues/961).  When PageSpeed puts resources on a CDN, put a hash in the html so the CDN can't modify the file.
+* Add [SRI](http://www.w3.org/TR/SRI/) support. When PageSpeed puts resources on a CDN, put a hash in the html so the CDN can't modify the file. https://github.com/pagespeed/ngx_pagespeed/issues/961
 
-* Add support for [Redis](http://redis.io/) as a caching backend, similar to  the existing memcached support. [#777](https://github.com/pagespeed/ngx_pagespeed/issues/777)
+* Add support for [Redis](http://redis.io/) as a caching backend, similar to  the existing memcached 
+support. https://github.com/pagespeed/ngx_pagespeed/issues/777
+
+* Add FreeBSD support https://github.com/pagespeed/mod_pagespeed/issues/1073
