@@ -8,5 +8,6 @@ Fixed issues that need cherry-picking:
 * [#1050](https://github.com/pagespeed/mod_pagespeed/issues/1050) empty resources
 * [#1060](https://github.com/pagespeed/mod_pagespeed/issues/1060) spurious warning
 * [#1043](https://github.com/pagespeed/mod_pagespeed/issues/1043) source maps and javascript
+* [#1040](https://github.com/pagespeed/mod_pagespeed/issues/1040) inline google font css
 
-Still need examining: all nginx issues, apache issues before 1060
+Still need examining: all nginx issues, apache issues before 1040
