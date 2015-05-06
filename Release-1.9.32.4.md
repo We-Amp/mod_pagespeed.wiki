@@ -11,5 +11,4 @@ Fixed issues that need cherry-picking:
 * [#1043](https://github.com/pagespeed/mod_pagespeed/issues/1043) source maps and javascript
 * [#1040](https://github.com/pagespeed/mod_pagespeed/issues/1040) inline google font css
 * [#913](https://github.com/pagespeed/ngx_pagespeed/issues/913) nginx date issue on 32 bit
-
-Still need examining: all nginx issues before 913
+* [#956](https://github.com/pagespeed/ngx_pagespeed/issues/956) `pagespeed off` requiring `FileCachePath`
