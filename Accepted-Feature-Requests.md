@@ -8,3 +8,5 @@ support. [#777](https://github.com/pagespeed/ngx_pagespeed/issues/777)
 * Add FreeBSD support [#1073](https://github.com/pagespeed/mod_pagespeed/issues/1073) and OSX support [#612](https://github.com/pagespeed/mod_pagespeed/issues/612)
 
 * Handle redirects in resource fetching [#262](https://github.com/pagespeed/mod_pagespeed/issues/262)
+
+* Support configurable TTL for IPRO resources instead of always counting down from 10min. [#928](https://github.com/pagespeed/ngx_pagespeed/issues/928)
