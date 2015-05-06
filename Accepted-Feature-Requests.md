@@ -6,3 +6,5 @@ Below are features we want to have in PageSpeed, but haven't gotten to yet.  If 
 support. [#777](https://github.com/pagespeed/ngx_pagespeed/issues/777)
 
 * Add FreeBSD support [#1073](https://github.com/pagespeed/mod_pagespeed/issues/1073) and OSX support [#612](https://github.com/pagespeed/mod_pagespeed/issues/612)
+
+* Handle redirects [#262](https://github.com/pagespeed/mod_pagespeed/issues/262)
