@@ -7,10 +7,10 @@ Issues that still need to be fixed:
 
 Fixed issues that need cherry-picking:
 * [#1050](https://github.com/pagespeed/mod_pagespeed/issues/1050) empty resources
-* [#1060](https://github.com/pagespeed/mod_pagespeed/issues/1060) spurious warning
 * [#1043](https://github.com/pagespeed/mod_pagespeed/issues/1043) source maps and javascript
 * [#1040](https://github.com/pagespeed/mod_pagespeed/issues/1040) inline google font css
 
 In master(ngx) or branch 32(apache):
 * [#913](https://github.com/pagespeed/ngx_pagespeed/issues/913) nginx date issue on 32 bit 
 * [#956](https://github.com/pagespeed/ngx_pagespeed/issues/956) `pagespeed off` requiring `FileCachePath` 
+* [#1060](https://github.com/pagespeed/mod_pagespeed/issues/1060) spurious warning
