@@ -12,5 +12,5 @@ Fixed issues that need cherry-picking:
 * [#1040](https://github.com/pagespeed/mod_pagespeed/issues/1040) inline google font css
 
 In master(ngx) or branch 32(apache):
-* [#913](https://github.com/pagespeed/ngx_pagespeed/issues/913) nginx date issue on 32 bit 7355f2e2079aa04546e74aa78c9c6faa20c72c92
-* [#956](https://github.com/pagespeed/ngx_pagespeed/issues/956) `pagespeed off` requiring `FileCachePath` b4a2ed85d8187097b42e9b0cd820ee3cb389693a
+* [#913](https://github.com/pagespeed/ngx_pagespeed/issues/913) nginx date issue on 32 bit 
+* [#956](https://github.com/pagespeed/ngx_pagespeed/issues/956) `pagespeed off` requiring `FileCachePath` 
