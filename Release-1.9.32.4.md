@@ -1,7 +1,6 @@
 Issues that still need to be fixed:
 * [#1068](https://github.com/pagespeed/mod_pagespeed/issues/1068) css import flattening
 * [#1048](https://github.com/pagespeed/mod_pagespeed/issues/1048) waiting for completion
-* [#1070](https://github.com/pagespeed/mod_pagespeed/issues/1070) blacklist opera mini for lazyload images
 * [#1044](https://github.com/pagespeed/mod_pagespeed/issues/1044) resource corruption
 * [#1039](https://github.com/pagespeed/mod_pagespeed/issues/1039) leaked rewrite drivers on destruction
 
@@ -15,5 +14,6 @@ In master(ngx) or branch 32(apache):
 * [#1060](https://github.com/pagespeed/mod_pagespeed/issues/1060) spurious warning
 * [#1043](https://github.com/pagespeed/mod_pagespeed/issues/1043) source maps and javascript
 * [#1040](https://github.com/pagespeed/mod_pagespeed/issues/1040) inline google font css
+* [#1070](https://github.com/pagespeed/mod_pagespeed/issues/1070) blacklist opera mini for lazyload images
 
 
