@@ -6,7 +6,6 @@ Issues that still need to be fixed:
 
 Fixed issues that need cherry-picking:
 * [#1050](https://github.com/pagespeed/mod_pagespeed/issues/1050) empty resources
-* [#965] (https://github.com/pagespeed/ngx_pagespeed/issues/965)  PageSpeed silently crashing returning partial web pages
 
 In master(ngx) or branch 32(apache):
 * [#913](https://github.com/pagespeed/ngx_pagespeed/issues/913) nginx date issue on 32 bit 
@@ -15,5 +14,6 @@ In master(ngx) or branch 32(apache):
 * [#1043](https://github.com/pagespeed/mod_pagespeed/issues/1043) source maps and javascript
 * [#1040](https://github.com/pagespeed/mod_pagespeed/issues/1040) inline google font css
 * [#1070](https://github.com/pagespeed/mod_pagespeed/issues/1070) blacklist opera mini for lazyload images
+* [#965] (https://github.com/pagespeed/ngx_pagespeed/issues/965)  PageSpeed silently crashing returning partial web pages
 
 
