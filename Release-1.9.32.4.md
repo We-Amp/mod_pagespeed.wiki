@@ -6,7 +6,6 @@ Issues that still need to be fixed:
 
 Fixed issues that need cherry-picking:
 * [#1078](https://github.com/pagespeed/mod_pagespeed/issues/1078) dcheck-fail on bad images
-* [#1081](https://github.com/pagespeed/mod_pagespeed/issues/1081) bad ipro caching of incomplete responses
 
 In master(ngx) or branch 32(apache):
 * [#913](https://github.com/pagespeed/ngx_pagespeed/issues/913) nginx date issue on 32 bit 
@@ -17,6 +16,8 @@ In master(ngx) or branch 32(apache):
 * [#1070](https://github.com/pagespeed/mod_pagespeed/issues/1070) blacklist opera mini for lazyload images
 * [#965] (https://github.com/pagespeed/ngx_pagespeed/issues/965)  PageSpeed silently crashing returning partial web pages
 * [#1050](https://github.com/pagespeed/mod_pagespeed/issues/1050) empty resources
+* [#1081](https://github.com/pagespeed/mod_pagespeed/issues/1081) bad ipro caching of incomplete responses
+
 
 
 
