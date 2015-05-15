@@ -5,7 +5,6 @@ Issues that still need to be fixed:
 * [#1039](https://github.com/pagespeed/mod_pagespeed/issues/1039) leaked rewrite drivers on destruction
 
 Fixed issues that need cherry-picking:
-* [#1078](https://github.com/pagespeed/mod_pagespeed/issues/1078) dcheck-fail on bad images
 
 In master(ngx) or branch 32(apache):
 * [#913](https://github.com/pagespeed/ngx_pagespeed/issues/913) nginx date issue on 32 bit 
@@ -17,6 +16,7 @@ In master(ngx) or branch 32(apache):
 * [#965] (https://github.com/pagespeed/ngx_pagespeed/issues/965)  PageSpeed silently crashing returning partial web pages
 * [#1050](https://github.com/pagespeed/mod_pagespeed/issues/1050) empty resources
 * [#1081](https://github.com/pagespeed/mod_pagespeed/issues/1081) bad ipro caching of incomplete responses
+* [#1078](https://github.com/pagespeed/mod_pagespeed/issues/1078) dcheck-fail on bad images
 
 
 
