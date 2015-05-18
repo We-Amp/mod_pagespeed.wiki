@@ -2,7 +2,6 @@ Issues that still need to be fixed:
 * [#1068](https://github.com/pagespeed/mod_pagespeed/issues/1068) css import flattening
 * [#1048](https://github.com/pagespeed/mod_pagespeed/issues/1048) waiting for completion
 * [#1044](https://github.com/pagespeed/mod_pagespeed/issues/1044) resource corruption
-* [#1039](https://github.com/pagespeed/mod_pagespeed/issues/1039) leaked rewrite drivers on destruction
 
 Fixed issues that need cherry-picking:
 
@@ -17,7 +16,4 @@ In master(ngx) or branch 32(apache):
 * [#1050](https://github.com/pagespeed/mod_pagespeed/issues/1050) empty resources & followup cl 6c78f97f5ac569ea16cf936eda33abeeb5010a06
 * [#1081](https://github.com/pagespeed/mod_pagespeed/issues/1081) bad ipro caching of incomplete responses
 * [#1078](https://github.com/pagespeed/mod_pagespeed/issues/1078) dcheck-fail on bad images
-
-
-
-
+* [#1039](https://github.com/pagespeed/mod_pagespeed/issues/1039) leaked rewrite drivers on destruction
