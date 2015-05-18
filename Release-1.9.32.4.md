@@ -14,7 +14,7 @@ In master(ngx) or branch 32(apache):
 * [#1040](https://github.com/pagespeed/mod_pagespeed/issues/1040) inline google font css
 * [#1070](https://github.com/pagespeed/mod_pagespeed/issues/1070) blacklist opera mini for lazyload images
 * [#965] (https://github.com/pagespeed/ngx_pagespeed/issues/965)  PageSpeed silently crashing returning partial web pages
-* [#1050](https://github.com/pagespeed/mod_pagespeed/issues/1050) empty resources & folloup cl 6c78f97f5ac569ea16cf936eda33abeeb5010a06
+* [#1050](https://github.com/pagespeed/mod_pagespeed/issues/1050) empty resources & followup cl 6c78f97f5ac569ea16cf936eda33abeeb5010a06
 * [#1081](https://github.com/pagespeed/mod_pagespeed/issues/1081) bad ipro caching of incomplete responses
 * [#1078](https://github.com/pagespeed/mod_pagespeed/issues/1078) dcheck-fail on bad images
 
