@@ -2,6 +2,7 @@ Issues that still need to be fixed:
 * [#1068](https://github.com/pagespeed/mod_pagespeed/issues/1068) css import flattening
 * [#1048](https://github.com/pagespeed/mod_pagespeed/issues/1048) waiting for completion
 * [#1044](https://github.com/pagespeed/mod_pagespeed/issues/1044) resource corruption
+* [#1087](https://github.com/pagespeed/mod_pagespeed/issues/1087) critical images js
 
 Fixed issues that need cherry-picking:
 
