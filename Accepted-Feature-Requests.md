@@ -12,3 +12,5 @@ support. [#777](https://github.com/pagespeed/ngx_pagespeed/issues/777)
 * Support configurable TTL for IPRO resources instead of always counting down from 10min. [#928](https://github.com/pagespeed/ngx_pagespeed/issues/928)
 
 * Gzip resources in our HTTP cache; unzip them for clients that don't support gzip.
+
+* Allow `data-pagespeed_no_defer` in place of `pagespeed_no_defer`. [#991](https://github.com/pagespeed/ngx_pagespeed/issues/991).
