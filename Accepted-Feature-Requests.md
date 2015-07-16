@@ -14,3 +14,5 @@ support. [#777](https://github.com/pagespeed/ngx_pagespeed/issues/777)
 * Gzip resources in our HTTP cache; unzip them for clients that don't support gzip.
 
 * Allow `data-pagespeed_no_defer` in place of `pagespeed_no_defer`. [#991](https://github.com/pagespeed/ngx_pagespeed/issues/991).
+
+* Convert WOFF to WOFF2 for supporting browsers.  WOFF2 has a font-specific compression algorithm that makes for much smaller font files.
