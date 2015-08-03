@@ -1,0 +1,5 @@
+| Issue        | Commit           | Author  |
+| ------------- |:-------------:| -----:|
+| Fix Race in apache fetch      | c5e438b67f545155d4bf36e375ee463509880015 | jefftk |
+| use pkg-config openssl instead of libssl      | e3cc84e4465640878e576914384683713d814638      |  crowell |
+| log slow file operations | 95f7b1d4556777350316417c23c84e9bcdda7347      |   jmarantz |
