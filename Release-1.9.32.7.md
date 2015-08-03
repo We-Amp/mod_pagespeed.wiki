@@ -1,3 +1,4 @@
+# Fixed Issues:
 | Issue        | Commit           | Author  |
 | ------------- |:-------------:| -----:|
 | Fix Race in apache fetch      | c5e438b67f545155d4bf36e375ee463509880015 | jefftk |
