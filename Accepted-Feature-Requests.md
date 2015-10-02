@@ -13,7 +13,10 @@ support. [#777](https://github.com/pagespeed/ngx_pagespeed/issues/777)
 
 * Gzip resources in our HTTP cache; unzip them for clients that don't support gzip.
   * crowell has looked into this some
+  * Support Brotli [#1148](https://github.com/pagespeed/mod_pagespeed/issues/1148)
 
 * Convert WOFF to WOFF2 for supporting browsers.  WOFF2 has a font-specific compression algorithm that makes for much smaller font files.
 
 * Allow people to set headers on pagespeed-optimized resources [#1005](https://github.com/pagespeed/ngx_pagespeed/issues/1005)
+
+* Find out when we're breaking things by changing urls.  Make the server check for corrupt .pagespeed. urls, look at the referrer, and turn off renaming appropriately.
