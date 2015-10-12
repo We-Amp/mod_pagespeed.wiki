@@ -20,3 +20,5 @@ support. [#777](https://github.com/pagespeed/ngx_pagespeed/issues/777)
 * Allow people to set headers on pagespeed-optimized resources [#1005](https://github.com/pagespeed/ngx_pagespeed/issues/1005)
 
 * Find out when we're breaking things by changing urls.  Make the server check for corrupt .pagespeed. urls, look at the referrer, and turn off renaming appropriately.
+
+* Allow people to turn on combining etc for resources with ids.  Maybe with an id regexp, that could be * or something more restrictive?
