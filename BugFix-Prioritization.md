@@ -4,5 +4,6 @@ Incomplete list of bugs that are ready to be worked on, roughly in descending or
 * don't allow newlines when converting meta tags [#1083](https://github.com/pagespeed/mod_pagespeed/issues/1083)
 * We break handlebars (in-browser templating system) when close tags are attributes [#1041](https://github.com/pagespeed/mod_pagespeed/issues/1041)
 * ngx_pagespeed should work with the brotli module (currently optimizations are disabled) [#1021](https://github.com/pagespeed/ngx_pagespeed/issues/1021)
+* ngx_pagespeed doesn't allow purging if off at the top level but on in a vhost [#1077](https://github.com/pagespeed/mod_pagespeed/issues/1077)
 * Don't accumulate waveforms if no one is looking at them [#1127](https://github.com/pagespeed/mod_pagespeed/issues/1127)
 * don't build boringssl if we're linking against system libraries (currently doing wasteful work) [#1139](https://github.com/pagespeed/mod_pagespeed/issues/1139)
