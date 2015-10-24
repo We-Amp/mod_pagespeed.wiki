@@ -5,6 +5,7 @@ Incomplete list of bugs that are ready to be worked on, roughly in descending or
 * strip `Alternate-Protocol` and any other hop-by-hop headers in MapProxyDomain [#1090](https://github.com/pagespeed/mod_pagespeed/issues/1090)
 * We break handlebars (in-browser templating system) when close tags are attributes [#1041](https://github.com/pagespeed/mod_pagespeed/issues/1041)
 * ngx_pagespeed should work with the brotli module (currently optimizations are disabled) [#1021](https://github.com/pagespeed/ngx_pagespeed/issues/1021)
+* keep defer_js from double-fetching [#1054](https://github.com/pagespeed/mod_pagespeed/issues/1054)
 * ngx_pagespeed doesn't allow purging if off at the top level but on in a vhost [#1077](https://github.com/pagespeed/mod_pagespeed/issues/1077)
 * Don't accumulate waveforms if no one is looking at them [#1127](https://github.com/pagespeed/mod_pagespeed/issues/1127)
 * MapProxyDomain doesn't apply to insert_ga [#1099](https://github.com/pagespeed/mod_pagespeed/issues/1099)
