@@ -1,5 +1,6 @@
 Incomplete list of bugs that are ready to be worked on, roughly in descending order of priority.
 
+* strip subresource hints [#973](https://github.com/pagespeed/mod_pagespeed/issues/973)
 * ngx_pagespeed should accept non .pagespeed. MapProxyDomain requests [#1015](https://github.com/pagespeed/ngx_pagespeed/issues/1015)
 * don't allow newlines when converting meta tags [#1083](https://github.com/pagespeed/mod_pagespeed/issues/1083)
 * strip `Alternate-Protocol` and any other hop-by-hop headers in MapProxyDomain [#1090](https://github.com/pagespeed/mod_pagespeed/issues/1090)
@@ -15,4 +16,4 @@ Incomplete list of bugs that are ready to be worked on, roughly in descending or
 * don't build boringssl if we're linking against system libraries (currently doing wasteful work) [#1139](https://github.com/pagespeed/mod_pagespeed/issues/1139)
 * notice incomplete fetches with serf [#1046](https://github.com/pagespeed/mod_pagespeed/issues/1046)
 
-Continue categorizing from:
+Continue categorizing from: 972
