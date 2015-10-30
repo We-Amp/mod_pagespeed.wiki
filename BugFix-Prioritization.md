@@ -1,5 +1,6 @@
 Incomplete list of bugs that are ready to be worked on, roughly in descending order of priority.
 
+* add newlines between combined css files [#1165](https://github.com/pagespeed/mod_pagespeed/issues/1165)
 * strip subresource hints [#973](https://github.com/pagespeed/mod_pagespeed/issues/973)
 * ngx_pagespeed should accept non .pagespeed. MapProxyDomain requests [#1015](https://github.com/pagespeed/ngx_pagespeed/issues/1015)
 * don't allow newlines when converting meta tags [#1083](https://github.com/pagespeed/mod_pagespeed/issues/1083)
