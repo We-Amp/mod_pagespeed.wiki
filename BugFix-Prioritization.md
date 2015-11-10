@@ -11,6 +11,7 @@ Incomplete list of bugs that are ready to be worked on, roughly in descending or
 * dedup_inlined_images fails if you switch away from the page mid-load [#1002](https://github.com/pagespeed/mod_pagespeed/issues/1002)
 * ngx_pagespeed should work with the brotli module (currently optimizations are disabled) [#1021](https://github.com/pagespeed/ngx_pagespeed/issues/1021)
 * keep defer_js from double-fetching [#1054](https://github.com/pagespeed/mod_pagespeed/issues/1054)
+* Support Apache's [environment variables](https://httpd.apache.org/docs/2.2/env.html) [#1179](https://github.com/pagespeed/mod_pagespeed/issues/1179)
 * ngx_pagespeed doesn't allow purging if off at the top level but on in a vhost [#1077](https://github.com/pagespeed/mod_pagespeed/issues/1077)
 * Don't inline favicon images [#1022](https://github.com/pagespeed/mod_pagespeed/issues/1022)
 * Don't accumulate waveforms if no one is looking at them [#1127](https://github.com/pagespeed/mod_pagespeed/issues/1127)
