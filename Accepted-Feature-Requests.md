@@ -13,8 +13,8 @@ support. [#777](https://github.com/pagespeed/ngx_pagespeed/issues/777)
 
 * Support configurable TTL for IPRO resources instead of always counting down from 10min. [#928](https://github.com/pagespeed/ngx_pagespeed/issues/928)
 
-* Gzip resources in our HTTP cache; unzip them for clients that don't support gzip.
-  * crowell has looked into this some
+* ~~Gzip resources in our HTTP cache; unzip them for clients that don't support gzip.~~
+  * ~~crowell has looked into this some~~ https://github.com/pagespeed/mod_pagespeed/commit/1e516f5a38cf43b07b20a511ca8aa8ce34275a1f
   * Support Brotli [#1148](https://github.com/pagespeed/mod_pagespeed/issues/1148)
 
 * Convert WOFF to WOFF2 for supporting browsers.  WOFF2 has a font-specific compression algorithm that makes for much smaller font files.
