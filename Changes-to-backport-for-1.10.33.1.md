@@ -1,0 +1,1 @@
+- Exclude Firefox from WebP lossy support list [41871f9e0ac97a177dd188b40c8e48c991e4f575](https://github.com/pagespeed/mod_pagespeed/commit/41871f9e0ac97a177dd188b40c8e48c991e4f575)
