@@ -1,2 +1,2 @@
 - Exclude Firefox from WebP lossy support list [41871f9e0ac97a177dd188b40c8e48c991e4f575](https://github.com/pagespeed/mod_pagespeed/commit/41871f9e0ac97a177dd188b40c8e48c991e4f575)
-- ~~Sync BoringSSL [d102521b770b5298422bb99dcd9b97f99a980497](https://github.com/pagespeed/mod_pagespeed/commit/d102521b770b5298422bb99dcd9b97f99a980497) (needs to be in master first).~~
+- Sync BoringSSL [fcfda77089e0aba4d6399f23925658985cb4899d](https://github.com/pagespeed/mod_pagespeed/commit/fcfda77089e0aba4d6399f23925658985cb4899d)
