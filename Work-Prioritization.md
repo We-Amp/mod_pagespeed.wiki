@@ -9,6 +9,7 @@ Issues that are ready to be worked on, in descending order of priority.
 * strip `Alternate-Protocol` and any other hop-by-hop headers in MapProxyDomain [#1090](https://github.com/pagespeed/mod_pagespeed/issues/1090)
 * allow setting headers on PageSpeed resources for CORS support [#1005](https://github.com/pagespeed/ngx_pagespeed/issues/1005)
 * handle pages that set a content-security policy [#876](https://github.com/pagespeed/mod_pagespeed/issues/876)
+* Handle redirects in resource fetching [#262](https://github.com/pagespeed/mod_pagespeed/issues/262)
 * stop printing noise debug info in ngx_pagespeed [#895](https://github.com/pagespeed/ngx_pagespeed/issues/895)
 * invalidate metadata cache entry on reconstruction failure [#1145](https://github.com/pagespeed/mod_pagespeed/issues/1145)
 * automatically disable combining/sharding when running under http2 [#1166](https://github.com/pagespeed/mod_pagespeed/issues/1166)
@@ -19,10 +20,15 @@ Issues that are ready to be worked on, in descending order of priority.
 * ngx_pagespeed doesn't allow purging if off at the top level but on in a vhost [#1077](https://github.com/pagespeed/mod_pagespeed/issues/1077)
 * Don't inline favicon images [#1022](https://github.com/pagespeed/mod_pagespeed/issues/1022)
 * Don't accumulate waveforms if no one is looking at them [#1127](https://github.com/pagespeed/mod_pagespeed/issues/1127)
+* Add support for [Redis](http://redis.io/) as a caching backend, similar to  the existing memcached 
+support. [#777](https://github.com/pagespeed/ngx_pagespeed/issues/777) [intern project]
 * Respect configured forward proxies for fetching [#974](https://github.com/pagespeed/mod_pagespeed/issues/974)
 * MapProxyDomain doesn't apply to insert_ga [#1099](https://github.com/pagespeed/mod_pagespeed/issues/1099)
 * don't build boringssl if we're linking against system libraries (currently doing wasteful work) [#1139](https://github.com/pagespeed/mod_pagespeed/issues/1139)
 * notice incomplete fetches with serf [#1046](https://github.com/pagespeed/mod_pagespeed/issues/1046)
+* Insert subresource hints [#1158](https://github.com/pagespeed/mod_pagespeed/issues/1158)
+* Add [SRI](http://www.w3.org/TR/SRI/) support. When PageSpeed puts resources on a CDN, put a hash in the html so the CDN can't modify the file. [#961](https://github.com/pagespeed/ngx_pagespeed/issues/961)
+* Add FreeBSD support [#1073](https://github.com/pagespeed/mod_pagespeed/issues/1073) and OSX support [#612](https://github.com/pagespeed/mod_pagespeed/issues/612)
 * create pedantic5 filter to disable optimizations that are not technically allowed even in html5 [#1153](https://github.com/pagespeed/mod_pagespeed/issues/1153)
 
 This list is not complete; bugs earlier than #972 haven't been categorized.
