@@ -17,6 +17,7 @@ Issues that are ready to be worked on, in descending order of priority.
 * Send back a new image size beacon on orientation change [#1199](https://github.com/pagespeed/mod_pagespeed/issues/1199)
 * keep defer_js from double-fetching [#1054](https://github.com/pagespeed/mod_pagespeed/issues/1054)
 * Support Apache's [environment variables](https://httpd.apache.org/docs/2.2/env.html) [#1179](https://github.com/pagespeed/mod_pagespeed/issues/1179)
+* Support Brotli [#1148](https://github.com/pagespeed/mod_pagespeed/issues/1148)
 * ngx_pagespeed doesn't allow purging if off at the top level but on in a vhost [#1077](https://github.com/pagespeed/mod_pagespeed/issues/1077)
 * Don't inline favicon images [#1022](https://github.com/pagespeed/mod_pagespeed/issues/1022)
 * Don't accumulate waveforms if no one is looking at them [#1127](https://github.com/pagespeed/mod_pagespeed/issues/1127)
