@@ -1,4 +1,4 @@
-This list is maintained by jefftk.  If you have tasks you'd like to add, or you think something should move up or down on this list, write to jefftk@google.com or pagespeed-dev@googlegroups.com.
+_This list is maintained by jefftk.  If you have tasks you'd like to add, or you think something should move up or down on this list, write to jefftk@google.com or pagespeed-dev@googlegroups.com._
 
 ---
 
