@@ -1,4 +1,4 @@
-Incomplete list of bugs that are ready to be worked on, roughly in descending order of priority.
+Issues that are ready to be worked on, in descending order of priority.
 
 * strip subresource hints [#973](https://github.com/pagespeed/mod_pagespeed/issues/973)
 * don't allow newlines when converting meta tags [#1083](https://github.com/pagespeed/mod_pagespeed/issues/1083)
@@ -21,4 +21,4 @@ Incomplete list of bugs that are ready to be worked on, roughly in descending or
 * notice incomplete fetches with serf [#1046](https://github.com/pagespeed/mod_pagespeed/issues/1046)
 * create pedantic5 filter to disable optimizations that are not technically allowed even in html5 [#1153](https://github.com/pagespeed/mod_pagespeed/issues/1153)
 
-Continue categorizing from: 972
+This list is not complete; bugs earlier than #972 haven't been categorized.
