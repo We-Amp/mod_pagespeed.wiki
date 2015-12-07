@@ -1,3 +1,7 @@
+This list is maintained by jefftk.  If you have tasks you'd like to add, or you think something should move up or down on this list, write to jefftk@google.com or pagespeed-dev@googlegroups.com.
+
+---
+
 Issues that are ready to be worked on, in descending order of priority.
 
 * strip subresource hints [#973](https://github.com/pagespeed/mod_pagespeed/issues/973)
