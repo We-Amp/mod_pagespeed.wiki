@@ -20,6 +20,7 @@ Issues that are ready to be worked on, in descending order of priority.
 * Support Brotli [#1148](https://github.com/pagespeed/mod_pagespeed/issues/1148)
 * ngx_pagespeed doesn't allow purging if off at the top level but on in a vhost [#1077](https://github.com/pagespeed/mod_pagespeed/issues/1077)
 * Don't inline favicon images [#1022](https://github.com/pagespeed/mod_pagespeed/issues/1022)
+* Support non-ascii urls [#1023](https://github.com/pagespeed/ngx_pagespeed/issues/1023)
 * Don't accumulate waveforms if no one is looking at them [#1127](https://github.com/pagespeed/mod_pagespeed/issues/1127)
 * Add support for [Redis](http://redis.io/) as a caching backend, similar to  the existing memcached 
 support. [#777](https://github.com/pagespeed/ngx_pagespeed/issues/777) [intern project]
