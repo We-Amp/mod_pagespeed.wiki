@@ -35,5 +35,6 @@ support. [#777](https://github.com/pagespeed/ngx_pagespeed/issues/777) [intern p
 * Add [SRI](http://www.w3.org/TR/SRI/) support. When PageSpeed puts resources on a CDN, put a hash in the html so the CDN can't modify the file. [#961](https://github.com/pagespeed/ngx_pagespeed/issues/961)
 * Add FreeBSD support [#1073](https://github.com/pagespeed/mod_pagespeed/issues/1073) and OSX support [#612](https://github.com/pagespeed/mod_pagespeed/issues/612)
 * create pedantic5 filter to disable optimizations that are not technically allowed even in html5 [#1153](https://github.com/pagespeed/mod_pagespeed/issues/1153)
+* Don't emit type=text/javascript on script tags [#1207](https://github.com/pagespeed/mod_pagespeed/issues/1207)
 
 This list is not complete; bugs earlier than #972 haven't been categorized.
