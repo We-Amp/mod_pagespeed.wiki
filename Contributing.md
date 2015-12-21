@@ -2,6 +2,8 @@ Want to make code changes to PageSpeed?  Interested in how it works internally? 
 
 Most of the code is in the [mod_pagespeed](https://github.com/pagespeed/mod_pagespeed) repo, with nginx-specific code in the [ngx_pagespeed](https://github.com/pagespeed/ngx_pagespeed) repo.  For any code changes you'll need to build mod_pagespeed [from source](https://developers.google.com/speed/pagespeed/module/build_mod_pagespeed_from_source) and then if your change might touch nginx you'll need to follow [additional steps](https://github.com/pagespeed/ngx_pagespeed/wiki/Building-PSOL-From-Source).
 
+If you have something that's been bothering you, go ahead and try fixing it.  If you'd like to help out and are wondering what's urgent, either pick something from the top of our [priorities list](https://github.com/pagespeed/mod_pagespeed/wiki/Work-Prioritization) or post to [pagespeed-dev](https://groups.google.com/forum/#!forum/pagespeed-dev) and describe the sort of thing you'd like to work on.
+
 Make changes to your copy of the repo in a branch labeled `yourname-description` (ex: `jefftk-blocking-rewrite`).  As the upstream branch changes, `rebase` your branch off of it.  is means you'll have to force-push (`git push -f`) but that's safe to do on your own branches.  Just don't force-push to `master`.
 
 When writing code, follow the [Google C++ style guide](http://google-styleguide.googlecode.com/svn/trunk/cppguide.xml).  If this is your first change and that seems overwhelming, don't worry about it!  We can clean up style issues when we get to reviewing the change.  Run the tests as you go to make sure you haven't broken things, and in general if you change functionality you should add a test that fails when runs without your change.
