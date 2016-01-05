@@ -15,6 +15,7 @@ Issues that are ready to be worked on, in descending order of priority.
 * stop printing noise debug info in ngx_pagespeed [#895](https://github.com/pagespeed/ngx_pagespeed/issues/895)
 * invalidate metadata cache entry on reconstruction failure [#1145](https://github.com/pagespeed/mod_pagespeed/issues/1145)
 * automatically disable combining/sharding when running under http2 [#1166](https://github.com/pagespeed/mod_pagespeed/issues/1166)
+* stop emitting multiple vary-accept-encoding headers [#1064](https://github.com/pagespeed/ngx_pagespeed/issues/1064)
 * dedup_inlined_images fails if you switch away from the page mid-load [#1002](https://github.com/pagespeed/mod_pagespeed/issues/1002)
 * Send back a new image size beacon on orientation change [#1199](https://github.com/pagespeed/mod_pagespeed/issues/1199)
 * Apply extend_cache)images to svgs: [#1221](https://github.com/pagespeed/mod_pagespeed/issues/1221)
