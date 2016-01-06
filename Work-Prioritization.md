@@ -7,6 +7,7 @@ Issues that are ready to be worked on, in descending order of priority.
 * strip subresource hints [#973](https://github.com/pagespeed/mod_pagespeed/issues/973)
 * don't allow newlines when converting meta tags [#1083](https://github.com/pagespeed/mod_pagespeed/issues/1083)
 * strip `Alternate-Protocol` and any other hop-by-hop headers in MapProxyDomain [#1090](https://github.com/pagespeed/mod_pagespeed/issues/1090)
+* compose rel=canonical links [#1238](https://github.com/pagespeed/mod_pagespeed/issues/1238)
 * allow setting headers on PageSpeed resources for CORS support [#1005](https://github.com/pagespeed/ngx_pagespeed/issues/1005)
 * Support Brotli [#1148](https://github.com/pagespeed/mod_pagespeed/issues/1148)
 * shorten ttl on ipro resources before they're optimized [#1220](https://github.com/pagespeed/mod_pagespeed/issues/1220)
