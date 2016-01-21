@@ -1,6 +1,6 @@
 in the event that mod_pagespeed crashes, and you are inspecting the backtrace of a release build, the .so file is stripped, so not a lot of information is available.
 
-eg.)
+example backtrace
 ```
 (gdb) bt
 #0  0x00007f54cfd95625 in raise () from /lib64/libc.so.6
@@ -128,4 +128,4 @@ sym.net_instaweb::InstawebHandler::InstawebHandler + 436
 sym.net_instaweb::_anonymousnamespace_::instaweb_out_filter + 1012
 ```
 
-the output from radare2 seems a bit better than from addr2line.
+the output from `radare2` seems a bit better than from `addr2line`.
