@@ -113,7 +113,7 @@ base_address = 0x7f54c9e80000
 r2p = R2Pipe.new "./libmod_pagespeed.so"
 
 addresses.each{|address|
-  offset = address - base_address"
+  offset = address - base_address
   puts r2p.cmd "fd #{offset}"
 }
 ```
