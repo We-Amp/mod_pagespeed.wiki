@@ -48,12 +48,12 @@ if `/proc` is not mounted, then we can use `info sharedlibrary`. `info sharedlib
 
 ![info sharedlibrary](https://cloud.githubusercontent.com/assets/2405178/12456562/fe872070-bf65-11e5-9c4a-91635fb3f292.gif)
 
-```
+```bash
 $ readelf -S  ./libmod_pagespeed.so | grep .text
   [12] .text             PROGBITS         000000000007e980  0007e980
 ```
 
-```
+```bash
 $ rabin2 -S ./libmod_pagespeed.so | grep .text
 idx=11 vaddr=0x0007e980 paddr=0x0007e980 sz=4311238 vsz=4311238 perm=--r-x name=.text
 ```
