@@ -82,7 +82,7 @@ addresses = [0x00007f54c9fce073, 0x00007f54c9effb9a,
 base_address = 0x7f54c9e80000
 
 addresses.each{|address|
-  offset = "0x#{(address - base_address).to_s 16}"
+  offset = "0x#{(address - base_address).to_s 16}" # note must be hex
   exec = "addr2line -f -e ./libmod_pagespeed.so #{offset} --demangle"
   puts `#{exec}`
 }
@@ -113,7 +113,7 @@ base_address = 0x7f54c9e80000
 r2p = R2Pipe.new "./libmod_pagespeed.so"
 
 addresses.each{|address|
-  offset = "0x#{(address - base_address).to_s 16}"
+  offset = address - base_address"
   puts r2p.cmd "fd #{offset}"
 }
 ```
