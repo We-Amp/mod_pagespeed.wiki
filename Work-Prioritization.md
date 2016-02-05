@@ -4,6 +4,7 @@ _This list is maintained by jefftk.  If you have tasks you'd like to add, or you
 
 Issues that are ready to be worked on, in descending order of priority.
 
+* ship a precompiled module for nginx for use with load_module
 * strip subresource hints [#973](https://github.com/pagespeed/mod_pagespeed/issues/973)
 * don't allow newlines when converting meta tags [#1083](https://github.com/pagespeed/mod_pagespeed/issues/1083)
 * strip `Alternate-Protocol` and any other hop-by-hop headers in MapProxyDomain [#1090](https://github.com/pagespeed/mod_pagespeed/issues/1090)
