@@ -4,9 +4,6 @@ _This list is maintained by jefftk.  If you have tasks you'd like to add, or you
 
 Issues that are ready to be worked on, in descending order of priority.
 
-* ship a precompiled module for nginx for use with load_module
-* strip subresource hints [#973](https://github.com/pagespeed/mod_pagespeed/issues/973)
-* don't allow newlines when converting meta tags [#1083](https://github.com/pagespeed/mod_pagespeed/issues/1083)
 * strip `Alternate-Protocol` and any other hop-by-hop headers in MapProxyDomain [#1090](https://github.com/pagespeed/mod_pagespeed/issues/1090)
 * compose rel=canonical links [#1238](https://github.com/pagespeed/mod_pagespeed/issues/1238)
 * allow setting headers on PageSpeed resources for CORS support [#1005](https://github.com/pagespeed/ngx_pagespeed/issues/1005)
@@ -15,7 +12,6 @@ Issues that are ready to be worked on, in descending order of priority.
 * shorten ttl on ipro resources before they're optimized [#1220](https://github.com/pagespeed/mod_pagespeed/issues/1220)
 * handle pages that set a content-security policy [#876](https://github.com/pagespeed/mod_pagespeed/issues/876)
 * Handle redirects in resource fetching [#262](https://github.com/pagespeed/mod_pagespeed/issues/262)
-* stop printing noise debug info in ngx_pagespeed [#895](https://github.com/pagespeed/ngx_pagespeed/issues/895)
 * invalidate metadata cache entry on reconstruction failure [#1145](https://github.com/pagespeed/mod_pagespeed/issues/1145)
 * automatically disable combining/sharding when running under http2 [#1166](https://github.com/pagespeed/mod_pagespeed/issues/1166)
 * stop emitting multiple vary-accept-encoding headers [#1064](https://github.com/pagespeed/ngx_pagespeed/issues/1064)
