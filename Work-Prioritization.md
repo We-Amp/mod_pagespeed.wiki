@@ -5,7 +5,6 @@ _This list is maintained by jefftk.  If you have tasks you'd like to add, or you
 Issues that are ready to be worked on, in descending order of priority.
 
 * strip `Alternate-Protocol` and any other hop-by-hop headers in MapProxyDomain [#1090](https://github.com/pagespeed/mod_pagespeed/issues/1090)
-* compose rel=canonical links [#1238](https://github.com/pagespeed/mod_pagespeed/issues/1238)
 * allow setting headers on PageSpeed resources for CORS support [#1005](https://github.com/pagespeed/ngx_pagespeed/issues/1005)
 * Optimize existing `srcset`s [#1274](https://github.com/pagespeed/mod_pagespeed/issues/1274)
 * Support Brotli [#1148](https://github.com/pagespeed/mod_pagespeed/issues/1148)
