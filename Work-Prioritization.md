@@ -5,7 +5,7 @@ _This list is maintained by jefftk.  If you have tasks you'd like to add, or you
 Issues that are ready to be worked on, in descending order of priority.
 
 * strip `Alternate-Protocol` and any other hop-by-hop headers in MapProxyDomain [#1090](https://github.com/pagespeed/mod_pagespeed/issues/1090) [in review: [#1195](https://github.com/pagespeed/mod_pagespeed/pull/1195)]
-* Optimize existing `srcset`s [#1274](https://github.com/pagespeed/mod_pagespeed/issues/1274)
+* Optimize existing `srcset`s [#1274](https://github.com/pagespeed/mod_pagespeed/issues/1274) [in progress: morlovich]
 * Support Brotli [#1148](https://github.com/pagespeed/mod_pagespeed/issues/1148)
 * shorten ttl on ipro resources before they're optimized [#1220](https://github.com/pagespeed/mod_pagespeed/issues/1220)
 * handle pages that set a content-security policy [#876](https://github.com/pagespeed/mod_pagespeed/issues/876)
