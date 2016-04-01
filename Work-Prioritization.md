@@ -6,7 +6,6 @@ Issues that are ready to be worked on, in descending order of priority.
 
 * strip `Alternate-Protocol` and any other hop-by-hop headers in MapProxyDomain [#1090](https://github.com/pagespeed/mod_pagespeed/issues/1090) [in review: [#1195](https://github.com/pagespeed/mod_pagespeed/pull/1195)]
 * Optimize existing `srcset`s [#1274](https://github.com/pagespeed/mod_pagespeed/issues/1274) [in progress: morlovich]
-* Support Brotli [#1148](https://github.com/pagespeed/mod_pagespeed/issues/1148)
 * shorten ttl on ipro resources before they're optimized [#1220](https://github.com/pagespeed/mod_pagespeed/issues/1220)
 * handle pages that set a content-security policy [#876](https://github.com/pagespeed/mod_pagespeed/issues/876)
 * Handle redirects in resource fetching [#262](https://github.com/pagespeed/mod_pagespeed/issues/262)
@@ -33,6 +32,7 @@ support. [#777](https://github.com/pagespeed/ngx_pagespeed/issues/777) [intern p
 * notice incomplete fetches with serf [#1046](https://github.com/pagespeed/mod_pagespeed/issues/1046)
 * Insert subresource hints [#1158](https://github.com/pagespeed/mod_pagespeed/issues/1158)
 * Convert WOFF to WOFF2 for supporting browsers.  WOFF2 has a font-specific compression algorithm that makes for much smaller font files.
+* Support Brotli [#1148](https://github.com/pagespeed/mod_pagespeed/issues/1148) [on hold until Brotli encoding gets more efficient]
 * optimize existing svg files [#1231](https://github.com/pagespeed/mod_pagespeed/issues/1231)
 * Add [SRI](http://www.w3.org/TR/SRI/) support. When PageSpeed puts resources on a CDN, put a hash in the html so the CDN can't modify the file. [#961](https://github.com/pagespeed/ngx_pagespeed/issues/961)
 * Add FreeBSD support [#1073](https://github.com/pagespeed/mod_pagespeed/issues/1073) and OSX support [#612](https://github.com/pagespeed/mod_pagespeed/issues/612)
