@@ -8,7 +8,7 @@ Issues that are ready to be worked on, in descending order of priority.
 * Optimize existing `srcset` headers [#1274](https://github.com/pagespeed/mod_pagespeed/issues/1274) [in progress: morlovich]
 * shorten ttl on ipro resources before they're optimized [#1220](https://github.com/pagespeed/mod_pagespeed/issues/1220) [jefftk has a draft]
 * handle pages that set a content-security policy [#876](https://github.com/pagespeed/mod_pagespeed/issues/876)
-* Handle redirects in resource fetching [#262](https://github.com/pagespeed/mod_pagespeed/issues/262)
+* Handle redirects in resource fetching [#262](https://github.com/pagespeed/mod_pagespeed/issues/262) [in progress: otto]
 * invalidate metadata cache entry on reconstruction failure [#1145](https://github.com/pagespeed/mod_pagespeed/issues/1145)
 * automatically disable combining/sharding when running under http2 [#1166](https://github.com/pagespeed/mod_pagespeed/issues/1166) [in progress: morlovich]
 * Support Brotli [#1148](https://github.com/pagespeed/mod_pagespeed/issues/1148)
