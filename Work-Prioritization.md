@@ -38,4 +38,4 @@ support. [#777](https://github.com/pagespeed/ngx_pagespeed/issues/777) [schedule
 * create pedantic5 filter to disable optimizations that are not technically allowed even in html5 [#1153](https://github.com/pagespeed/mod_pagespeed/issues/1153)
 * Don't emit type=text/javascript on script tags [#1207](https://github.com/pagespeed/mod_pagespeed/issues/1207)
 
-This list is not complete; bugs earlier than #972 haven't been categorized.
+This list is not complete; bugs earlier than #972 haven't been categorized unless they've come up as continuing issues.
