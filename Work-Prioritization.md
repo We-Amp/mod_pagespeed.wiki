@@ -10,11 +10,11 @@ Issues that are ready to be worked on, in descending order of priority.
 * handle pages that set a content-security policy [#876](https://github.com/pagespeed/mod_pagespeed/issues/876)
 * Handle redirects in resource fetching [#262](https://github.com/pagespeed/mod_pagespeed/issues/262)
 * invalidate metadata cache entry on reconstruction failure [#1145](https://github.com/pagespeed/mod_pagespeed/issues/1145)
-* automatically disable combining/sharding when running under http2 [#1166](https://github.com/pagespeed/mod_pagespeed/issues/1166)
-* stop emitting multiple vary-accept-encoding headers [#1064](https://github.com/pagespeed/ngx_pagespeed/issues/1064)
+* automatically disable combining/sharding when running under http2 [#1166](https://github.com/pagespeed/mod_pagespeed/issues/1166) [in progress: morlovich]
+* Support Brotli [#1148](https://github.com/pagespeed/mod_pagespeed/issues/1148)
 * dedup_inlined_images fails if you switch away from the page mid-load [#1002](https://github.com/pagespeed/mod_pagespeed/issues/1002)
 * Send back a new image size beacon on orientation change [#1199](https://github.com/pagespeed/mod_pagespeed/issues/1199)
-* Apply extend_cache)images to svgs: [#1221](https://github.com/pagespeed/mod_pagespeed/issues/1221)
+* Apply extend_cache_images to svgs: [#1221](https://github.com/pagespeed/mod_pagespeed/issues/1221)
 * keep defer_js from double-fetching [#1054](https://github.com/pagespeed/mod_pagespeed/issues/1054)
 * Support Apache's [environment variables](https://httpd.apache.org/docs/2.2/env.html) [#1179](https://github.com/pagespeed/mod_pagespeed/issues/1179)
 * Don't override static gzipping [#1053](https://github.com/pagespeed/ngx_pagespeed/issues/1053)
@@ -32,7 +32,6 @@ support. [#777](https://github.com/pagespeed/ngx_pagespeed/issues/777) [intern p
 * notice incomplete fetches with serf [#1046](https://github.com/pagespeed/mod_pagespeed/issues/1046)
 * Insert subresource hints [#1158](https://github.com/pagespeed/mod_pagespeed/issues/1158)
 * Convert WOFF to WOFF2 for supporting browsers.  WOFF2 has a font-specific compression algorithm that makes for much smaller font files.
-* Support Brotli [#1148](https://github.com/pagespeed/mod_pagespeed/issues/1148) [on hold until Brotli encoding gets more efficient]
 * optimize existing svg files [#1231](https://github.com/pagespeed/mod_pagespeed/issues/1231)
 * Add [SRI](http://www.w3.org/TR/SRI/) support. When PageSpeed puts resources on a CDN, put a hash in the html so the CDN can't modify the file. [#961](https://github.com/pagespeed/ngx_pagespeed/issues/961)
 * Add FreeBSD support [#1073](https://github.com/pagespeed/mod_pagespeed/issues/1073) and OSX support [#612](https://github.com/pagespeed/mod_pagespeed/issues/612)
