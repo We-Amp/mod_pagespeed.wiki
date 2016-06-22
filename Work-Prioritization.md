@@ -6,7 +6,6 @@ Issues that are ready to be worked on, in descending order of priority.
 
 * strip `Alternate-Protocol` and any other hop-by-hop headers in MapProxyDomain [#1090](https://github.com/pagespeed/mod_pagespeed/issues/1090) [in review: [#1195](https://github.com/pagespeed/mod_pagespeed/pull/1195)]
 * Optimize existing `srcset` headers [#1274](https://github.com/pagespeed/mod_pagespeed/issues/1274) [in progress: morlovich]
-* shorten ttl on ipro resources before they're optimized [#1220](https://github.com/pagespeed/mod_pagespeed/issues/1220) [jefftk has a draft]
 * handle pages that set a content-security policy [#876](https://github.com/pagespeed/mod_pagespeed/issues/876)
 * Handle redirects in resource fetching [#262](https://github.com/pagespeed/mod_pagespeed/issues/262) [in progress: otto]
 * invalidate metadata cache entry on reconstruction failure [#1145](https://github.com/pagespeed/mod_pagespeed/issues/1145)
