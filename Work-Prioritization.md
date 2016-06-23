@@ -20,7 +20,6 @@ support. [#777](https://github.com/pagespeed/ngx_pagespeed/issues/777) [schedule
 * Support Apache's [environment variables](https://httpd.apache.org/docs/2.2/env.html) [#1179](https://github.com/pagespeed/mod_pagespeed/issues/1179)
 * Don't override static gzipping [#1053](https://github.com/pagespeed/ngx_pagespeed/issues/1053)
 * ngx_pagespeed doesn't allow purging if off at the top level but on in a vhost [#1077](https://github.com/pagespeed/mod_pagespeed/issues/1077)
-* Don't inline favicon images [#1022](https://github.com/pagespeed/mod_pagespeed/issues/1022)
 * Support non-ascii urls [#1023](https://github.com/pagespeed/ngx_pagespeed/issues/1023)
 * Don't accumulate waveforms if no one is looking at them [#1127](https://github.com/pagespeed/mod_pagespeed/issues/1127)
 * Find out when we're breaking things by changing urls.  Make the server check for corrupt .pagespeed. urls, look at the referrer, and turn off renaming appropriately.
