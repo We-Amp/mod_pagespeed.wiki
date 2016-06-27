@@ -11,6 +11,7 @@ Issues that are ready to be worked on, in descending order of priority.
 * Support Brotli [#1148](https://github.com/pagespeed/mod_pagespeed/issues/1148) [in progress: kees]
 * automatically disable combining/sharding when running under http2 [#1166](https://github.com/pagespeed/mod_pagespeed/issues/1166) [in progress: morlovich]
 * IPRO turns `application/json` into `application/javascript` [#1321](https://github.com/pagespeed/mod_pagespeed/issues/1321)
+* Allow people to turn on combining etc for resources with ids.  Maybe with an id regexp, that could be * or something more restrictive?
 * dedup_inlined_images fails if you switch away from the page mid-load [#1002](https://github.com/pagespeed/mod_pagespeed/issues/1002)
 * Add support for [Redis](http://redis.io/) as a caching backend, similar to  the existing memcached 
 support. [#777](https://github.com/pagespeed/ngx_pagespeed/issues/777) [scheduled: intern project]
@@ -23,7 +24,7 @@ support. [#777](https://github.com/pagespeed/ngx_pagespeed/issues/777) [schedule
 * Support non-ascii urls [#1023](https://github.com/pagespeed/ngx_pagespeed/issues/1023)
 * Don't accumulate waveforms if no one is looking at them [#1127](https://github.com/pagespeed/mod_pagespeed/issues/1127)
 * Find out when we're breaking things by changing urls.  Make the server check for corrupt .pagespeed. urls, look at the referrer, and turn off renaming appropriately.
-* Allow people to turn on combining etc for resources with ids.  Maybe with an id regexp, that could be * or something more restrictive?
+* Allow UrlValuedAttribute:image on elements with children [#1308](https://github.com/pagespeed/mod_pagespeed/issues/1308)
 * Respect configured forward proxies for fetching [#974](https://github.com/pagespeed/mod_pagespeed/issues/974)
 * MapProxyDomain doesn't apply to insert_ga [#1099](https://github.com/pagespeed/mod_pagespeed/issues/1099)
 * don't build boringssl if we're linking against system libraries (currently doing wasteful work) [#1139](https://github.com/pagespeed/mod_pagespeed/issues/1139)
