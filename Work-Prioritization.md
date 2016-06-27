@@ -11,6 +11,7 @@ Issues that are ready to be worked on, in descending order of priority.
 * Support Brotli [#1148](https://github.com/pagespeed/mod_pagespeed/issues/1148) [in progress: kees]
 * automatically disable combining/sharding when running under http2 [#1166](https://github.com/pagespeed/mod_pagespeed/issues/1166) [in progress: morlovich]
 * IPRO turns `application/json` into `application/javascript` [#1321](https://github.com/pagespeed/mod_pagespeed/issues/1321)
+* Don't mangle files that start with the gzip magic bytes (#1307)[https://github.com/pagespeed/mod_pagespeed/issues/1307]
 * Allow people to turn on combining etc for resources with ids.  Maybe with an id regexp, that could be * or something more restrictive?
 * dedup_inlined_images fails if you switch away from the page mid-load [#1002](https://github.com/pagespeed/mod_pagespeed/issues/1002)
 * Add support for [Redis](http://redis.io/) as a caching backend, similar to  the existing memcached 
