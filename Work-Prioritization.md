@@ -6,7 +6,7 @@ Issues that are ready to be worked on, in descending order of priority.
 
 * strip `Alternate-Protocol` and any other hop-by-hop headers in MapProxyDomain [#1090](https://github.com/pagespeed/mod_pagespeed/issues/1090) [in review: [#1195](https://github.com/pagespeed/mod_pagespeed/pull/1195)]
 * Optimize existing `srcset` headers [#1274](https://github.com/pagespeed/mod_pagespeed/issues/1274) [in progress: morlovich]
-* handle pages that set a content-security policy [#876](https://github.com/pagespeed/mod_pagespeed/issues/876)
+* handle pages that set a content-security policy [#876](https://github.com/pagespeed/mod_pagespeed/issues/876) [morlovich has a [spec](https://docs.google.com/document/d/1Z_lPCyq3YE0Pk7-39txq5bZFTS9CjPj8HjaZi4k6lLg/edit#)]
 * Handle redirects in resource fetching [#262](https://github.com/pagespeed/mod_pagespeed/issues/262) [in progress: otto]
 * Insert preload hints [#1158](https://github.com/pagespeed/mod_pagespeed/issues/1158) [in progress: morlovich]
 * keep defer_js from double-fetching [#1054](https://github.com/pagespeed/mod_pagespeed/issues/1054) [in progress: jefftk]
