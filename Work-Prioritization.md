@@ -15,7 +15,7 @@ Issues that are ready to be worked on, in descending order of priority.
 * Add support for [Redis](http://redis.io/) as a caching backend, similar to  the existing memcached 
 support. [#777](https://github.com/pagespeed/ngx_pagespeed/issues/777) [scheduled: intern project]
 * Send back a new image size beacon on orientation change [#1199](https://github.com/pagespeed/mod_pagespeed/issues/1199)
-* Apply extend_cache_images to svgs: [#1221](https://github.com/pagespeed/mod_pagespeed/issues/1221)
+* Allow disabling optimizations via tags on attributes [#1320](https://github.com/pagespeed/mod_pagespeed/issues/1320)
 * Support Apache's [environment variables](https://httpd.apache.org/docs/2.2/env.html) [#1179](https://github.com/pagespeed/mod_pagespeed/issues/1179)
 * Don't override static gzipping [#1053](https://github.com/pagespeed/ngx_pagespeed/issues/1053)
 * ngx_pagespeed doesn't allow purging if off at the top level but on in a vhost [#1077](https://github.com/pagespeed/mod_pagespeed/issues/1077)
@@ -28,6 +28,7 @@ support. [#777](https://github.com/pagespeed/ngx_pagespeed/issues/777) [schedule
 * don't build boringssl if we're linking against system libraries (currently doing wasteful work) [#1139](https://github.com/pagespeed/mod_pagespeed/issues/1139)
 * notice incomplete fetches with serf [#1046](https://github.com/pagespeed/mod_pagespeed/issues/1046)
 * Convert WOFF to WOFF2 for supporting browsers.  WOFF2 has a font-specific compression algorithm that makes for much smaller font files.
+* Apply extend_cache_images to svgs: [#1221](https://github.com/pagespeed/mod_pagespeed/issues/1221)
 * optimize existing svg files [#1231](https://github.com/pagespeed/mod_pagespeed/issues/1231)
 * Add [SRI](http://www.w3.org/TR/SRI/) support. When PageSpeed puts resources on a CDN, put a hash in the html so the CDN can't modify the file. [#961](https://github.com/pagespeed/ngx_pagespeed/issues/961)
 * Add FreeBSD support [#1073](https://github.com/pagespeed/mod_pagespeed/issues/1073) and OSX support [#612](https://github.com/pagespeed/mod_pagespeed/issues/612)
