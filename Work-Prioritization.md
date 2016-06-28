@@ -41,5 +41,6 @@ support. [#777](https://github.com/pagespeed/ngx_pagespeed/issues/777) [schedule
 * Incompatible with mod_ruid2 [#635](https://github.com/pagespeed/mod_pagespeed/issues/635)
 * create pedantic5 filter to disable optimizations that are not technically allowed even in html5 [#1153](https://github.com/pagespeed/mod_pagespeed/issues/1153)
 * Don't emit type=text/javascript on script tags [#1207](https://github.com/pagespeed/mod_pagespeed/issues/1207)
+* Support other platforms, like ARM [#1213](https://github.com/pagespeed/ngx_pagespeed/issues/1213)
 
 This list is not complete; bugs earlier than #972 haven't been categorized unless they've come up as continuing issues.
