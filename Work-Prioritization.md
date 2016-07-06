@@ -13,6 +13,7 @@ Issues that are ready to be worked on, in descending order of priority.
 * IPRO turns `application/json` into `application/javascript` [#1321](https://github.com/pagespeed/mod_pagespeed/issues/1321)
 * Don't mangle files that start with the gzip magic bytes [#1307](https://github.com/pagespeed/mod_pagespeed/issues/1307)
 * Allow people to turn on combining etc for resources with ids.  Maybe with an id regexp, that could be * or something more restrictive?
+* Don't spawn cache cleaning multiple times on large caches [#1337](https://github.com/pagespeed/mod_pagespeed/issues/1337)
 * Respect `s-maxage` and `Age` [#1287](https://github.com/pagespeed/mod_pagespeed/issues/1287)
 * `.rpm`s don't have `FORTIFY_SOURCE` [#1301](https://github.com/pagespeed/mod_pagespeed/issues/1301)
 * Fetching pages with +Debug enables other filters [#1190](https://github.com/pagespeed/ngx_pagespeed/issues/1190)
