@@ -37,6 +37,7 @@ support. [#777](https://github.com/pagespeed/ngx_pagespeed/issues/777) [schedule
 * don't build boringssl if we're linking against system libraries (currently doing wasteful work) [#1139](https://github.com/pagespeed/mod_pagespeed/issues/1139)
 * notice incomplete fetches with serf [#1046](https://github.com/pagespeed/mod_pagespeed/issues/1046)
 * Convert WOFF to WOFF2 for supporting browsers.  WOFF2 has a font-specific compression algorithm that makes for much smaller font files.
+* Support JPEG-XR [#1346](https://github.com/pagespeed/mod_pagespeed/issues/1346)
 * Apply extend_cache_images to svgs: [#1221](https://github.com/pagespeed/mod_pagespeed/issues/1221)
 * optimize existing svg files [#1231](https://github.com/pagespeed/mod_pagespeed/issues/1231)
 * Add [SRI](http://www.w3.org/TR/SRI/) support. When PageSpeed puts resources on a CDN, put a hash in the html so the CDN can't modify the file. [#961](https://github.com/pagespeed/ngx_pagespeed/issues/961)
