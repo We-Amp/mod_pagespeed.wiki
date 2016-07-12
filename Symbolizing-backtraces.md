@@ -1,6 +1,5 @@
-in the event that mod_pagespeed crashes, and you are inspecting the backtrace of a release build, the .so file is stripped, so not a lot of information is available.
+If a release build of mod_pagespeed crashes, the .so file is stripped and so not a lot of information is available in the backtrace:
 
-example backtrace
 ```
 (gdb) bt
 #0  0x00007f54cfd95625 in raise () from /lib64/libc.so.6
@@ -25,7 +24,7 @@ example backtrace
 #19 0x00007f54cfe4b8fd in clone () from /lib64/libc.so.6
 ```
 
-notice the relevant lines 
+Notice the relevant lines:
 
 ```
 #9  0x00007f54c9fce073 in ?? () from /usr/lib64/httpd/modules/mod_pagespeed.so
@@ -34,33 +33,36 @@ notice the relevant lines
 #12 0x00007f54c9f0b3a4 in ?? () from /usr/lib64/httpd/modules/mod_pagespeed.so
 ```
 
-The first step is to get the version (release number) operating system (deb/rpm) and if the package is 32 or 64 bits from the crash reporter.
+## Obtaining an unstripped library
 
-In order to symbolize, we need an unstripped copy of the .so (should be uploaded to the "releases" on github, or ask a googler to retrieve it from the build machine if it's not there), and the base address of the library.
+In order to symbolize, you will need an unstripped copy of the .so. Look for the mod_pagespeed release number in the crash reporter and download the corresponding unstripped file from [releases](https://github.com/pagespeed/mod_pagespeed/releases) on GitHub. If the file isn't there for your release, you'll need to ask a Googler to retrieve it from the build machine.
 
-To retrieve the base address in gdb, there are two ways.
+The .tar.gz contains 4 files, for each combination of 32- vs 64-bit and Centos (rpm) or Ubuntu(deb). If you don't know, the crash reporter should contain information to help you pick the right one.
+
+## Finding the base address
+
+You will also need the base address of the library. The simplest way to retrieve the base address in gdb is:
 
 `info proc mappings`
 
-will display where the libraries are mapped (showing the base address), but requires `/proc` to be available.
+This will display where the libraries are mapped (showing the base address), however it does require that `/proc` to be available.
 
-if `/proc` is not mounted, then we can use `info sharedlibrary`. `info sharedlibrary` has "from" and "to", where the "from" address is the start of the `.text` section. To compute the offset between the "from" address and the base address, we can use `readelf` or `rabin2`.
+### If /proc is missing
+
+If `/proc` is not mounted, then we can use `info sharedlibrary`. Unlike `info proc mappings`, the "from" address in `info sharedlibrary` is the start of the `.text` section. We must do a little math to compute the offset between the "from" address and the base address. We can use `readelf` or `rabin2`.
 
 ![info sharedlibrary](https://cloud.githubusercontent.com/assets/2405178/12456562/fe872070-bf65-11e5-9c4a-91635fb3f292.gif)
 
 ```bash
 $ readelf -S  ./libmod_pagespeed.so | grep .text
-  [12] .text             PROGBITS         000000000007e980  0007e980
+  [12] .text             PROGBITS         0000000000078840  00078840
 ```
 
 ```bash
 $ rabin2 -S ./libmod_pagespeed.so | grep .text
-idx=11 vaddr=0x0007e980 paddr=0x0007e980 sz=4311238 vsz=4311238 perm=--r-x name=.text
+idx=11 vaddr=0x00078840 paddr=0x00078840 sz=4311238 vsz=4311238 perm=--r-x name=.text
 ```
-
-so the base address will be the "from" address - the address of the `.text` section.
-
-in this case, the base address is `7f54c9e80000`
+The base address is be the "from" address minus the address of the `.text` section. In this case, the base address is `7f54c9e80000`:
 
 ```ruby
 [1] pry(main)> 0x00007f54c9ef8840 - 0x00078840
@@ -69,11 +71,13 @@ in this case, the base address is `7f54c9e80000`
 => "7f54c9e80000"
 ```
 
-Now that you have the base address, an unstripped binary, and the addresses in the backtrace, it's simple to symbolize.
+## Symbolize!
 
-You can use `radare2` or `addr2line`.
+Now that you have the base address, an unstripped binary, and the addresses in the backtrace, it's time to symbolize. Either `addr2line` or `radare2` can do the work, we just need to feed them the addresses from our stack trace minus the base address. Below are a couple of short ruby scripts to do just that.
 
-example scripts using both are here
+### addr2line
+
+Create a `bt.rb` script like this, substituting `addresses` from your stack trace and `base_address` with what you calculated above:
 
 ```ruby
 addresses = [0x00007f54c9fce073, 0x00007f54c9effb9a,
@@ -88,9 +92,9 @@ addresses.each{|address|
 }
 ```
 
-with output
+Now run it:
 
-```bash
+```
 $ ruby ./bt.rb
 net_instaweb::GoogleUrl::GoogleUrl(char const*)
 :?
@@ -101,6 +105,10 @@ net_instaweb::InstawebHandler::InstawebHandler(request_rec*)
 net_instaweb::(anonymous namespace)::instaweb_out_filter(ap_filter_t*, apr_bucket_brigade*)
 mod_instaweb.cc:?
 ```
+
+### radare2
+
+Here's the same thing using radare2. Again, you must change `addresses` and `base_address` to match your own results.
 
 ```ruby
 require 'r2pipe'
@@ -118,9 +126,9 @@ addresses.each{|address|
 }
 ```
 
-with output
+And the result:
 
-```bash
+```
 $ ruby ./bt.rb
 sym.net_instaweb::GoogleUrl::Relativize + 851
 sym.net_instaweb::InstawebContext::MakeRequestUrl + 282
