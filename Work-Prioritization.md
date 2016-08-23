@@ -17,6 +17,7 @@ Issues that are ready to be worked on, in descending order of priority.
 * dedup_inlined_images fails if you switch away from the page mid-load [#1002](https://github.com/pagespeed/mod_pagespeed/issues/1002)
 * Add support for [Redis](http://redis.io/) as a caching backend, similar to  the existing memcached 
 support. [#777](https://github.com/pagespeed/ngx_pagespeed/issues/777) [in progess: yeputons]
+* Strip Accept-Ranges when serving IPRO [#1383](https://github.com/pagespeed/mod_pagespeed/issues/1383)
 * Send back a new image size beacon on orientation change [#1199](https://github.com/pagespeed/mod_pagespeed/issues/1199)
 * Allow disabling optimizations via tags on attributes [#1320](https://github.com/pagespeed/mod_pagespeed/issues/1320)
 * Support Apache's [environment variables](https://httpd.apache.org/docs/2.2/env.html) [#1179](https://github.com/pagespeed/mod_pagespeed/issues/1179)
