@@ -12,6 +12,7 @@ Issues that are ready to be worked on, in descending order of priority.
 * automatically disable combining/sharding when running under http2 [#1166](https://github.com/pagespeed/mod_pagespeed/issues/1166) [in progress: morlovich]
 * Allow people to turn on combining etc for resources with ids.  Maybe with an id regexp, that could be * or something more restrictive?
 * Fix X-Original-Content-Length [#1380](https://github.com/pagespeed/mod_pagespeed/issues/1380)
+* Issues with stripping subresource hints [#1249](https://github.com/pagespeed/ngx_pagespeed/issues/1249)
 * Respect `s-maxage` and `Age` [#1287](https://github.com/pagespeed/mod_pagespeed/issues/1287)
 * inline_google_font_css should use minification [#1183](https://github.com/pagespeed/ngx_pagespeed/issues/1183)
 * dedup_inlined_images fails if you switch away from the page mid-load [#1002](https://github.com/pagespeed/mod_pagespeed/issues/1002)
