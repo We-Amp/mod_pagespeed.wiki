@@ -4,7 +4,6 @@ _This list is maintained by jefftk.  If you have tasks you'd like to add, or you
 
 Issues that are ready to be worked on, in descending order of priority.
 
-* Optimize existing `srcset` headers [#1274](https://github.com/pagespeed/mod_pagespeed/issues/1274) [in progress: morlovich]
 * handle pages that set a content-security policy [#876](https://github.com/pagespeed/mod_pagespeed/issues/876) [morlovich has a [spec](https://docs.google.com/document/d/1Z_lPCyq3YE0Pk7-39txq5bZFTS9CjPj8HjaZi4k6lLg/edit#)]
 * Handle redirects in resource fetching [#262](https://github.com/pagespeed/mod_pagespeed/issues/262) [in progress: otto]
 * Insert preload hints [#1158](https://github.com/pagespeed/mod_pagespeed/issues/1158) [in progress: morlovich]
@@ -20,7 +19,7 @@ Issues that are ready to be worked on, in descending order of priority.
 support. [#777](https://github.com/pagespeed/ngx_pagespeed/issues/777) [in progess: yeputons]
 * Strip Accept-Ranges when serving IPRO [#1383](https://github.com/pagespeed/mod_pagespeed/issues/1383)
 * Send back a new image size beacon on orientation change [#1199](https://github.com/pagespeed/mod_pagespeed/issues/1199)
-* Allow disabling optimizations via tags on attributes [#1320](https://github.com/pagespeed/mod_pagespeed/issues/1320)
+* Allow disabling optimizations via tags on attributes [#1320](https://github.com/pagespeed/mod_pagespeed/issues/1320) [in progress: jefftk]
 * Support Apache's [environment variables](https://httpd.apache.org/docs/2.2/env.html) [#1179](https://github.com/pagespeed/mod_pagespeed/issues/1179)
 * Don't override static gzipping [#1053](https://github.com/pagespeed/ngx_pagespeed/issues/1053)
 * ngx_pagespeed doesn't allow purging if off at the top level but on in a vhost [#1077](https://github.com/pagespeed/mod_pagespeed/issues/1077)
