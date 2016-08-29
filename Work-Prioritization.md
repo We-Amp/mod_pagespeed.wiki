@@ -35,6 +35,7 @@ support. [#777](https://github.com/pagespeed/ngx_pagespeed/issues/777) [in proge
 * Support JPEG-XR [#1346](https://github.com/pagespeed/mod_pagespeed/issues/1346)
 * Support APNG [#1347](https://github.com/pagespeed/mod_pagespeed/issues/1347)
 * Chunked encoding with IPRO+LFF [#1381](https://github.com/pagespeed/mod_pagespeed/issues/1381) and no etag present with IPRO+LFF [#1382](https://github.com/pagespeed/mod_pagespeed/issues/1382)
+* Support unix sockets with memcached and redis [#760](https://github.com/pagespeed/mod_pagespeed/issues/760)
 * Apply extend_cache_images to svgs: [#1221](https://github.com/pagespeed/mod_pagespeed/issues/1221)
 * optimize existing svg files [#1231](https://github.com/pagespeed/mod_pagespeed/issues/1231)
 * Add [SRI](http://www.w3.org/TR/SRI/) support. When PageSpeed puts resources on a CDN, put a hash in the html so the CDN can't modify the file. [#961](https://github.com/pagespeed/ngx_pagespeed/issues/961)
