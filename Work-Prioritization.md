@@ -9,7 +9,7 @@ Issues that are ready to be worked on, in descending order of priority.
 * Insert preload hints [#1158](https://github.com/pagespeed/mod_pagespeed/issues/1158) [in progress: morlovich]
 * Support Brotli [#1148](https://github.com/pagespeed/mod_pagespeed/issues/1148) [in progress: kees]
 * automatically disable combining/sharding when running under http2 [#1166](https://github.com/pagespeed/mod_pagespeed/issues/1166) [in progress: morlovich]
-* Allow people to turn on combining etc for resources with ids.  Maybe with an id regexp, that could be * or something more restrictive?
+* Allow people to turn on combining etc for resources with ids.  [#1384](https://github.com/pagespeed/mod_pagespeed/issues/1384)
 * Fix X-Original-Content-Length [#1380](https://github.com/pagespeed/mod_pagespeed/issues/1380)
 * Issues with stripping subresource hints [#1249](https://github.com/pagespeed/ngx_pagespeed/issues/1249)
 * Respect `s-maxage` and `Age` [#1287](https://github.com/pagespeed/mod_pagespeed/issues/1287)
