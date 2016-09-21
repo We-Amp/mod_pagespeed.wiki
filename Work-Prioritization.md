@@ -9,7 +9,7 @@ Issues that are ready to be worked on, in descending order of priority.
 * Insert preload hints [#1158](https://github.com/pagespeed/mod_pagespeed/issues/1158) [in progress: morlovich]
 * Support Brotli [#1148](https://github.com/pagespeed/mod_pagespeed/issues/1148) [in progress: kees]
 * automatically disable combining/sharding when running under http2 [#1166](https://github.com/pagespeed/mod_pagespeed/issues/1166) [in progress: morlovich]
-* Load from File breaks large resources [#1386](https://github.com/pagespeed/mod_pagespeed/issues/1386)
+* Load from File breaks large resources [#1386](https://github.com/pagespeed/mod_pagespeed/issues/1386) [in progress: jefftk]
 * Allow people to turn on combining etc for resources with ids.  [#1384](https://github.com/pagespeed/mod_pagespeed/issues/1384) [in progress: jefftk]
 * Fix X-Original-Content-Length [#1380](https://github.com/pagespeed/mod_pagespeed/issues/1380)
 * Issues with stripping subresource hints [#1249](https://github.com/pagespeed/ngx_pagespeed/issues/1249) [in progress: jefftk]
