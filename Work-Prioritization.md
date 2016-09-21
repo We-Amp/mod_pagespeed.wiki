@@ -12,7 +12,7 @@ Issues that are ready to be worked on, in descending order of priority.
 * Load from File breaks large resources [#1386](https://github.com/pagespeed/mod_pagespeed/issues/1386)
 * Allow people to turn on combining etc for resources with ids.  [#1384](https://github.com/pagespeed/mod_pagespeed/issues/1384) [in progress: jefftk]
 * Fix X-Original-Content-Length [#1380](https://github.com/pagespeed/mod_pagespeed/issues/1380)
-* Issues with stripping subresource hints [#1249](https://github.com/pagespeed/ngx_pagespeed/issues/1249)
+* Issues with stripping subresource hints [#1249](https://github.com/pagespeed/ngx_pagespeed/issues/1249) [in progress: jefftk]
 * Respect `s-maxage` and `Age` [#1287](https://github.com/pagespeed/mod_pagespeed/issues/1287)
 * inline_google_font_css should use minification [#1183](https://github.com/pagespeed/ngx_pagespeed/issues/1183)
 * dedup_inlined_images fails if you switch away from the page mid-load [#1002](https://github.com/pagespeed/mod_pagespeed/issues/1002)
