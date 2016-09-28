@@ -6,18 +6,12 @@ Issues that are ready to be worked on, in descending order of priority.
 
 * handle pages that set a content-security policy [#876](https://github.com/pagespeed/mod_pagespeed/issues/876) [morlovich has a [spec](https://docs.google.com/document/d/1Z_lPCyq3YE0Pk7-39txq5bZFTS9CjPj8HjaZi4k6lLg/edit#)]
 * Handle redirects in resource fetching [#262](https://github.com/pagespeed/mod_pagespeed/issues/262) [in progress: otto]
-* Insert preload hints [#1158](https://github.com/pagespeed/mod_pagespeed/issues/1158) [in progress: morlovich]
 * Support Brotli [#1148](https://github.com/pagespeed/mod_pagespeed/issues/1148) [in progress: kees]
 * automatically disable combining/sharding when running under http2 [#1166](https://github.com/pagespeed/mod_pagespeed/issues/1166) [in progress: morlovich]
-* Load from File breaks large resources [#1386](https://github.com/pagespeed/mod_pagespeed/issues/1386) [in progress: jefftk]
-* Allow people to turn on combining etc for resources with ids.  [#1384](https://github.com/pagespeed/mod_pagespeed/issues/1384) [in progress: jefftk]
 * Fix X-Original-Content-Length [#1380](https://github.com/pagespeed/mod_pagespeed/issues/1380)
-* Issues with stripping subresource hints [#1249](https://github.com/pagespeed/ngx_pagespeed/issues/1249) [in progress: jefftk]
 * Respect `s-maxage` and `Age` [#1287](https://github.com/pagespeed/mod_pagespeed/issues/1287)
 * inline_google_font_css should use minification [#1183](https://github.com/pagespeed/ngx_pagespeed/issues/1183)
 * dedup_inlined_images fails if you switch away from the page mid-load [#1002](https://github.com/pagespeed/mod_pagespeed/issues/1002)
-* Add support for [Redis](http://redis.io/) as a caching backend, similar to  the existing memcached 
-support. [#777](https://github.com/pagespeed/ngx_pagespeed/issues/777) [in progess: yeputons]
 * Strip Accept-Ranges when serving IPRO [#1383](https://github.com/pagespeed/mod_pagespeed/issues/1383)
 * Send back a new image size beacon on orientation change [#1199](https://github.com/pagespeed/mod_pagespeed/issues/1199)
 * Allow disabling optimizations via tags on attributes [#1320](https://github.com/pagespeed/mod_pagespeed/issues/1320) [in progress: jefftk]
