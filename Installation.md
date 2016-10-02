@@ -22,11 +22,15 @@ sudo apt-get update
 sudo apt-get upgrade
 service apache2 restart
 ```
-# Changing to beta
+### Changing to beta
 ```
 sudo apt-get install mod-pagespeed-beta
 service apache2 restart
 ```
+---
+---
+---
+
 # CentOS / Fedora
 ### Stable
 ```
@@ -48,7 +52,7 @@ sudo rpm -U mod-pagespeed-*.rpm
 sudo yum update mod-pagespeed-beta  # Or mod-pagespeed-stable
 sudo /etc/init.d/httpd restart
 ```
-# Changing to beta
+### Changing to beta
 ```
 sudo yum install mod-pagespeed-beta
 sudo /etc/init.d/httpd restart
