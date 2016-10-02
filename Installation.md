@@ -27,7 +27,29 @@ service apache2 restart
 sudo apt-get install mod-pagespeed-beta
 service apache2 restart
 ```
-# CentOS / Red Hat Enterprise Linux
-soon
-# Fedora
-soon
+# CentOS / Fedora
+### Stable
+```
+sudo su
+cd /
+```
+Downloading Updates
+```
+sudo yum update
+sudo yum upgrade
+sudo yum dist-upgrade
+sudo yum install build-essential
+```
+Downloading Mod_PageSpeed
+```
+wget https://dl-ssl.google.com/dl/linux/direct/mod-pagespeed-stable_current_x86_64.rpm
+sudo yum install at  # if you do not already have 'at' installed
+sudo rpm -U mod-pagespeed-*.rpm
+sudo yum update mod-pagespeed-beta  # Or mod-pagespeed-stable
+sudo /etc/init.d/httpd restart
+```
+# Changing to beta
+```
+sudo yum install mod-pagespeed-beta
+sudo /etc/init.d/httpd restart
+```
