@@ -19,7 +19,6 @@ Issues that are ready to be worked on, in descending order of priority.
 * Don't override static gzipping [#1053](https://github.com/pagespeed/ngx_pagespeed/issues/1053)
 * ngx_pagespeed doesn't allow purging if off at the top level but on in a vhost [#1077](https://github.com/pagespeed/mod_pagespeed/issues/1077)
 * Support non-ascii urls [#1023](https://github.com/pagespeed/ngx_pagespeed/issues/1023)
-* Don't accumulate waveforms if no one is looking at them [#1127](https://github.com/pagespeed/mod_pagespeed/issues/1127)
 * Find out when we're breaking things by changing urls.  Make the server check for corrupt .pagespeed. urls, look at the referrer, and turn off renaming appropriately.
 * Allow UrlValuedAttribute:image on elements with children [#1308](https://github.com/pagespeed/mod_pagespeed/issues/1308)
 * Respect configured forward proxies for fetching [#974](https://github.com/pagespeed/mod_pagespeed/issues/974)
