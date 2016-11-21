@@ -26,6 +26,7 @@ cd ~/ngx_pagespeed/testing_dependencies/mod_pagespeed/devel
 make apache_test  # unit tests
 make apache_debug_smoke_test  # system tests
 make apache_debug_leak_test  # unit tests and smoke tests under valgrind
+./checkin  # those tests, and many more, very slow
 
 cd ~/ngx_pagespeed/
 test/run_tests.sh
