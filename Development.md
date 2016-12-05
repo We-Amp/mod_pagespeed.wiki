@@ -50,13 +50,6 @@ If you're a mod_pagespeed committer, then you don't need to fork, but you do nee
 ```
 git clone git@github.com:pagespeed/mod_pagespeed.git
 cd ngx_pagespeed
-
-# This switches all the submodules over to using the git protocol,
-# which lets you push changes to github with your public key.
-for config in $(find .git/ | grep /config$) ;
-  do sed -i s~https://github.com/~git@github.com:~ $config ;
-done
-
 scripts/build_ngx_pagespeed.sh --devel
 ```
 
