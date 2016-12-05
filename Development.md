@@ -1,6 +1,8 @@
 # ~~~ This is a draft, and explains how things will hopefully be soon, not how they are yet. ~~~
 
-How to make changes to pagespeed:
+# Making changes to PageSpeed
+
+## New Developers
 
 1) If you don't have a github account, [make one](https://github.com/join).  Then [set up ssh keys](https://help.github.com/articles/adding-a-new-ssh-key-to-your-github-account/)
 
@@ -17,10 +19,6 @@ cd ngx_pagespeed
 
 # edit .gitmodules to change the url for mod_pagespeed to
 # be the one for your mod_pagespeed fork
-#
-# Note: if you're a committer, change the mod_pagespeed url from
-# https://github.com/pagespeed/mod_pagespeed-cabbage.git to
-# git@github.com:pagespeed/mod_pagespeed.git
 
 scripts/build_ngx_pagespeed.sh --devel
 ```
@@ -30,7 +28,6 @@ This will put an ngx_pagespeed checkout in your current directory, download mod_
 4) Make changes to files.
 
 5) Run tests:
-
 
 ```
 cd ~/ngx_pagespeed/testing_dependencies/mod_pagespeed/devel
@@ -44,3 +41,20 @@ test/run_tests.sh
 ```
 
 6) Submit your changes back as a pull request.  You'll need to make separate pull requests for ngx_pagespeed and mod_pagespeed changes
+
+## Committers
+
+If you're a mod_pagespeed committer, then you don't need to fork, but you do need to change the subresource urls from `https://` to `git://`  .  So:
+
+```
+git clone git@github.com:pagespeed/mod_pagespeed.git
+cd ngx_pagespeed
+
+# edit .gitmodules to change the url for mod_pagespeed from
+# https://github.com/pagespeed/mod_pagespeed.git to
+# git@github.com:pagespeed/mod_pagespeed.git
+
+scripts/build_ngx_pagespeed.sh --devel
+```
+
+When pushing to github for a pull request, prefix your branch with your username.  For example, I might call a branch `jefftk-fix-submodules`.
