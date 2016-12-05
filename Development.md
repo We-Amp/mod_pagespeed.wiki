@@ -6,14 +6,22 @@ How to make changes to pagespeed:
 
 2) [Fork](https://help.github.com/articles/fork-a-repo/) the [ngx_pagespeed](https://github.com/pagespeed/mod_pagespeed/) and [mod_pagespeed](https://github.com/pagespeed/mod_pagespeed/) repos
 
+(Note: if you're a committer, you can skip the forking step.)
+
 3) Set up a development client:
 
 ```
 # set this to your ngx_pagespeed fork's url
 git clone YOUR_NGX_PAGESPEED_FORK
 cd ngx_pagespeed
+
 # edit .gitmodules to change the url for mod_pagespeed to
 # be the one for your mod_pagespeed fork
+#
+# Note: if you're a committer, change the mod_pagespeed url from
+# https://github.com/pagespeed/mod_pagespeed-cabbage.git to
+# git@github.com:pagespeed/mod_pagespeed.git
+
 scripts/build_ngx_pagespeed.sh --devel
 ```
 
