@@ -14,9 +14,7 @@ scripts/build_ngx_pagespeed.sh --devel
 
 This will put an ngx_pagespeed checkout in your current directory, download mod_pagespeed, apache, and nginx inside that, then build PSOL, apache, and nginx from source.  It will put the apache it builds in `~/apache2`, because you only have to build it once and multiple checkouts/branches can share the same copy.
 
-2) Make changes to files.  Rough overview of the source tree:
-
-[fill this in]
+2) Make changes to files.
 
 3) Run tests:
 
