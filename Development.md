@@ -1,5 +1,3 @@
-# ~~~ This is a draft, and explains how things will hopefully be soon, not how they are yet. ~~~
-
 # Making changes to PageSpeed
 
 ## New Developers
