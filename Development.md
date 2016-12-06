@@ -49,6 +49,7 @@ If you're a mod_pagespeed committer, then you don't need to fork, but you do nee
 ```
 git clone git@github.com:pagespeed/ngx_pagespeed.git
 cd ngx_pagespeed
+git checkout trunk-tracking
 scripts/build_ngx_pagespeed.sh --devel
 ```
 
