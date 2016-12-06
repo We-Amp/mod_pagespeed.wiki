@@ -49,7 +49,7 @@ test/run_tests.sh
 If you're a mod_pagespeed committer, then you don't need to fork, but you do need to change the subresource urls from `https://` to `git://`  .  So:
 
 ```
-git clone git@github.com:pagespeed/mod_pagespeed.git
+git clone git@github.com:pagespeed/ngx_pagespeed.git
 cd ngx_pagespeed
 scripts/build_ngx_pagespeed.sh --devel
 ```
