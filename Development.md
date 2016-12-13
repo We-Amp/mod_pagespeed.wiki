@@ -14,7 +14,6 @@
 # set this to your ngx_pagespeed fork's url
 git clone YOUR_NGX_PAGESPEED_FORK
 cd ngx_pagespeed
-git checkout trunk-tracking  # or another branch you want to work on
 git submodule update --init --recursive
 
 # edit .git/config to change the repo url for mod_pagespeed to be
@@ -49,7 +48,6 @@ If you're a mod_pagespeed committer, then you don't need to fork, but you do nee
 ```
 git clone git@github.com:pagespeed/ngx_pagespeed.git
 cd ngx_pagespeed
-git checkout trunk-tracking
 scripts/build_ngx_pagespeed.sh --devel
 ```
 
