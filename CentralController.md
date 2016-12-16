@@ -4,7 +4,7 @@ At the time of writing, CentralController supported two operations; `ScheduleExp
 
 To provide transactional guarantees, `CentralController` employs RAII. Whenever a consumer successfully starts an operation through a call to a CentralController, some sort of `Context` object is returned. The Context is a "handle" to the server and encapsulates everything required to communicate with the underlying implementation. The consumer can invoke methods on it without being concerned about the implementation. When the consumer is done, they delete the Context and it will ensure that all required information has been supplied to the implementation.
 
-One important design consideration is that the "network layer" is responsible for detecting disconnections/timeouts, not the implementations of the per-operation controllers. If any such a problem occurs, the network layer is expected to notice and forward an error condition "upwards". This frees the client side and per-operation controllers from having to worry about client disconnections/crashes, though does result in more code complexity at the network layer. 
+One important design consideration was that the "network layer" would be responsible for detecting disconnections/timeouts, not the implementations of the per-operation controllers. If any such a problem occurs, the network layer is expected to notice and forward an error condition "upwards". This frees the client side and per-operation controllers from having to deal with client disconnections/crashes, though does result in more complexity at the network layer. 
 
 At the time of writing, the only supported "network layer" was gRPC, which uses unix or TCP sockets as its underlying transport.
 
