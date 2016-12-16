@@ -2,6 +2,8 @@ At the highest possible level, the CentralController is an abstraction that supp
 
 At the time of writing, the central controller supported two operations; ScheduleExpensiveOperation and ScheduleRewrite. Requests for each of these operations are eventually routed to an instance of ExpensiveOperationController or ScheduleRewriteController, respectively. These will be described in more detail later, but for now we focus on the CentralController itself.
 
+# ScheduleViaCentralController
+
 To help transactional guarantees, RAII is employed. Whenever you successfully start an operation  through a call to a CentralController, a Context object is returned to you. The Context is your "handle" to the server. It encapsulates whatever identifier is requires and you can just invoke methods on it to notify the server side of whatever. When you are done, delete the Context and the Context ensures that all required notifications will fire.
 
 An important design consideration is that it is the responsibility of the network layer to detect disconnections/timeouts, not the implementations of the per-operation controllers. If any such a problem occurs, the network layer must detect it and forward an error condition "upwards". This frees the per-operation controllers and client side from having to worry about client disconnections/crashes, though does result in more code complexity at the network layer. 
@@ -42,28 +44,36 @@ A true central controller process is started when you configure `ExperimentalCen
 
 There are two simpler implementations of CentralController; InProcessCentralController and CompatibleCentralController. InProcessCentralController is designed for server processes that do not fork at all, where an RPC system would be wasteful. InProcessCentralController simply encapsulates the per-operation controllers and passes requests directly to them. At the time of writing it was not used directly in mod_pagespeed.
 
-There is also CompatibleCentralController (a subclass of InProcessCentralController) which is used when there is no real CentralController. It implements the CentralController using per-operation controllers that do not require an RPC system (WorkBoundExpensiveOperationController and NamedLockScheduleRewriteController). These implementations are the pre-CentralController code and are generally less sophisticated.
+There is also CompatibleCentralController (a subclass of InProcessCentralController) which is used when there is no real controller process. It implements the CentralController using per-operation controllers that do not require an RPC system (WorkBoundExpensiveOperationController and NamedLockScheduleRewriteController). These implementations are the pre-CentralController code and are generally less sophisticated.
 
-
-
-
-
-## How we start the server side
 
 ## Per-operation controllers
 
+The CentralController method `ScheduleExpensiveOperation` is used for limiting CPU usage; Child processes should call this before attempting an operation that requires a lot of CPU, for instance image transcoding. The controller is responsible for ensuring that not too many things are burning CPU at once. Calls to `ScheduleExpensiveOperation` are eventually routed to an `ExpensiveOperationController`.
+
+### WorkBoundExpensiveOperationController
+
+This is the implementation of ExpensiveOperationController that is used when no controller process is available. It uses a shared memory statistic to track how many expensive operations are ongoing. If the incoming request would exceed the limit, it denies the request and the client is prevented from performing the expensive operation. Denies here are unfortunate, because the work to get to this point in the code will be wasted.
+
+Both of the ExpensiveOperationControllers are configured via the `ImageMaxRewritesAtOnce` parameter.
+
+### QueuedExpensiveOperationController
+
+The RPC-enabled implementation of ExpensiveOperationController never denies a request. Instead, all requests are placed into a queue and processed in-order as slots become available. The queue here is unbounded because the number of outstanding requests is expected to be limited by PopularityContestScheduleRewriteController.
 
 
-Currently supported operations are:
+The other CentralController method, `ScheduleRewrite`, is used to ensure that only one worker can perform a given rewrite at a time (saving wasted work). It also allows rewrites to be prioritised based on the preference of the `ScheduleRewriteController`.
 
-ScheduleExpensiveOperation
+### PopularityContestScheduleRewriteController
 
-This is used for limiting CPU usage; Child processes should call this before attempting an operation that would burn a lot of CPU, for instance image transcoding. The controller uses this to ensure not too many things are burning CPU at once. Calls to ScheduleExpensiveOperation are (eventually) routed to a ExpensiveOperationController. There are currently two implementations WorkBoundExpensiveOperationController and QueuedExpensiveOperationController.
+This was the primary motivation for the CentralController. It maintains a limit on the number of rewrites that can be outstanding, as well as priority queue of rewrites ordered by the number of requests received. In theory this means that those rewrites that are most in-demand are performed first.
 
-ScheduleRewrite
+The popularity contest is configured via `ExperimentalPopularityContestMaxInFlight`, which limits the number of rewrites that can be ongoing at once, and `ExperimentalPopularityContestMaxQueueSize` which limits the number of requests the popularity contest is prepared to track. If too many rewrites are in-flight, the contest will try to queue an incoming request. If the queue is full, the request will be unconditionally dropped. Only one instance of a rewrite can ever be queued; If a request comes in for a rewrite that is already queued, the queued request is canceled and replaced with the incoming request (at incremented priority).
 
-This is used to ensure that a given rewrite is only happening once (not multiple redundant times) and more importantly to order the rewrites in order of the most demanding. Calls to ScheduleRewrite are managed by a ScheduleRewriteController instance. There are currently two implementations, PopularityContestScheduleRewriteController and NamedLockScheduleRewriteController.
+Once a rewrite completes, the popularity contest completely deletes it from the queue and schedules the next most popular request. However, a client can also declare that the rewrite failed. In this case the popularity contest will put the request back on the queue _at its old priority_. This queues it for retry at "high" priority.
 
+Note that because of how the CentralController is hooked up, a queued rewrite is actually an entire RewriteContext, which has a non-trivial memory footprint.
 
+### NamedLockScheduleRewriteController
 
-
+This is the implementation that works without a controller process. It uses a NamedLockManager to ensure that only one copy of a rewrite is outstanding, but makes not attempt to prioritize rewrites or provide a system-wide limit on the total number of rewrites in-flight.
