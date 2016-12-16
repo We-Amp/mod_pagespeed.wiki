@@ -8,9 +8,7 @@ An important design consideration is that it is the responsibility of the networ
 
 At the time of writing, the only supported "network layer" was gRPC. In turn this can use unix or TCP sockets as its underlying transport.
 
-## How do you enable/disable it.
-
-## How we use gRPC
+### How we use gRPC
 
 In order to detect disconnection on both the client and server sides, all rpcs to the controller process use grpc streaming requests. Unlike unary requests, with streaming requests gRPC will notify the server side if a client disconnects.
 
@@ -28,7 +26,7 @@ If the stream is connected at any point before the transaction is complete gRPC 
 
 In the code, this whole pattern is (perhaps poorly) named a "RequestResult" transaction, indicating that the client sends first a request, then a result message. The generic client and server side implementations of this pattern are RequestResultRpcClient and RequestResultRpcHandler, respectively.
 
-## RPC based central controller
+### RPC based central controller
 
 The CentralController implementation that uses gRPC is CentralControllerRpcClient. It talks to a CentralControllerRpcServer which has per-operation controllers.
 
@@ -36,11 +34,16 @@ CentralControllerRpcClient encapsulates a thread that is used to connect to the 
 
 At its core, CentralControllerRpcClient manages a collection of grpc::ClientContexts. Whenever an operation is scheduled through a CentralControllerRpcClient, the created context encapsulates a RequestResultRpcClient, which itself has a grpc::ClientContext at its core. The CentralControllerRpcClient does little more than schedule the callbacks as they come off the work queue (gRPC calls this a CompletionQueue) and shut down all the ClientContexts at exit.
 
-## Local CentralControllers
+### Starting the server
 
-There are two simpler implementations of CentralController; InProcessCentralController and CompatibleCentralController. InProcessCentralController is designed for server processes that do not fork at all, where an RPC system would be wasteful. InProcessCentralController simply encapsulates the per-operation controllers and passes requests directly to them.
+A true central controller process is started when you configure `ExperimentalCentralControllerPort`. This can be a fixed TCP port or, if prefixed with `unix:`, a UNIX domain socket that will be created for you. For various reasons, forking a process in a portable and reliable way is a pain in the neck. The controller server uses _jefftk's_ `ControllerManager`, which ensures that the controller process is restarted if it crashes, but also dies at process exit. The main gRPC server class is `CentralControllerRpcServer`.
 
-There is also CompatibleCentralController, a special-case of InProcessCentralController. This implements the CentralController API using per-operation controllers that do not require an RPC system. These implementations (WorkBoundExpensiveOperationController and NamedLockScheduleRewriteController) are the pre-CentralController code and are generally less sophisticated.
+## Non-RPC CentralController implementations
+
+There are two simpler implementations of CentralController; InProcessCentralController and CompatibleCentralController. InProcessCentralController is designed for server processes that do not fork at all, where an RPC system would be wasteful. InProcessCentralController simply encapsulates the per-operation controllers and passes requests directly to them. At the time of writing it was not used directly in mod_pagespeed.
+
+There is also CompatibleCentralController (a subclass of InProcessCentralController) which is used when there is no real CentralController. It implements the CentralController using per-operation controllers that do not require an RPC system (WorkBoundExpensiveOperationController and NamedLockScheduleRewriteController). These implementations are the pre-CentralController code and are generally less sophisticated.
+
 
 
 
