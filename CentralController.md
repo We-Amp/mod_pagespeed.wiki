@@ -1,4 +1,4 @@
-At the highest possible level, `CentralController` is an abstraction that supports operations that benefit from central scheduling. CentralController was implemented to allow server-wide decision making with these operations, even when running on a server that forks multiple worker processes. It is an abstraction that allows workers to call an API and be oblivious to whether the request is being serviced in the local process or routed over an RPC system for central handling.
+At the highest possible level, `CentralController` is an abstraction that supports operations which may benefit from central scheduling. CentralController was implemented to allow server-wide decision making with these operations, even when running on a server that forks multiple worker processes. It is an abstraction that allows workers to call an API and be oblivious to whether the request is being serviced in the local process or routed over an RPC system for central handling.
 
 At the time of writing, CentralController supported two operations; `ScheduleExpensiveOperation` and `ScheduleRewrite`. Requests for each of these operations are eventually routed to an instance of `ExpensiveOperationController` or `ScheduleRewriteController`, respectively. These will be described in more detail later, but first we discuss CentralController itself.
 
@@ -78,4 +78,4 @@ Note that because of how CentralController is hooked up, a queued rewrite is act
 
 ### NamedLockScheduleRewriteController
 
-This is the implementation that works without a controller process. It uses a `NamedLockManager` to ensure that only one copy of a rewrite is outstanding, but makes not attempt to prioritize rewrites or provide a system-wide limit on the total number of rewrites in-flight.
+This is the implementation that works without a controller process. It uses a `NamedLockManager` to ensure that only one copy of a rewrite is outstanding, but makes no attempt to prioritize rewrites or provide a system-wide limit on the total number of rewrites in-flight.
