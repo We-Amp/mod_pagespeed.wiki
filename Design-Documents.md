@@ -1,0 +1,1 @@
+Links to design documents, explaining changes to mod_pagespeed and ngx_pagespeed.  Some of these have been implemented, some haven't, and they're generally only current as of the date they're marked.
