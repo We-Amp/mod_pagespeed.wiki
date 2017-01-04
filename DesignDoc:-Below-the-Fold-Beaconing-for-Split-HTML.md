@@ -1,5 +1,4 @@
-Below the Fold Beaconing for Split HTML [DRAFT]
-
+# Below the Fold Beaconing for Split HTML [DRAFT]
 Jeff Kaufman, Jud Porter
 
 2013-06-25
