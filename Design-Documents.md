@@ -2,4 +2,5 @@ Links to design documents, explaining changes to mod_pagespeed and ngx_pagespeed
 
 * 2010-04-10 [Resource Cache Extension](https://github.com/pagespeed/mod_pagespeed/wiki/DesignDoc:-Resource-Cache-Extension)
 * 2010-10-?? [Resource Naming](https://github.com/pagespeed/mod_pagespeed/wiki/DesignDoc:-Resource-Naming)
+* 2013-05-20 [Using Scanline as Intermediate Data for Image Rewriting](https://github.com/pagespeed/mod_pagespeed/wiki/DesignDoc:-Using-Scanline-as-Intermediate-Data-for-Image-Rewriting)
 * 2013-06-25 [Below the Fold Beaconing for Split HTML](https://github.com/pagespeed/mod_pagespeed/wiki/DesignDoc:-Below-the-Fold-Beaconing-for-Split-HTML)
