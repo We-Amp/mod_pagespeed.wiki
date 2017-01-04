@@ -35,6 +35,7 @@ We will need 4 image decoders and 3 image encoders for the images we’re curren
 
 ## Benefits of the New Design
 The new design will have lots of advantage compared to the old one:
+
 1. Save of computation. Each image will only be decompressed and compressed once.
 2. Save of memory. In the old design, we decompress the whole image before any processing or compression, so we needed the buffer for the entire image. In the new design, we just need to decompress a scanline or several scanlines unless the image is progressive. Memory is reducSince it supports a small subset of functionality, I wonder if it's aed from O(M*N) to O(M) where M and N are the number of columns and rows, respectively.
 3. Support transcoding between all image formats, and image resizing for all formats.
