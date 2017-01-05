@@ -1,8 +1,6 @@
 # Asynchronous Rewriting Framework
 
-Joshua Marantz
-
-April 2011
+Joshua Marantz, April 2011
 
 ## Background: scaling up mod_pagespeed to CDNs
 
