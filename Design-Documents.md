@@ -3,6 +3,7 @@ Links to design documents, explaining changes to mod_pagespeed and ngx_pagespeed
 * 2016-12-16 [Central Controller](https://github.com/pagespeed/mod_pagespeed/wiki/Design-Doc:-Central-Controller)
 * 2013-06-25 [Below the Fold Beaconing for Split HTML](https://github.com/pagespeed/mod_pagespeed/wiki/DesignDoc:-Below-the-Fold-Beaconing-for-Split-HTML)
 * 2013-05-20 [Using Scanline as Intermediate Data for Image Rewriting](https://github.com/pagespeed/mod_pagespeed/wiki/DesignDoc:-Using-Scanline-as-Intermediate-Data-for-Image-Rewriting)
+* 2011-10-?? [Inline CSS Imports](https://github.com/pagespeed/mod_pagespeed/wiki/Design-Doc:-Inline-CSS-Imports)
 * 2011-08-?? [Automatic Prerendering](https://github.com/pagespeed/mod_pagespeed/wiki/Design-Doc:-Automatic-Prerendering)
 * 2011-04-?? [Asynchronous Rewriting Framework](https://github.com/pagespeed/mod_pagespeed/wiki/Design-Doc:-Asynchronous-Rewriting-Framework)
 * 2011-02-?? [Rewrite Result Metadata Caching](https://github.com/pagespeed/mod_pagespeed/wiki/Design-Doc:-Rewrite-Result-Metadata-Caching)
