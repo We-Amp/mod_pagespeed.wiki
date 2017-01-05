@@ -1,8 +1,6 @@
 # CSS Parsing
 
-Joshua Marantz
-
-November 2010
+Joshua Marantz, November 2010
 
 Many rewrite optimizations manipulate CSS content either inlined in the HTML document or linked as an external resource. Some simple optimizations appear to be possible without parsing the CSS content. For example, we currently have filters to outline and combine CSS which work (almost) by simply copying or concatenating the content blindly. However, as we try to do more advanced optimizations, more intelligent analysis of CSS will be necessary.
 
