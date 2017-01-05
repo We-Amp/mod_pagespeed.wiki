@@ -1,8 +1,6 @@
 # Resource Naming
 
-Joshua Marantz
-
-October 2010
+Joshua Marantz, October 2010
 
 ## Pre-launch URL Naming
 
