@@ -1,8 +1,6 @@
 # Prefetch Proposal
 
-Michael Kleber
-
-January 2011
+Michael Kleber, January 2011
 
 This idea was initiated by Thomas Colthurst, Michael Kleber, Mathieu Gagne.  The idea is to use machine learning to determine which of the hrefs on a page are most likely to be clicked by the user, and put that page and/or its subresources into `<link rel=prefetch>` attributes on this page.
 
