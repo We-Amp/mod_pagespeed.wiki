@@ -1,7 +1,5 @@
 # Below the Fold Beaconing for Split HTML [DRAFT]
-Jeff Kaufman, Jud Porter
-
-2013-06-25
+Jeff Kaufman, Jud Porter, 2013-06-25
 
 The Split Html Rewriter needs to know what portion of the html is below the fold so
 it can deprioritize it.  It currently uses a headless browser to determine this, but that isn't
