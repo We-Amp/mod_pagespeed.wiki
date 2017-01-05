@@ -1,8 +1,6 @@
 # Using Scanline as Intermediate Data for Image Rewriting
 
-Huibao Lin
-
-2013-05-20
+Huibao Lin, 2013-05-20
 
 ## Background
 
