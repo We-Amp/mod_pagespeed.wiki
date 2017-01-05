@@ -1,8 +1,6 @@
 # Rewrite Result Metadata Caching
 
-Maksim Orlovich
-
-February 2011
+Maksim Orlovich, February 2011
 
 ## Overview and rationale
 
