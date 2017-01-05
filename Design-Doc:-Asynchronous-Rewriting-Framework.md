@@ -1,4 +1,4 @@
-# PageSpeed Optimization Libraries Asynchronous Rewriting Framework
+# Asynchronous Rewriting Framework
 
 Joshua Marantz
 
