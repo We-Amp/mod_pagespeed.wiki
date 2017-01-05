@@ -1,8 +1,6 @@
 # Parsing and Rewriting Framework
 
-Joshua Marantz
-
-November 2010
+Joshua Marantz, November 2010
 
 ## Apache Environment
 
