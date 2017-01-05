@@ -1,8 +1,6 @@
 # Central Controller
 
-Steve Hill
-
-December 2016
+Steve Hill, December 2016
 
 At the highest possible level, `CentralController` is an abstraction that supports operations which may benefit from central scheduling. CentralController was implemented to allow server-wide decision making with these operations, even when running on a server that forks multiple worker processes. It is an abstraction that allows workers to call an API and be oblivious to whether the request is being serviced in the local process or routed over an RPC system for central handling.
 
