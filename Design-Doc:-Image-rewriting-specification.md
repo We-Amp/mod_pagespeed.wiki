@@ -1,8 +1,6 @@
 # Image rewriting specification
 
-Joshua Marantz
-
-November 2010
+Joshua Marantz, November 2010
 
 Mostly current design doc: [Using Scanline as Intermediate Data for Image Rewriting](https://github.com/pagespeed/mod_pagespeed/wiki/DesignDoc:-Using-Scanline-as-Intermediate-Data-for-Image-Rewriting)
 
