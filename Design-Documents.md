@@ -1,5 +1,6 @@
 Links to design documents, explaining changes to mod_pagespeed and ngx_pagespeed.  Some of these have been implemented, some haven't, and they're generally only current as of the date they're marked.  In general, it's best to assume that information here is obsolete, but it's useful for understanding why things were done the way they were done.
 
+* 2016-12-16 [Central Controller](https://github.com/pagespeed/mod_pagespeed/wiki/Design-Doc:-Central-Controller)
 * 2013-06-25 [Below the Fold Beaconing for Split HTML](https://github.com/pagespeed/mod_pagespeed/wiki/DesignDoc:-Below-the-Fold-Beaconing-for-Split-HTML)
 * 2013-05-20 [Using Scanline as Intermediate Data for Image Rewriting](https://github.com/pagespeed/mod_pagespeed/wiki/DesignDoc:-Using-Scanline-as-Intermediate-Data-for-Image-Rewriting)
 * 2011-04-?? [Asynchronous Rewriting Framework](https://github.com/pagespeed/mod_pagespeed/wiki/Design-Doc:-Asynchronous-Rewriting-Framework)
