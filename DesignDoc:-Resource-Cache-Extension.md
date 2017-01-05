@@ -1,8 +1,6 @@
 # Resource Cache Extension
 
-Joshua Marantz
-
-2010-04-06
+Joshua Marantz, 2010-04-06
 
 One of the high-value rewrites we can do is to extend the cache TTL of resources, so that there is less traffic between the browser and the server.  This can be done safely by signing the URL based on the content (e.g. sha1 or md5).  This idea begs the question: why doesn't the site owner set a high TTL on their resources in the first place.  The answer is that setting a high cache TTL is challenging for site owners that are trying to incrementally evolve their javascript and css files.
 
