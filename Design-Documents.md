@@ -6,6 +6,7 @@ Ones marked with an `*` are relatively significant and generally still relevant 
 * 2013-06-25 [Below the Fold Beaconing for Split HTML](https://github.com/pagespeed/mod_pagespeed/wiki/DesignDoc:-Below-the-Fold-Beaconing-for-Split-HTML)
 * 2013-05-20 [Using Scanline as Intermediate Data for Image Rewriting](https://github.com/pagespeed/mod_pagespeed/wiki/DesignDoc:-Using-Scanline-as-Intermediate-Data-for-Image-Rewriting) `*`
 * 2013-01-03 [IPRO Metadata Cache Lookup New Design](https://github.com/pagespeed/mod_pagespeed/wiki/Design-Doc:-IPRO-Metadata-Cache-Lookup-New-Design)
+* 2012-12-26 [Critical Image Beaconing](https://github.com/pagespeed/mod_pagespeed/wiki/Design-Doc:-Critical-Image-Beaconing)
 * 2012-12-15 [Property Cache Modifications](https://github.com/pagespeed/mod_pagespeed/wiki/Design-Doc:-Property-Cache-Modifications)
 * 2012-11-28 [Cache Html Rewriter Flow](https://github.com/pagespeed/mod_pagespeed/wiki/Design-Doc:-Cache-Html-Rewriter-Flow)
 * 2012-11-07 [Adding new features to MPS by changing PSOL](https://github.com/pagespeed/mod_pagespeed/wiki/Design-Doc:-Adding-new-features-to-MPS-by-changing-PSOL)
