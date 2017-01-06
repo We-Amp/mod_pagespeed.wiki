@@ -7,6 +7,7 @@ Ones marked with an `*` are relatively significant and generally still relevant 
 * 2013-05-20 [Using Scanline as Intermediate Data for Image Rewriting](https://github.com/pagespeed/mod_pagespeed/wiki/DesignDoc:-Using-Scanline-as-Intermediate-Data-for-Image-Rewriting) `*`
 * 2012-11-28 [Cache Html Rewriter Flow](https://github.com/pagespeed/mod_pagespeed/wiki/Design-Doc:-Cache-Html-Rewriter-Flow)
 * 2012-11-07 [Adding new features to MPS by changing PSOL](https://github.com/pagespeed/mod_pagespeed/wiki/Design-Doc:-Adding-new-features-to-MPS-by-changing-PSOL)
+* 2012-10-07 [Split HTML Rewriter](https://github.com/pagespeed/mod_pagespeed/wiki/Design-Doc:-Split-HTML-Rewriter)
 * 2012-07-19 [Cache invalidation of URL patterns](https://github.com/pagespeed/mod_pagespeed/wiki/Design-Doc:-Cache-invalidation-of-URL-patterns)
 * 2012-03-09 [Flush Subresources Early](https://github.com/pagespeed/mod_pagespeed/wiki/Design-Doc:-Flush-Subresources-Early)
 * 2012-03-05 [Detecting and Fixing Reflows](https://github.com/pagespeed/mod_pagespeed/wiki/Design-Doc:-Detecting-and-Fixing-Reflows)
