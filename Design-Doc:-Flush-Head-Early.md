@@ -1,4 +1,4 @@
-# Flush Head Early Rewriter
+# Flush Head Early
 
 Megha Mohabey, 2012-02-29
 
