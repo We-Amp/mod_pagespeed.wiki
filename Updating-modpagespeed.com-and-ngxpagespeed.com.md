@@ -70,6 +70,7 @@ sudo ln -s  psol-$RELEASE/html /var/www/html/psol
 Verify that your new version is visible on the internet, by browing to http://modpagespeed.com/psol/. Check the version at the top.
 
 If you update `/etc/httpd/conf.d/pagespeed.conf` for any reason, make sure that modpagespeed.com has gzip enabled by adding this stanza:
+
     SetOutputFilter DEFLATE
     SetEnvIfNoCase Request_URI \.(?:gif|jpe?g|png)$ no-gzip
 
@@ -103,4 +104,5 @@ bash <(curl -f -L -sS https://ngxpagespeed.com/install) \
 ```
 
 Then if that succeeds run:
+
     sudo service nginx restart
