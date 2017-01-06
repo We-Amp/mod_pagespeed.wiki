@@ -5,6 +5,7 @@ Links to design documents, explaining changes to mod_pagespeed and ngx_pagespeed
 * 2013-05-20 [Using Scanline as Intermediate Data for Image Rewriting](https://github.com/pagespeed/mod_pagespeed/wiki/DesignDoc:-Using-Scanline-as-Intermediate-Data-for-Image-Rewriting)
 * 2012-07-19 [Cache invalidation of URL patterns](https://github.com/pagespeed/mod_pagespeed/wiki/Design-Doc:-Cache-invalidation-of-URL-patterns)
 * 2012-03-09 [Flush Subresources Early](https://github.com/pagespeed/mod_pagespeed/wiki/Design-Doc:-Flush-Subresources-Early)
+* 2012-03-05 [Detecting and Fixing Reflows](https://github.com/pagespeed/mod_pagespeed/wiki/Design-Doc:-Detecting-and-Fixing-Reflows)
 * 2012-02-29 [Flush Head Early](https://github.com/pagespeed/mod_pagespeed/wiki/Design-Doc:-Flush-Head-Early)
 * 2012-01-10 [Property Cache](https://github.com/pagespeed/mod_pagespeed/wiki/Design-Doc:-Caching-Properties-of-HTML-Files)
 * 2012-01-?? [Javascript Rewriting Ideas](https://github.com/pagespeed/mod_pagespeed/wiki/Design-Doc:-Javascript-rewriting-ideas)
