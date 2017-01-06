@@ -106,3 +106,7 @@ bash <(curl -f -L -sS https://ngxpagespeed.com/install) \
 Then if that succeeds run:
 
     sudo service nginx restart
+
+## Updating SSL certificates
+
+We get our certs via Google.  They'll remind us that our existing certs are expiring, and you should follow the instructions in the email.  This will leave you with `modpagespeed.com.chained.pem` (signed public key, with intermediates, from the ticket) and `modpagespeed.com.key` (private key, from the tool that generated the certificate signing request).  These are valid for both modpagespeed.com and ngxpagespeed.com.  Look at their existing webserver configs to find out where the current keys are, move the current keys to backup locations (foo -> foo.old) and put in the new certs.
