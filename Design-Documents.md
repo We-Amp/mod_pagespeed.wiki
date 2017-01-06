@@ -1,8 +1,10 @@
 Links to design documents, explaining changes to mod_pagespeed and ngx_pagespeed.  Some of these have been implemented, some haven't, and they're generally only current as of the date they're marked.  In general, it's best to assume that information here is obsolete, but it's useful for understanding why things were done the way they were done.
 
-* 2016-12-16 [Central Controller](https://github.com/pagespeed/mod_pagespeed/wiki/Design-Doc:-Central-Controller)
+Ones marked with an `*` are relatively significant and generally still relevant (as of 2017-01-05).
+
+* 2016-12-16 [Central Controller](https://github.com/pagespeed/mod_pagespeed/wiki/Design-Doc:-Central-Controller) `*`
 * 2013-06-25 [Below the Fold Beaconing for Split HTML](https://github.com/pagespeed/mod_pagespeed/wiki/DesignDoc:-Below-the-Fold-Beaconing-for-Split-HTML)
-* 2013-05-20 [Using Scanline as Intermediate Data for Image Rewriting](https://github.com/pagespeed/mod_pagespeed/wiki/DesignDoc:-Using-Scanline-as-Intermediate-Data-for-Image-Rewriting)
+* 2013-05-20 [Using Scanline as Intermediate Data for Image Rewriting](https://github.com/pagespeed/mod_pagespeed/wiki/DesignDoc:-Using-Scanline-as-Intermediate-Data-for-Image-Rewriting) `*`
 * 2012-07-19 [Cache invalidation of URL patterns](https://github.com/pagespeed/mod_pagespeed/wiki/Design-Doc:-Cache-invalidation-of-URL-patterns)
 * 2012-03-09 [Flush Subresources Early](https://github.com/pagespeed/mod_pagespeed/wiki/Design-Doc:-Flush-Subresources-Early)
 * 2012-03-05 [Detecting and Fixing Reflows](https://github.com/pagespeed/mod_pagespeed/wiki/Design-Doc:-Detecting-and-Fixing-Reflows)
@@ -14,7 +16,7 @@ Links to design documents, explaining changes to mod_pagespeed and ngx_pagespeed
 * 2011-11-29 [Prefetching Page Resources](https://github.com/pagespeed/mod_pagespeed/wiki/Design-Doc:-Prefetching-page-resources)
 * 2011-10-?? [Inline CSS Imports](https://github.com/pagespeed/mod_pagespeed/wiki/Design-Doc:-Inline-CSS-Imports)
 * 2011-08-?? [Automatic Prerendering](https://github.com/pagespeed/mod_pagespeed/wiki/Design-Doc:-Automatic-Prerendering)
-* 2011-04-?? [Asynchronous Rewriting Framework](https://github.com/pagespeed/mod_pagespeed/wiki/Design-Doc:-Asynchronous-Rewriting-Framework)
+* 2011-04-?? [Asynchronous Rewriting Framework](https://github.com/pagespeed/mod_pagespeed/wiki/Design-Doc:-Asynchronous-Rewriting-Framework) `*`
 * 2011-02-?? [Rewrite Result Metadata Caching](https://github.com/pagespeed/mod_pagespeed/wiki/Design-Doc:-Rewrite-Result-Metadata-Caching)
 * 2011-01-?? [Prefetch Proposal](https://github.com/pagespeed/mod_pagespeed/wiki/Design-Doc:-Prefetch-Proposal)
 * 2010-11-?? [CSS Parsing](https://github.com/pagespeed/mod_pagespeed/wiki/Design-Doc:-CSS-Parsing)
