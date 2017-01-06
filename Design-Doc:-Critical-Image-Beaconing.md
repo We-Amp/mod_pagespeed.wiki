@@ -1,5 +1,7 @@
 # Critical Image Beaconing
 
+Jud Porter, 2012-12-26
+
 ## Introduction
 
 Critical images are the images displayed "above the fold" on the initial load of the page. By knowing which images on a page are critical, we can make our image rewriters smarter. Currently, critical image information is used by several rewriting filters:
