@@ -5,6 +5,7 @@ Ones marked with an `*` are relatively significant and generally still relevant 
 * 2016-12-16 [Central Controller](https://github.com/pagespeed/mod_pagespeed/wiki/Design-Doc:-Central-Controller) `*`
 * 2013-06-25 [Below the Fold Beaconing for Split HTML](https://github.com/pagespeed/mod_pagespeed/wiki/DesignDoc:-Below-the-Fold-Beaconing-for-Split-HTML)
 * 2013-05-20 [Using Scanline as Intermediate Data for Image Rewriting](https://github.com/pagespeed/mod_pagespeed/wiki/DesignDoc:-Using-Scanline-as-Intermediate-Data-for-Image-Rewriting) `*`
+* 2013-01-15 [Caching compressed content in PSOL](https://github.com/pagespeed/mod_pagespeed/wiki/Design-Doc: Caching-compressed-content-in-PSOL)
 * 2013-01-11 [Embedding Image settings in .pagespeed. URLs](https://github.com/pagespeed/mod_pagespeed/wiki/DesignDoc:-Embedding-Image-settings-in-.pagespeed.-URLs)
 * 2013-01-03 [IPRO Metadata Cache Lookup New Design](https://github.com/pagespeed/mod_pagespeed/wiki/Design-Doc:-IPRO-Metadata-Cache-Lookup-New-Design)
 * 2012-12-26 [Critical Image Beaconing](https://github.com/pagespeed/mod_pagespeed/wiki/Design-Doc:-Critical-Image-Beaconing) `*`
