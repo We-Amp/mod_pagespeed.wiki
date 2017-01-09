@@ -1,5 +1,7 @@
 # Securing Critical CSS Beacons
 
+Jud Porter, 2013-04-13
+
 ## Brief CSS Beacon Background
 
 The prioritize_critical_css filter in mod_pagespeed uses client-side instrumentation to collect the set of critical CSS selectors on pages. We currently decide to instrument a page with beaconing if we have no critical selector info for that page yet, or if the last beacon response is older than the default pcache expiration time (24 hours). These client side beacons are sent as POST requests back to the server. When the beacon is handled by the server, the list of selectors is stored in the property cache. We store the 10 most recent critical selectors sets and use the union of these sets to determine the overall critical CSS.
