@@ -1,5 +1,7 @@
 # HTML Caching + PageSpeed: Use cases
 
+Ilya Grigorik, 2013-04-10
+
 Many sites rely on a caching layer (e.g, Varnish, Squid, built-in Nginx cache, or 3rd party CDN provider) to serve both static assets and HTML, either all the time or only when they get a spike in traffic. The primary motivation is to increase throughput and to shield the (potentially slow or loaded) application servers from having to handle each request. Some examples include:
 
 * Wikipedia caches all content in Squid and Varnish clusters
