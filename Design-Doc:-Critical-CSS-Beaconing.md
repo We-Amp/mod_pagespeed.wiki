@@ -1,6 +1,6 @@
 # Critical CSS Beaconing
 
-Jan-Willem Maessen 2013-03-04
+Jan-Willem Maessen, 2013-03-04
 
 ## Goal
 
