@@ -58,3 +58,4 @@ When pushing to github for a pull request, prefix your branch with your username
 If you're developing mod_pagespeed, here are some other things you're likely to need:
 
 * [Symbolizing backtraces](https://github.com/pagespeed/mod_pagespeed/wiki/Symbolizing-backtraces)
+* [Debugging](https://github.com/pagespeed/mod_pagespeed/wiki/Debugging)
