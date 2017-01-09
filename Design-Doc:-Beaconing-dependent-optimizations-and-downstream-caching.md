@@ -8,7 +8,7 @@ Make beaconing-dependent optimizations (such as lazyload_images, prioritize_crit
 
 ## Background:
 
-Downstream caching feature draft design is in [this document](https://github.com/pagespeed/mod_pagespeed/wiki/Design-Doc:-HTML-Caching-in-PageSpeed-Plan). There are several side-effects to the current approach wrt beaconing-dependent optimizations. If such optimizations are enabled, the same instrumented page may be served to several users (due to being cached in the downstream cache), and we may receive several beacons of which only one is valid, due to the constraints imposed due to [nonces](https://github.com/pagespeed/mod_pagespeed/wiki/Design-Doc:-Securing-Critical-CSS-Beacons). This also means that it takes a long time to get enough beacons to give us confidence in the data we have collected.
+Downstream caching feature draft design is in [this document](https://github.com/pagespeed/mod_pagespeed/wiki/Design-Doc:-HTML-Caching-in-PageSpeed-(Plan)). There are several side-effects to the current approach wrt beaconing-dependent optimizations. If such optimizations are enabled, the same instrumented page may be served to several users (due to being cached in the downstream cache), and we may receive several beacons of which only one is valid, due to the constraints imposed due to [nonces](https://github.com/pagespeed/mod_pagespeed/wiki/Design-Doc:-Securing-Critical-CSS-Beacons). This also means that it takes a long time to get enough beacons to give us confidence in the data we have collected.
 
 ## Solution: (based on discussion with Jeff, Jan and Jud)
 
