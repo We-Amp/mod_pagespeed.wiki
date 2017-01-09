@@ -52,3 +52,9 @@ scripts/build_ngx_pagespeed.sh --devel
 ```
 
 When pushing to github for a pull request, prefix your branch with your username.  For example, I might call a branch `jefftk-fix-submodules`.
+
+# Developing
+
+If you're developing mod_pagespeed, here are some other things you're likely to need:
+
+* [Symbolizing backtraces](https://github.com/pagespeed/mod_pagespeed/wiki/Symbolizing-backtraces)
