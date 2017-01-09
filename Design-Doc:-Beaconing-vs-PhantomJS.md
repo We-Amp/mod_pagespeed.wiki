@@ -38,7 +38,7 @@ Advantages:
 
 * Don’t have to deal with real world variability. (On the flip side, this means limited to 1 browser rendering engine)
 
-Note that all the consumers of the WKH data get it via the property cache, and are largely agnostic to how the data gets into the pcache, so the integration with the rest of the system is straightforward.  Thus in either case, there is not a huge impact on the existing filters that use rendering data.
+Note that all the consumers of the browser data get it via the property cache, and are largely agnostic to how the data gets into the pcache, so the integration with the rest of the system is straightforward.  Thus in either case, there is not a huge impact on the existing filters that use rendering data.
 
 ## Attack Vectors
 
