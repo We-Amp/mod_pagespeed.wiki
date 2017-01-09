@@ -15,6 +15,7 @@ Ones marked with an `*` are relatively significant and generally still relevant 
 * 2013-03-?? [Cache Purge API](https://github.com/pagespeed/mod_pagespeed/wiki/Design-Doc:-Cache-Purge-API)
 * 2013-03-07 [PSOL Console](https://github.com/pagespeed/mod_pagespeed/wiki/Design-Doc:-PSOL-Console)
 * 2013-03-04 [Fully Shared PSOL System Tests](https://github.com/pagespeed/mod_pagespeed/wiki/Design-Doc:-Fully-Shared-PSOL-System-Tests)
+* 2013-02-27 [Beaconing vs PhantomJS](https://github.com/pagespeed/mod_pagespeed/wiki/Design-Doc:-Beaconing-vs-PhantomJS)
 * 2013-02-11 [Shared Apache/Nginx System Tests](https://github.com/pagespeed/mod_pagespeed/wiki/Design-Doc:-Shared-Apache-Nginx-System-Tests)
 * 2013-01-15 [Caching compressed content in PSOL](https://github.com/pagespeed/mod_pagespeed/wiki/Design-Doc: Caching-compressed-content-in-PSOL)
 * 2013-01-11 [Embedding Image settings in .pagespeed. URLs](https://github.com/pagespeed/mod_pagespeed/wiki/Design-Doc:-Embedding-Image-settings-in-.pagespeed.-URLs)
