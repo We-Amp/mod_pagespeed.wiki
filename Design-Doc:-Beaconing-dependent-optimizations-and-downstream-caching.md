@@ -1,5 +1,7 @@
 # Beaconing-dependent-optimizations and downstream-caching
 
+Anupama Dutta, March 2013
+
 ## Objective: 
 
 Make beaconing-dependent optimizations (such as lazyload_images, prioritize_critical_css, etc.) work well with downstream caching feature.
