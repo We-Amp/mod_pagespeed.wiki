@@ -1,5 +1,7 @@
 # PSOL Console
 
+Shawn Ligocki, 2013-03-07
+
 The PSOL Console will be a webmaster-facing website that brings together all information that we’d like to let webmasters know about their PSOL installation: health, effectiveness, tips, etc.
 
 The initial motivation is to provide actionable feedback to webmasters on what they can do to make PSOL more effective on their site (enabling more domains, using longer Cache-Control headers, etc.).
