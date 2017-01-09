@@ -5,6 +5,7 @@ Ones marked with an `*` are relatively significant and generally still relevant 
 * 2016-12-16 [Central Controller](https://github.com/pagespeed/mod_pagespeed/wiki/Design-Doc:-Central-Controller) `*`
 * 2013-06-25 [Below the Fold Beaconing for Split HTML](https://github.com/pagespeed/mod_pagespeed/wiki/Design-Doc:-Below-the-Fold-Beaconing-for-Split-HTML)
 * 2013-05-20 [Using Scanline as Intermediate Data for Image Rewriting](https://github.com/pagespeed/mod_pagespeed/wiki/Design-Doc:-Using-Scanline-as-Intermediate-Data-for-Image-Rewriting) `*`
+* 2013-03-07 [PSOL Console](https://github.com/pagespeed/mod_pagespeed/wiki/Design-Doc:-PSOL-Console)
 * 2013-03-04 [Fully Shared PSOL System Tests](https://github.com/pagespeed/mod_pagespeed/wiki/Design-Doc:-Fully-Shared-PSOL-System-Tests)
 * 2013-02-11 [Shared Apache/Nginx System Tests](https://github.com/pagespeed/mod_pagespeed/wiki/Design-Doc:-Shared-Apache-Nginx-System-Tests)
 * 2013-01-15 [Caching compressed content in PSOL](https://github.com/pagespeed/mod_pagespeed/wiki/Design-Doc: Caching-compressed-content-in-PSOL)
