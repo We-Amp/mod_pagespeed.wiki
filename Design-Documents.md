@@ -6,10 +6,10 @@ Ones marked with an `*` are relatively significant and generally still relevant 
 * 2013-06-25 [Below the Fold Beaconing for Split HTML](https://github.com/pagespeed/mod_pagespeed/wiki/Design-Doc:-Below-the-Fold-Beaconing-for-Split-HTML)
 * 2013-05-20 [Using Scanline as Intermediate Data for Image Rewriting](https://github.com/pagespeed/mod_pagespeed/wiki/Design-Doc:-Using-Scanline-as-Intermediate-Data-for-Image-Rewriting) `*`
 * 2013-05-16 [UserAgent classes for fragmenting cached rewritten HTML](https://github.com/pagespeed/mod_pagespeed/wiki/Design-Doc:-UserAgent-classes-for-fragmenting-cached-rewritten-HTML)
+* 2013-04-12 [Securing Critical CSS Beacons](https://github.com/pagespeed/mod_pagespeed/wiki/Design-Doc:-Securing-Critical-CSS-Beacons)
 * 2013-04-10 [HTML Caching + PageSpeed: Use cases](https://github.com/pagespeed/mod_pagespeed/wiki/Design-Doc:-HTML-Caching-plus-PageSpeed)
 * 2013-04-08 [HTML Caching in PageSpeed (Plan)](https://github.com/pagespeed/mod_pagespeed/wiki/Design-Doc:-HTML-Caching-in-PageSpeed-(Plan))
 * 2013-04-?? [Beaconing dependent optimizations and downstream caching](https://github.com/pagespeed/mod_pagespeed/wiki/Design-Doc:-Beaconing-dependent-optimizations-and-downstream-caching)
-* 2013-04-12 [Securing Critical CSS Beacons](https://github.com/pagespeed/mod_pagespeed/wiki/Design-Doc:-Securing-Critical-CSS-Beacons)
 * 2013-03-21 [Flushing individual cache entries in mod_pagespeed](https://github.com/pagespeed/mod_pagespeed/wiki/Design-Doc:-Flushing-individual-cache-entries-in-mod_pagespeed)
 * 2013-03-14 [HTML Caching in PageSpeed](https://github.com/pagespeed/mod_pagespeed/wiki/Design-Doc:-HTML-Caching-in-PageSpeed)
 * 2013-03-?? [Cache Purge API](https://github.com/pagespeed/mod_pagespeed/wiki/Design-Doc:-Cache-Purge-API)
