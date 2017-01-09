@@ -67,7 +67,7 @@ c) Varnish purge API access for HTML URLs that need to be purged by the webmaste
 
 3. Caching some information within pagespeed (using other caching layers for storing the actual rewritten HTML responses):
 
-We could add support for a local map (bloom filter?) [may even be just a pcache lookup in case of MPS and PSS] allowing direct lookup (non-async) that determines whether we are in a position to generate a fully rewritten entry for the HTML or not, and use that information to provide more accurate TTLs (i.e. lower TTLs for partially rewritten HTML and larger TTLs for fully rewritten ones).
+We could add support for a local map (bloom filter?) [may even be just a pcache lookup in case of MPS and NPS] allowing direct lookup (non-async) that determines whether we are in a position to generate a fully rewritten entry for the HTML or not, and use that information to provide more accurate TTLs (i.e. lower TTLs for partially rewritten HTML and larger TTLs for fully rewritten ones).
 
 4. Handing cookies: When caching within pagespeed or externally, whenever there is some caching logic in the external caching layer related to cookies, we might need a flow of the following kind:
 
