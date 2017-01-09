@@ -1,1 +1,0 @@
-Moved to https://github.com/pagespeed/mod_pagespeed/wiki/Work-Prioritization
