@@ -5,7 +5,7 @@ Ones marked with an `*` are relatively significant and generally still relevant 
 * 2016-12-16 [Central Controller](https://github.com/pagespeed/mod_pagespeed/wiki/Design-Doc:-Central-Controller) `*`
 * 2013-06-25 [Below the Fold Beaconing for Split HTML](https://github.com/pagespeed/mod_pagespeed/wiki/Design-Doc:-Below-the-Fold-Beaconing-for-Split-HTML)
 * 2013-05-20 [Using Scanline as Intermediate Data for Image Rewriting](https://github.com/pagespeed/mod_pagespeed/wiki/Design-Doc:-Using-Scanline-as-Intermediate-Data-for-Image-Rewriting) `*`
-* 2013-04-13 [Securing Critical CSS Beacons](https://github.com/pagespeed/mod_pagespeed/wiki/Design-Doc:-Securing-Critical-CSS-Beacons)
+* 2013-04-12 [Securing Critical CSS Beacons](https://github.com/pagespeed/mod_pagespeed/wiki/Design-Doc:-Securing-Critical-CSS-Beacons)
 * 2013-03-21 [Flushing individual cache entries in mod_pagespeed](https://github.com/pagespeed/mod_pagespeed/wiki/Design-Doc:-Flushing-individual-cache-entries-in-mod_pagespeed)
 * 2013-03-14 [HTML Caching in PageSpeed](https://github.com/pagespeed/mod_pagespeed/wiki/Design-Doc:-HTML-Caching-in-PageSpeed)
 * 2013-03-?? [Cache Purge API](https://github.com/pagespeed/mod_pagespeed/wiki/Design-Doc:-Cache-Purge-API)
