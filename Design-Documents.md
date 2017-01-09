@@ -6,6 +6,7 @@ Ones marked with an `*` are relatively significant and generally still relevant 
 * 2013-06-25 [Below the Fold Beaconing for Split HTML](https://github.com/pagespeed/mod_pagespeed/wiki/Design-Doc:-Below-the-Fold-Beaconing-for-Split-HTML)
 * 2013-05-20 [Using Scanline as Intermediate Data for Image Rewriting](https://github.com/pagespeed/mod_pagespeed/wiki/Design-Doc:-Using-Scanline-as-Intermediate-Data-for-Image-Rewriting) `*`
 * 2013-03-21 [Flushing individual cache entries in mod_pagespeed](https://github.com/pagespeed/mod_pagespeed/wiki/Design-Doc:-Flushing-individual-cache-entries-in-mod_pagespeed)
+* 2013-03-14 [HTML Caching in PageSpeed](https://github.com/pagespeed/mod_pagespeed/wiki/Design-Doc:-HTML-Caching-in-PageSpeed)
 * 2013-03-?? [Cache Purge API](https://github.com/pagespeed/mod_pagespeed/wiki/Design-Doc:-Cache-Purge-API)
 * 2013-03-07 [PSOL Console](https://github.com/pagespeed/mod_pagespeed/wiki/Design-Doc:-PSOL-Console)
 * 2013-03-04 [Fully Shared PSOL System Tests](https://github.com/pagespeed/mod_pagespeed/wiki/Design-Doc:-Fully-Shared-PSOL-System-Tests)
