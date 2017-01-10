@@ -1,0 +1,3 @@
+Documentation for mod_pagespeed and ngx_pagespeed is in [`mod_pagespeed/doc`](https://github.com/pagespeed/mod_pagespeed/tree/master/doc) and is served [from modpagespeed.com/doc](https://modpagespeed.com/doc).  It's almost all static html, except that it uses server-side includes for the headers and footers.  This means as long as you're not working on those you can do development by just loading the docs in a web browser off the file system.
+
+To deploy doc changes, see [deploying user-facing doc changes](https://github.com/pagespeed/mod_pagespeed/wiki/Updating-modpagespeed.com-and-ngxpagespeed.com#deploying-user-facing-doc-changes).
