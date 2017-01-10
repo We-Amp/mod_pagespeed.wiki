@@ -59,4 +59,5 @@ If you're developing mod_pagespeed, here are some other things you're likely to 
 
 * [Debugging](https://github.com/pagespeed/mod_pagespeed/wiki/Debugging)
 * [Travis](https://github.com/pagespeed/mod_pagespeed/wiki/Travis): continuous integration system that runs our tests automatically on commits and PRs
+* [Slurping](https://github.com/pagespeed/mod_pagespeed/wiki/Slurping)
 * [Symbolizing backtraces](https://github.com/pagespeed/mod_pagespeed/wiki/Symbolizing-backtraces)
