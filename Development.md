@@ -6,7 +6,7 @@
 
 2) [Fork](https://help.github.com/articles/fork-a-repo/) the [ngx_pagespeed](https://github.com/pagespeed/mod_pagespeed/) and [mod_pagespeed](https://github.com/pagespeed/mod_pagespeed/) repos
 
-(Note: if you're a committer, you can skip the forking step.)
+(Note: if you're a committer, skip the forking and see below instead.)
 
 3) Set up a development client:
 
