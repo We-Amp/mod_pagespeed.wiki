@@ -140,7 +140,13 @@ install/build_on_vm.sh --build_branch=$BRANCH -- --32bit --skip_psol
 
 ## Building the source tarball
 
-This is what the OpenSUSE maintainer builds from. Our build currently depends on OpenSSL 1.0.2 which our Ubuntu 14LTS lacks. You must build the tarball against a local build of OpenSSL 1.0.2:
+This is what the OpenSUSE maintainer builds from, and potentially other distributions might use this as well.
+
+First check out the branch you're working on:
+
+    git checkout NN
+
+Our build currently depends on OpenSSL 1.0.2 which our Ubuntu 14LTS lacks. You must build the tarball against a local build of OpenSSL 1.0.2:
 
 ```
 cd /tmp
@@ -150,14 +156,16 @@ cd openssl-1.0.2j
 ./config --prefix=/tmp/openssl shared && make && make install
 cd RELEASE-CLIENT-DIRECTORY
 SSL_CERT_DIR=/etc/ssl/certs PKG_CONFIG_PATH=/tmp/openssl/lib/pkgconfig LD_LIBRARY_PATH=/tmp/openssl/lib \ 
-  devel/build_release_tarball.sh $RELEASE beta
+  devel/build_release_tarball.sh beta
 ```
 
 Or, if you're on a system that does have OpenSSL >= 1.0.2, you can just run:
 
 ```
-devel/build_release_tarball.sh $RELEASE beta
+devel/build_release_tarball.sh beta
 ```
 
 [need to opensource build_release_tarball.sh]
 [working here]
+
+# Load tests
