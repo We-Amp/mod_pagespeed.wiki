@@ -171,4 +171,129 @@ At this point, your `~/release/VERSION` should contain:
 
 # Load tests
 
-[working here]
+_Point releases should only contain changes small enough that they shouldn't be performance relevant, and so can generally skip load tests.  If you're doing a feature release, though, you definitely need to run load tests._
+
+We have two kinds of load tests: one that tries to run PageSpeed in full, like in real usage, and another test that runs a series of microbenchmarks.  We call these the "load test" and the "siege tests" though really they're all load tests.
+
+The goal of load testing is to make sure our performance doesn't go down over time as we add features and things get more complex.  Because machines vary over time, to get an apples-to-apples comparison we run load tests for the previous release and the current release.
+
+First we need to get copies of the two `.so` files to compare: the currently released beta version and the version you're preparing to release.  These are in the `.deb` files, so we need to get those first:
+
+* For the most recent beta, download `https://dl-ssl.google.com/dl/linux/direct/mod-pagespeed-beta_current_amd64.deb`
+* For your current release: this should be `~/release/VERSION/mod-pagespeed-beta_VERSION-r0_amd64.deb`
+
+Now we can use `devel/extract_so_from_deb.sh` to pull the apache 2.2 and 2.4 .so files out:
+
+```
+$ ls
+mod-pagespeed-beta_VERSION-r0_amd64.deb
+mod-pagespeed-beta_current_amd64.deb
+
+$ .../net/instaweb/scripts/extract_so_from_deb.sh mod-pagespeed-beta_VERSION-r0_amd64.deb
+The .so files are:
+  /tmp/tmp.AbrjbobkzA/mod_pagespeed.so
+  /tmp/tmp.AbrjbobkzA/mod_pagespeed_ap24.so
+
+$ cp /tmp/tmp.AbrjbobkzA/mod_pagespeed.so VERSION-mod_pagespeed.so
+$ cp /tmp/tmp.AbrjbobkzA/mod_pagespeed_ap24.so VERSION-mod_pagespeed_ap24.so
+
+... repeat for the other deb ...
+
+$ ls .*.so
+VERSION-mod_pagespeed_ap24.so
+VERSION-mod_pagespeed.so
+CURRENT-mod_pagespeed_ap24.so
+CURRENT-mod_pagespeed.so
+```
+
+## Traditional load tests
+
+The traditional load test needs a corpus.  There's one that Google uses internally that can't be open sourced for IP reasons, but as of 2017-01-11 Maks is writing an open-source corpus generator: https://github.com/pagespeed/mod_pagespeed/pull/1473
+
+For now I'll assume you have a corpus in `/path/to/corpus`
+
+This load test selects pages and resources from the corpus and loads them in a random order.  Best not to do anything else with your machine at the same time, to get more reproducible results.  To start it run:
+
+    devel/mps_load_test.sh -custom_so /path/to/so_to_test /path/to/corpus
+
+At the end it prints out the queries-per-second, a histogram of response codes, and greps the Apache error_log for "exit signal".  The presence of such text should be investigated.  Absence of such makes us happy.
+
+To get comparisons across versions you'll need to make a pair of config files that should give similar behavior.  For example, if we added a new feature that's optional and slow, we should make sure that we're not load testing with that feature on.
+
+Run the load test with both the new version and the old version, and send the QPS numbers to pagespeed-dev@googlegroups.com.  If there's a major regression, figure out what it is, bisecting if necessary.  With 1.10 we saw a qps decrease that, on bisecting, turned out to be us removing an extra layer of caching from our slurp, which was a load-test specific change.  (And then by the time we cut the final version we had merged some last-minute changes with large QPS improvements.)
+
+### Multiple Apache Versions
+
+Please load-test using multiple Apache version & MPMs.  These can all be built using `install/build_development_apache.sh`, which builds a new `~/apache2` with the version you specify.  For example:
+
+```
+install/build_development_apache.sh 2.2 prefork
+[run load tests for both new and old versions]
+install/build_development_apache.sh 2.2 worker
+[run ...]
+install/build_development_apache.sh 2.4 event
+```
+
+### What if there are crashes?
+
+We need to resolve crashes before releasing.  Rare shutdown crashes might be ok in some cases, since the way we run arbitrary duration background optimization tasks isn't a good fit for graceful restarts, but if you run into anything like this make sure everyone else on pagespeed-dev@ is ok with you continuing.
+
+### What if I don't get the expected QPS?
+
+You really need to stop and consider that the release might be broken performance-wise. It is pretty important that we don't ruin performance in the pursuit of features!
+
+## Siege tests
+
+To run the siege load tests, just do `devel/siege/siege_all.sh`
+
+[TODO: doc how to run this with custom `.so`s.]
+
+# ngx_pagespeed release
+
+Follow https://github.com/pagespeed/ngx_pagespeed/wiki/creating-a-release but don't tag `latest-beta` until we're ready to go live.
+
+# Documentation changes
+
+## Update versions
+
+When we release all our recent work moves from `UNRELEASED` to a specific version.  So run:
+
+    RELEASE=a.b.c.d
+    sed -i -e "s/\<UNRELEASED\>/$RELEASE/" $(grep -rwl UNRELEASED .)
+
+amd send it out for review.
+
+## Examples tarball
+
+We need to tar up the examples directory to copy up to modpagespeed.com:
+
+    cd mod_pagespeed/install
+    tar -czf mod_pagespeed_examples.tar.gz mod_pagespeed_example/
+
+# Make sure everything is ready
+
+Before asking google to make things live, make sure:
+
+* the release notes are approved and ready to be deployed
+* the documentation changes are ready to go in
+* the announcement emails are drafted
+* the mps examples tarball is ready to deploy
+
+# Google internal steps
+
+Now people at google need to follow the google-internal release docs to:
+
+* sign binaries
+* put binaries on `dl.google.com`
+* stage the linux repos
+  * they won't deploy the changes until it's time to announce
+
+# Time to announce:
+
+* tell google to deploy the linux repo changes
+* update modpagespeed.com and ngxpagespeed.com to the new version
+* submit the release notes and documentation pull requests, and deploy them to modpagespeed.com
+* deploy the examples tarball to modpagespeed.com and ngxpagespeed.com following [our doc](https://github.com/pagespeed/mod_pagespeed/wiki/Updating-modpagespeed.com-and-ngxpagespeed.com#when-doing-a-release)
+* send out the announcement emails to mod-pagespeed-announce and ngx-pagespeed-announce, ccing mod-pagespeed-discuss and ngx-pagespeed-discuss
+* retag `latest-[beta|stable]` for both mod_pagespeed and ngx_pagespeed
+* update https://github.com/pagespeed/mod_pagespeed/issues/968 with a new source tarball link
