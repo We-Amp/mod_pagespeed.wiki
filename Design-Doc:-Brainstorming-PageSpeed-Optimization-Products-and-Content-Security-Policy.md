@@ -23,9 +23,12 @@ A user can ask PSOL to move resources to a CDN. The interaction here is pretty s
 Whenever a resource is optimized, it is given a new name that encodes the optimization performed, and a content-hash of the result (this permits the optimized version to be given a very long cache time: if a new version needs to be generated due to original or settings change, it will get a different URL unless it somehow manages to be bit-identical). For example, http://www.modpagespeed.com/mod_pagespeed_example/images/Puzzle.jpg might get changed into http://www.modpagespeed.com/mod_pagespeed_example/images/256x192xPuzzle.jpg.pagespeed.ic.LxXAhtOwRv.webp
 
 This is important since if the original page’s CSP specified the exact the URL, the modified page will not work right without also explicitly permitting the rewritten URL. The URL, however, cannot be predicted with certainty. Three options seem possible:
+
 1. Relax the security policy to be directory level
 2. Try to predict the optimized URL from history (taking UA-dependent optimizations into account), set CSP headers based on prediction, and if it fails to match do not use the optimized resource. (This may be hard to implement in part to things that undergo multiple optimizations with intermediate results)
-3. Block the rewrite if existing policy is too narrow to permit it --- so if the policy was directory-level it would go through, but if an exact file was required, it will not.
+3. Block the rewrite if existing policy is too narrow to permit it &mdash; so if the policy was directory-level it would go through, but if an exact file was required, it will not.
+
+Thinking some, I think checking things against existing policy is a must-have since we don't know where an injection hole may be: it may be before us (seems likely with e.g. PHP), so it may be the case that we can't actually trust the input HTML, so we should also be careful not to "legalize" anything that wasn't accepted by policy already when rewriting it.
 
 ### Library Canonicalization
 PSOL can be told to replace load of common libraries (e.g. jQuery) with a version on a CDN (e.g. Google Hosted Libraries). This is a variant of above &mdash; some URLs may get mapped to some other URLs, with pretty much the same issues.
@@ -44,12 +47,14 @@ The spec offers a nonce mechanism to permit such usage, however we have to be ca
 
 ### Transformation of Already Inline Resources
 If an inline script or style already has a hash, it needs to be updated if the contents are altered by PSOL. There are two potential implementation difficulties:
+
 1. The opening tag should not be flushed out to the wire before the content + end tag are.
 2. Hash computation may be affected by whitespace; and it’s extremely unlikely PSOL’s HTML parser gets whitespace folding the same as the browser. When the content is minified this will likely be moot (since leading/trailing whitespace will be removed anyway), but if the only change to content is due to rewriting of URLs it’s possible that computing the new hash precisely may be difficult. Perhaps switching to a nonce may be an acceptable alternative.
+
 We also need to be sure that the original hash matched before updating it, so we perhaps cannot escape potential whitespace issues.
 
 ### Issues Affecting Synthesized Scripts
-If I understand the spec correctly, on* attributes, style= attributes can’t be used unless there is an `unsafe-inline` policy. The former should probably be using a listener anyway; the latter &mdash; if PSOL uses any &mdash; would be hard to replace, however.
+If I understand the spec correctly, on* attributes, style= attributes can’t be used unless there is an `unsafe-inline` policy (though CSP revision 3 adds `unsafe-hashed-attributes`, which might help). The former should probably be using a listener anyway; the latter &mdash; if PSOL uses any &mdash; would be hard to replace, however.
 
 Any `<script>` tags synthesized would have to be annotated with the nonce, which we would have to wire through somehow. Details of how that happens might matter; we need to be careful not to expose it to anywhere an attacker may see (it’s already visible to scripts, at least).
 
