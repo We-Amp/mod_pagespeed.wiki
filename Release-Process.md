@@ -117,7 +117,7 @@ We normally build the following files for release on `dl.google.com`:
 
 We build these on GCE instances
 
-## Building mod_pagespeed rpms and debs
+## Building mod_pagespeed rpms, debs, and PSOL tarballs
 
 Note: if you're internal to google you already have the cloud sdk and a gcloud project; see the internal release supplement doc.
 
@@ -146,26 +146,29 @@ First check out the branch you're working on:
 
     git checkout NN
 
-Our build currently depends on OpenSSL 1.0.2 which our Ubuntu 14LTS lacks. You must build the tarball against a local build of OpenSSL 1.0.2:
+Then run:
 
-```
-cd /tmp
-wget https://www.openssl.org/source/openssl-1.0.2j.tar.gz  # Or newer
-tar -xzvf openssl-1.0.2j.tar.gz
-cd openssl-1.0.2j
-./config --prefix=/tmp/openssl shared && make && make install
-cd RELEASE-CLIENT-DIRECTORY
-SSL_CERT_DIR=/etc/ssl/certs PKG_CONFIG_PATH=/tmp/openssl/lib/pkgconfig LD_LIBRARY_PATH=/tmp/openssl/lib \ 
-  devel/build_release_tarball.sh beta
-```
+    devel/build_release_tarball.sh <beta|stable>
 
-Or, if you're on a system that does have OpenSSL >= 1.0.2, you can just run:
+This will install deps, build a tarball, check that it compiles, and run tests on it.  It puts the tarball in `~/release/VERSION/`.
 
-```
-devel/build_release_tarball.sh beta
-```
+[note: this is written assuming https://github.com/pagespeed/mod_pagespeed/pull/1474 lands without interface changes]
 
-[need to opensource build_release_tarball.sh]
-[working here]
+## Verify status
+
+At this point, your `~/release/VERSION` should contain:
+
+* OS packages:
+  * `mod-pagespeed-[beta|stable]-VERSION-0.i386.rpm`
+  * `mod-pagespeed-[beta|stable]-VERSION-0.x86_64.rpm`
+  * `mod-pagespeed-[beta|stable]_VERSION-r0_amd64.deb`
+  * `mod-pagespeed-[beta|stable]_VERSION-r0_i386.deb`
+* PSOL binary tarballs:
+  *
+  *
+* Source tarball:
+  * `mod-pagespeed-[beta|stable]-VERSION-r0.tar.bz2`
 
 # Load tests
+
+[working here]
