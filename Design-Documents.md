@@ -2,6 +2,7 @@ Links to design documents, explaining changes to mod_pagespeed and ngx_pagespeed
 
 Ones marked with an `*` are relatively significant and generally still relevant (as of 2017-01-05).
 
+* 2017-01-11 [Thoughts on what's needed to support CSP properly](https://github.com/pagespeed/mod_pagespeed/wiki/Design-Doc:-Brainstorming-PageSpeed-Optimization-Products-and-Content-Security-Policy)
 * 2016-12-16 [Central Controller](https://github.com/pagespeed/mod_pagespeed/wiki/Design-Doc:-Central-Controller) `*`
 * 2013-06-25 [Below the Fold Beaconing for Split HTML](https://github.com/pagespeed/mod_pagespeed/wiki/Design-Doc:-Below-the-Fold-Beaconing-for-Split-HTML)
 * 2013-05-20 [Using Scanline as Intermediate Data for Image Rewriting](https://github.com/pagespeed/mod_pagespeed/wiki/Design-Doc:-Using-Scanline-as-Intermediate-Data-for-Image-Rewriting) `*`
