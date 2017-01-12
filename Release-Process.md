@@ -270,6 +270,33 @@ We need to tar up the examples directory to copy up to modpagespeed.com:
     cd mod_pagespeed/install
     tar -czf mod_pagespeed_examples.tar.gz mod_pagespeed_example/
 
+## PSOL documentation
+
+First, install doxygen:
+
+    sudo apt-get install doxygen
+
+Build the documentation from an open-source client synced to the same revision as the released code (for branch 34, you will need to copy the devel/ directory from master):
+
+    cd devel
+    make doxygen
+
+This creates psol_doc.tar.gz in the git root. Copy that to `modpagepseed.com` and install it:
+
+```
+scp psol_doc.tar.gz modpagespeed@modpagespeed.com:
+ssh modpagespeed@modpagespeed.com
+cd /var/www/html
+mkdir psol-$RELEASE
+cd psol-$RELEASE
+tar xzf ~/psol_doc.tar.gz
+chmod -R a+rX .
+cd ..
+ln -Tsf psol-$RELEASE/html psol
+```
+
+Verify that your new version is visible on the internet, by browsing to http://modpagespeed.com/psol/. Check the version at the top.
+
 # Make sure everything is ready
 
 Before asking google to make things live, make sure:
