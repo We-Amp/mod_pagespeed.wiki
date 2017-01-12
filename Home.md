@@ -7,4 +7,5 @@ PageSpeed is open source, developed by Googlers, contractors, and independent co
 Things that are in the process of being moved from the google-internal wiki, and aren't fully organized yet:
 * [Design Documents](https://github.com/pagespeed/mod_pagespeed/wiki/Design-Documents)
 * [Development](https://github.com/pagespeed/mod_pagespeed/wiki/Development)
+* [Release Process](https://github.com/pagespeed/mod_pagespeed/wiki/Release-Process)
 * [Updating modpagespeed.com and ngxpagespeed.com](https://github.com/pagespeed/mod_pagespeed/wiki/Updating-modpagespeed.com-and-ngxpagespeed.com)
