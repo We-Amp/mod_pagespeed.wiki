@@ -11,8 +11,13 @@ We have two kinds of releases:
 
 1. Feature releases: cut a new branch off of `master`, which contains all work up to this point.
 2. Point release: patch a few small changes onto an existing branch.
+3. Stable release: re-release an existing beta release as stable.
 
-For example, release [1.9.32.1](http://modpagespeed.com/doc/release_notes#release_1.9.32.1-beta) was a feature release, and all later 1.9.x.x releases ([1.9.31.2](http://modpagespeed.com/doc/release_notes#release_1.9.32.2-beta) through [1.9.32.14](http://modpagespeed.com/doc/release_notes#release_1.9.32.14-stable)) were point releases.
+For example:
+
+* Release [1.9.32.1](http://modpagespeed.com/doc/release_notes#release_1.9.32.1-beta) was a feature release
+* All later 1.9.x.x releases ([1.9.31.2](http://modpagespeed.com/doc/release_notes#release_1.9.32.2-beta) through [1.9.32.14](http://modpagespeed.com/doc/release_notes#release_1.9.32.14-stable)) were point releases.
+* Release 1.9.32.3 was released as [beta](http://modpagespeed.com/doc/release_notes#release_1.9.32.3-beta) on 2015-01-05 and re-released as [stable](http://modpagespeed.com/doc/release_notes#release_1.9.32.3-stable) on 2015-01-14.
 
 A feature release is generally a lot more work to get out, because we've made larger changes and it's more likely that something has broken that needs to be fixed before releasing.  A point release, on the other hand, should be as small as possible to minimize the risk of breaking one thing while fixing another.  Often this means we'll fix a bug two ways if the real fix involves a refactor: release a minimal fix for a point release, and put the larger refactor on master for the future.
 
@@ -83,6 +88,10 @@ If you're making a point release, say 1.13.35.7, then first check out the branch
     git push
 
 Then update `net/instaweb/public/VERSION` to increment the patch number.
+
+## Stable releases: no code changes
+
+When re-releasing a beta release as stable we don't make any code changes, we just run the commands below with `stable` instead of `beta`.
 
 # Release Notes
 
