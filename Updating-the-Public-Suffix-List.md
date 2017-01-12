@@ -21,7 +21,7 @@ Then edit `domain-registry-provider/src/third_party/effective_tld_names/README.d
 
 Then commit, push to github, and get your change reviewed.  For example, here's the PR from the last time I did this: [domain-registry-provider#6](https://github.com/pagespeed/domain-registry-provider/pull/6).
 
-## Updating PSOL's DRP dep
+## Updating PSOL's DRP dependency
 
 Once your review is done and your PR is merged, it's time to tell PSOL to use the new DRP.
 
