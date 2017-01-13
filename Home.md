@@ -1,4 +1,4 @@
-PageSpeed is open source, developed by Googlers, contractors, and independent contributors.  We'd love to have your help!  Ways you can be helpful:
+PageSpeed is open source, developed by people inside and outside Google.  We'd love to have your help!  Ways you can be helpful:
 
 * File bugs: [mod_pagespeed and PSOL issues](https://github.com/pagespeed/mod_pagespeed/issues), [ngx_pagespeed issues](https://github.com/pagespeed/ngx_pagespeed/issues)
 * Answer questions on the mailing lists: [mod-pagespeed-discuss](https://groups.google.com/forum/#!forum/mod-pagespeed-discuss) and [ngx-pagespeed-discuss](https://groups.google.com/forum/#!forum/ngx-pagespeed-discuss)
