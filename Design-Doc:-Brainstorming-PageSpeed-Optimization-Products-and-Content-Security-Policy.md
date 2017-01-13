@@ -61,5 +61,11 @@ Any `<script>` tags synthesized would have to be annotated with the nonce, which
 ### Effects of CSP on Page Semantics
 `base-uri` restrictions can alter domain resolution behavior (making certain `<base>` tags inoperable). This is potentially trouble since we can end up in scenarios where a specific UA not supporting base-uri restrictions results in different URL resolution across user agents, which may matter for page correctness.
 
+### The trickiest case: recursive optimization of CSS
+
+The CSP policy applies to an entire page, which means restrictions it imposes on the CSS are with the HTML. This means two things:
+1) We have to encode them in the URL for .pagespeed. resources
+2) IPRO can't really do anything recursive if CSP is present, since we will not have a policy available at the time, so we could conceivably optimize an image to a URL the policy won't permit, or, worse, inline a CSS that would have been blocked by the policy.
+
 ### General Implementation Notes
 An implementation would need to keep track of both `default-src` and other policies accurately at each point; expansions of type-specific policies may require copying over of `default-src`.
