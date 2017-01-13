@@ -10,7 +10,7 @@ We use a single shared login for each server.  The usernames and passwords are i
 
 ## Deploying user-facing doc changes.
 
-When making a change to the [user facing docs](https://github.com/pagespeed/mod_pagespeed/wiki/User-facing-documentation), which are in `mod_pagespeed/doc` and served under [modpagespeed.com/doc/](https://modpagespeed.com/doc/), do:
+When making a change to the [user facing docs](https://github.com/pagespeed/mod_pagespeed/wiki/User-facing-documentation), which are in `mod_pagespeed/html/doc` and served under [modpagespeed.com/doc/](https://modpagespeed.com/doc/), do:
 
 ```
 ssh USER@modpagespeed.com
