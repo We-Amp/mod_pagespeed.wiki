@@ -35,8 +35,10 @@ make apache_debug_smoke_test  # system tests
 make apache_debug_leak_test  # unit tests and smoke tests under valgrind
 ./checkin  # those tests, and many more, very slow
 
+cd ~/ngx_pagespeed/testing_dependencies/nginx
+make && make install
 cd ~/ngx_pagespeed/
-test/run_tests.sh
+test/run_tests.sh testing-dependencies/mod_pagespeed/ nginx/sbin/nginx
 ```
 
 6) Submit your changes back as a pull request.  You'll need to make separate pull requests for ngx_pagespeed and mod_pagespeed changes
