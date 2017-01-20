@@ -3,14 +3,18 @@ One of the most useful tools for debugging PageSpeed is just to start a server, 
 # Starting the server
 ## Apache
 
+```
 cd mod_pagespeed/devel/
 make apache_install_conf && make apache_debug_restart
+```
 
 ## Nginx
 
+```
 cd ngx_pagespeed/
 scripts/rebuild.sh
 RUN_TESTS=false test/run_tests.sh
+```
 
 # Sending queries
 
