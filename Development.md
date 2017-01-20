@@ -58,6 +58,7 @@ When pushing to github for a pull request, prefix your branch with your username
 
 If you're developing mod_pagespeed, here are some other things you're likely to need:
 
+* [Standing up a development server](https://github.com/pagespeed/mod_pagespeed/wiki/Standing-up-a-development-server)
 * [Debugging](https://github.com/pagespeed/mod_pagespeed/wiki/Debugging)
 * [User-facing Documentation](https://github.com/pagespeed/mod_pagespeed/wiki/User-facing-documentation)
 * [Differences between ngx_pagespeed and mod_pagespeed](https://github.com/pagespeed/mod_pagespeed/wiki/ngx_pagespeed-vs-mod_pagespeed)
