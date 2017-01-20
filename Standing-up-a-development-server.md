@@ -41,3 +41,10 @@ To see a list of secondary servers, look for the blocks in `ngx_pagespeed/test/p
 ### Nginx
 
     http_proxy=localhost:8051 curl pagespeed-on.example.com/mod_pagespeed_example/
+
+# Logs
+
+Looking at server logs can be useful in understanding why the server did what it did.
+
+* Apache uses `~/apache2/logs/error_log`, shared between all mod_pagespeed checkouts on the same machine
+* Nginx uses `ngx_pagespeed/test/tmp/error.log`, which is just for that ngx_pagespeed checkout
