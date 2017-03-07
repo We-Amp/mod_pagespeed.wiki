@@ -66,3 +66,4 @@ If you're developing mod_pagespeed, here are some other things you're likely to 
 * [Memory Profiling](https://github.com/pagespeed/mod_pagespeed/wiki/Memory-Profiling)
 * [Slurping](https://github.com/pagespeed/mod_pagespeed/wiki/Slurping)
 * [Symbolizing backtraces](https://github.com/pagespeed/mod_pagespeed/wiki/Symbolizing-backtraces)
+* [Updating External Dependencies](https://github.com/pagespeed/mod_pagespeed/wiki/Updating-External-Dependencies)
