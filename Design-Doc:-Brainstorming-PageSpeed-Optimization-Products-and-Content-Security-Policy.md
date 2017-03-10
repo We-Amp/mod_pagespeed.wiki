@@ -69,3 +69,16 @@ The CSP policy applies to an entire page, which means restrictions it imposes on
 
 ### General Implementation Notes
 An implementation would need to keep track of both `default-src` and other policies accurately at each point; expansions of type-specific policies may require copying over of `default-src`.
+
+## Implementation status.
+
+Some bits of CSP syntax support and integration are in, but lots still outstanding.
+
+Outstanding CLs:
+1) csp-urls ([pull request](https://github.com/pagespeed/mod_pagespeed/pull/1494)): parses the host-scheme part of the grammar in detail. That's basically the syntax for most URL restriction patterns.
+2) csp_urls2, (no pull request yet, [branch] (branch at https://github.com/pagespeed/mod_pagespeed/commits/morlovich-csp-urls2), depends on csp-urls: Implements the algorithm for matching URLs against source patterns.
+3) csp-urls3, (no pull request yet,[branch](https://github.com/pagespeed/mod_pagespeed/tree/morlovich-csp-urls3)), depends on csp-urls2: 
+4) csp , no pull request yet, depends on csp-urls3 (working on some unit tests I realized were missing when writing this up).
+5) TBD: Check policy in CreateInputResource, depends on csp-. Check base tags. Should be a small CL.
+6) TBD: validate Render requests for policy (safe inlining, output URL locations). Should be a small CL.
+7) TBD: Another audit pass of all filters.
