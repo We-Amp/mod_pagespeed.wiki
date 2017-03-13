@@ -76,7 +76,7 @@ Some bits of CSP syntax support and integration are in, but lots still outstandi
 
 Outstanding CLs:
 
-1. `csp-urls` ([pull request](https://github.com/pagespeed/mod_pagespeed/pull/1494)): parses the host-scheme part of the grammar in detail. That's basically the syntax for most URL restriction patterns.
+1. ~~`csp-urls` ([pull request](https://github.com/pagespeed/mod_pagespeed/pull/1494)): parses the host-scheme part of the grammar in detail. That's basically the syntax for most URL restriction patterns.~~
 2. `csp_urls2` (no pull request yet, [branch] (https://github.com/pagespeed/mod_pagespeed/commits/morlovich-csp-urls2), depends on `csp-urls`): Implements the algorithm for matching URLs against source patterns.
 3. `csp-urls3` (no pull request yet, [branch](https://github.com/pagespeed/mod_pagespeed/tree/morlovich-csp-urls3), depends on `csp-urls2`): Implements all the top-level algorithms. Tweaks the representation for sources whose presence is basically used as bool to be just bools. Also had to update parsing to understand nonce and hash expression some, since even if we don't match them, their presence affects some things.
 4. `csp-integrate`  (no pull request yet, depends on `csp-urls3`, working on some unit tests I realized were missing when writing this up): hooks up CSP with RewriteDriver and ScanFilter and an off switch. Makes one filter use it.
