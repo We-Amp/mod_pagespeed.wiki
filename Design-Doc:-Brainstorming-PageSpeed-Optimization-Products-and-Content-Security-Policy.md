@@ -80,7 +80,6 @@ Outstanding CLs:
 2. `csp_urls2` ([pull request](https://github.com/pagespeed/mod_pagespeed/pull/1512)): Implements the algorithm for matching URLs against source patterns.
 3. `csp-urls3` (no pull request yet, [branch](https://github.com/pagespeed/mod_pagespeed/tree/morlovich-csp-urls3), depends on `csp-urls2`): Implements all the top-level algorithms. Tweaks the representation for sources whose presence is basically used as bool to be just bools. Also had to update parsing to understand nonce and hash expression some, since even if we don't match them, their presence affects some things.
 4. `csp-integrate`  (no pull request yet, depends on `csp-urls3`, working on some unit tests I realized were missing when writing this up): hooks up CSP with RewriteDriver and ScanFilter and an off switch. Makes one filter use it.
-5. TBD: Check policy in CreateInputResource. Check base tags (might push that in above). Should be a small CL.
+5. TBD: Check policy in CreateInputResource. Check base tags (might push that in above). Avoid modifying inline things and combining when appropriate. Should be a small CL.
 6. TBD: validate Render requests for policy (inlining permission, output URL locations). Should be a small CL.
-7. TBD: Filter-specific things: not rewriting inline JS, CSS, as appropriate. No combine if no eval permission.
-8. TBD: Another audit pass of all filters.
+7. TBD: Another audit pass of all filters.
