@@ -82,4 +82,5 @@ Outstanding CLs:
 4. `csp-integrate`  (no pull request yet, depends on `csp-urls3`, working on some unit tests I realized were missing when writing this up): hooks up CSP with RewriteDriver and ScanFilter and an off switch. Makes one filter use it.
 5. TBD: Check policy in CreateInputResource. Check base tags (might push that in above). Should be a small CL.
 6. TBD: validate Render requests for policy (inlining permission, output URL locations). Should be a small CL.
-7. TBD: Another audit pass of all filters.
+7. TBD: Filter-specific things: not rewriting inline JS, CSS, as appropriate. No combine if no eval permission.
+8. TBD: Another audit pass of all filters.
