@@ -82,5 +82,6 @@ Outstanding CLs:
 4. `csp-integrate`  (no pull request yet, [branch](https://github.com/pagespeed/mod_pagespeed/tree/morlovich-csp-integrate), depends on `csp-urls3`): hooks up CSP with RewriteDriver and ScanFilter and an off switch. Makes one filter use it.
 5. `csp-integrate2` (no pull request yet, [branch](https://github.com/pagespeed/mod_pagespeed/tree/morlovich-csp-integrate2), depends on `csp-integrate`): Check policy in CreateInputResource. Avoid modifying inline things and combining when appropriate. 
 6. TBD: validate Render requests for policy (inlining permission, output URL locations). Should be a small CL.
-7. TBD: Another audit pass of all filters. Sort out a good story for base-uri
+7. Check to see if we can refine the emptyness checks, e.g. style stuff probably only cares if there is non-empty style-src and default-src. Probably. etc. It would be silly to restrict stuff for people who only policy is about frames, which document studies suggest is common.
+8. TBD: Another audit pass of all filters. Sort out a good story for base-uri
 
