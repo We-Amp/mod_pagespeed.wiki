@@ -67,6 +67,10 @@ The CSP policy applies to an entire page, which means restrictions it imposes on
 1) We have to encode them in the URL for .pagespeed. resources
 2) IPRO can't really do anything recursive if CSP is present, since we will not have a policy available at the time, so we could conceivably optimize an image to a URL the policy won't permit, or, worse, inline a CSS that would have been blocked by the policy.
 
+Possible options, and their tradeoffs:
+1) No special handling in MPS. This should mostly work if the policy is delivered site-wide on HTTP headers, including in CSS resources: we will apply input checks, output checks for images (I think cache extension might be too conservative, though). However, if the policy is not site-wide, both .pagespeed. rewrites and IPRO could fail to honor policy (including potentially inlining resources which would be disallowed by policy), and also get into hash-mismatch flakiness. Also if the policy _differs_ between different pages, we have no way of applying its different effects to the same CSS resource (as the output policy check would be done when the CSS is generated)
+2) Disable all nested ops if non-trivial CSP, encode URL. This is overly conservative, but .pagespeed. resources will be rewritten consistently. If IPRO doesn't have access to the CSP policy, however, that in turn can do all the same bad things as in option #1.  Policies being different doesn't matter, though, as long as some exist, since this basically does a conservative approximation.
+
 ### General Implementation Notes
 An implementation would need to keep track of both `default-src` and other policies accurately at each point; expansions of type-specific policies may require copying over of `default-src`.
 
