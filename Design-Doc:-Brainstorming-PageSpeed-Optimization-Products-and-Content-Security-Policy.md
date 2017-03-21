@@ -89,9 +89,7 @@ Outstanding CLs:
 3. `csp-urls3` (no pull request yet, [branch](https://github.com/pagespeed/mod_pagespeed/tree/morlovich-csp-urls3), depends on `csp-urls2`): Implements all the top-level algorithms. Tweaks the representation for sources whose presence is basically used as bool to be just bools. Also had to update parsing to understand nonce and hash expression some, since even if we don't match them, their presence affects some things.
 4. `csp-integrate`  (no pull request yet, [branch](https://github.com/pagespeed/mod_pagespeed/tree/morlovich-csp-integrate), depends on `csp-urls3`): hooks up CSP with RewriteDriver and ScanFilter and an off switch. Makes one filter use it.
 5. `csp-integrate2` (no pull request yet, [branch](https://github.com/pagespeed/mod_pagespeed/tree/morlovich-csp-integrate2), depends on `csp-integrate`): Check policy in CreateInputResource. Avoid modifying inline things and combining when appropriate. 
-6. TBD: validate Render requests for policy (inlining permission, output URL locations). Should be a small CL.
-Sort out base-uri
-7. Check to see if we can refine the emptyness checks, e.g. style stuff probably only cares if there is non-empty style-src and default-src. Probably. etc. It would be silly to restrict stuff for people who only policy is about frames, which document studies suggest is common.
+6. `csp-integrate3` (no pull request yet, [branch](https://github.com/pagespeed/mod_pagespeed/tree/morlovich-csp-integrate2), depends on `csp-integrate2`): validate Render requests for policy (inlining permission, output URL locations), be aware of base-uri restrictions.
+7. Check to see if we can refine the emptyness checks, e.g. style stuff probably only cares if there is non-empty style-src and default-src. Probably. etc. It would be silly to restrict stuff for people who only policy is about frames, which document studies suggest is common. While at it, double-check difference between script-src; and no script-src at all. I suspect we get it wrong.
 8. doc update
-9. Double-check difference between script-src; and no script-src at all.
-10. Another audit pass of all filters. 
+9. Another audit pass of all filters. 
