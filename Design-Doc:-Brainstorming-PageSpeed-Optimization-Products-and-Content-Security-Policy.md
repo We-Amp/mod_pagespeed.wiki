@@ -93,4 +93,5 @@ Outstanding CLs:
 Sort out base-uri
 7. Check to see if we can refine the emptyness checks, e.g. style stuff probably only cares if there is non-empty style-src and default-src. Probably. etc. It would be silly to restrict stuff for people who only policy is about frames, which document studies suggest is common.
 8. doc update
-9. Another audit pass of all filters. 
+9. Double-check difference between script-src; and no script-src at all.
+10. Another audit pass of all filters. 
