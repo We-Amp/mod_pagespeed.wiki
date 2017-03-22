@@ -90,6 +90,6 @@ Outstanding CLs:
 4. `csp-integrate`  (no pull request yet, [branch](https://github.com/pagespeed/mod_pagespeed/tree/morlovich-csp-integrate), depends on `csp-urls3`): hooks up CSP with RewriteDriver and ScanFilter and an off switch. Makes one filter use it.
 5. `csp-integrate2` (no pull request yet, [branch](https://github.com/pagespeed/mod_pagespeed/tree/morlovich-csp-integrate2), depends on `csp-integrate`): Check policy in CreateInputResource. Avoid modifying inline things and combining when appropriate. 
 6. `csp-integrate3` (no pull request yet, [branch](https://github.com/pagespeed/mod_pagespeed/tree/morlovich-csp-integrate2), depends on `csp-integrate2`): validate Render requests for policy (inlining permission, output URL locations), be aware of base-uri restrictions.
-7. Check to see if we can refine the emptyness checks, e.g. style stuff probably only cares if there is non-empty style-src and default-src. Probably. etc. It would be silly to restrict stuff for people who only policy is about frames, which document studies suggest is common. While at it, double-check difference between script-src; and no script-src at all. I suspect we get it wrong.
+7. `csp-integrate4' (no pull request yet, depends on `csp-integrate3`). Makes us understand the distinction against a missing directive (doesn't affect anything) and an empty one, including properly parsing it (disallows everything of the sort). Refine our "is policy empty" checks.
 8. doc update
 9. Another audit pass of all filters. 
