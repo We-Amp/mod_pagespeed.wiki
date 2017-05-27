@@ -290,7 +290,7 @@ Build the documentation from an open-source client synced to the same revision a
     cd devel
     make doxygen
 
-This creates psol_doc.tar.gz in the git root. Copy that to `modpagepseed.com` and install it:
+This creates psol_doc.tar.gz in the git root. Copy that to `modpagespeed.com` and install it:
 
 ```
 scp psol_doc.tar.gz modpagespeed@modpagespeed.com:
