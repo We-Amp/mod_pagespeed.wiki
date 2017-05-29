@@ -139,13 +139,14 @@ BRANCH=34  # can't use a tag because CentOS git is too old to understand tags in
 gcloud config set project [gcloud project name]
 gcloud auth login
 git checkout $BRANCH
-install/build_on_vm.sh --build_branch=$BRANCH --centos
-install/build_on_vm.sh --build_branch=$BRANCH --centos -- --32bit
-install/build_on_vm.sh --build_branch=$BRANCH -- --skip_psol
-install/build_on_vm.sh --build_branch=$BRANCH -- --32bit --skip_psol
+# For beta releases, omit --stable
+install/build_on_vm.sh --build_branch=$BRANCH --centos -- --stable
+install/build_on_vm.sh --build_branch=$BRANCH --centos -- --32bit --stable
+install/build_on_vm.sh --build_branch=$BRANCH -- --skip_psol --stable
+install/build_on_vm.sh --build_branch=$BRANCH -- --32bit --skip_psol --stable
 ```
 
-`build_on_vm.sh` will spinup a vm, clone `$RELEASE`, build and test it and then (if successful) drop the final objects in `~/release/$RELEASE`.
+`build_on_vm.sh` will spinup a vm, clone `$BRANCH`, build and test it and then (if successful) drop the final objects in `~/release/$RELEASE`.
 
 ## Building the source tarball
 
