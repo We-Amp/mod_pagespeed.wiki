@@ -266,12 +266,12 @@ Follow https://github.com/pagespeed/ngx_pagespeed/wiki/creating-a-release but do
 
 ## Update versions
 
-When we release all our recent work moves from `UNRELEASED` to a specific version.  So run:
+When we release all our recent work moves from `UNRELEASED` to a specific version.  So cd into the `html/` directory and run:
 
     RELEASE=a.b.c.d
     sed -i -e "s/\<UNRELEASED\>/$RELEASE/" $(grep -rwl UNRELEASED .)
 
-amd send it out for review.
+and send it out for review.
 
 ## Examples tarball
 
