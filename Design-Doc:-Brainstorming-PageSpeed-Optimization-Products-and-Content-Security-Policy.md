@@ -92,4 +92,4 @@ Outstanding CLs:
 6. `csp-integrate3` (no pull request yet, [branch](https://github.com/pagespeed/mod_pagespeed/tree/morlovich-csp-integrate2), depends on `csp-integrate2`): validate Render requests for policy (inlining permission, output URL locations), be aware of base-uri restrictions.
 7. `csp-integrate4` (no pull request yet, [branch](https://github.com/pagespeed/mod_pagespeed/tree/morlovich-csp-integrate4), depends on `csp-integrate3`). Makes us understand the distinction against a missing directive (doesn't affect anything) and an empty one, including properly parsing it (disallows everything of the sort). Refine our "is policy empty" checks.
 8. doc update
-9. Another audit pass of all filters. 
+9. Another audit pass of all filters --- Otto highlighted domain_rewrite_filter as one suspect.
