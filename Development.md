@@ -18,6 +18,11 @@ git submodule update --init --recursive
 
 # edit .git/config to change the repo url for mod_pagespeed to be
 # the one for your fork
+# Also -- for working with the bleeding edge of of mod_pagespeed, 
+# you can cd into "testing-dependencies/mod_pagespeed" and run 
+# "git checkout master".
+# (the mod_pagespeed submodule is linked in at a specific revision, which is
+# updated periodically).
 
 scripts/build_ngx_pagespeed.sh --devel
 ```
