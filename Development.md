@@ -11,20 +11,28 @@
 3) Set up a development client:
 
 ```
-# set this to your ngx_pagespeed fork's url
-git clone YOUR_NGX_PAGESPEED_FORK
+# If you are not a committer: 
+# update this to your ngx_pagespeed fork's url.
+NGX_PAGESPEED_FORK=git@github.com:pagespeed/ngx_pagespeed.git
+
+git clone "$NGX_PAGESPEED_FORK"
 cd ngx_pagespeed
-git submodule update --init --recursive
+git submodule init
+git submodule update
 
+# Run these for working with the bleeding edge of of mod_pagespeed:
+# pushd testing-dependencies/mod_pagespeed
+# git checkout master
+# popd
+
+git submodule update --init --recursive --jobs=6
+
+# If you are not a committer:
 # edit .git/config to change the repo url for mod_pagespeed to be
-# the one for your fork
-# Also -- for working with the bleeding edge of of mod_pagespeed, 
-# you can cd into "testing-dependencies/mod_pagespeed" and run 
-# "git checkout master".
-# (the mod_pagespeed submodule is linked in at a specific revision, which is
-# updated periodically).
+# the one for your fork (if you need to change mod_pagespeed).
 
-scripts/build_ngx_pagespeed.sh --devel
+# export MAKEFLAGS=-j8
+MAKEFLAGS=-j8 scripts/build_ngx_pagespeed.sh --devel
 ```
 
 This will put an ngx_pagespeed checkout in your current directory, download mod_pagespeed, apache, and nginx inside that, then build PSOL, apache, and nginx from source.  It will put the apache it builds in `~/apache2`, because you only have to build it once and multiple checkouts/branches can share the same copy.
