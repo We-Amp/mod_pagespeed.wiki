@@ -31,8 +31,9 @@ git submodule update --init --recursive --jobs=6
 # edit .git/config to change the repo url for mod_pagespeed to be
 # the one for your fork (if you need to change mod_pagespeed).
 
+# Optionally - speed up the build by using concurrent jobs:
 # export MAKEFLAGS=-j8
-MAKEFLAGS=-j8 scripts/build_ngx_pagespeed.sh --devel
+scripts/build_ngx_pagespeed.sh --devel
 ```
 
 This will put an ngx_pagespeed checkout in your current directory, download mod_pagespeed, apache, and nginx inside that, then build PSOL, apache, and nginx from source.  It will put the apache it builds in `~/apache2`, because you only have to build it once and multiple checkouts/branches can share the same copy.
