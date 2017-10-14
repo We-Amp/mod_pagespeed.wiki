@@ -47,17 +47,37 @@ test/run_tests.sh
 
 6) Submit your changes back as a pull request.  You'll need to make separate pull requests for ngx_pagespeed and mod_pagespeed changes
 
+When pushing to github for a pull request, prefix your branch with your username.  For example, I might call a branch `jefftk-fix-submodules`.
+
 ## Committers
 
-If you're a mod_pagespeed committer, then you don't need to fork, but you do need to change the subresource urls from `https://` to `git://`  .  So:
+If you're a mod_pagespeed committer, then you don't need to fork, but you do need to change the subresource urls from `https://` to `git://`  .  To make changes that will affect both mod_pagespeed and ngx_pagespeed, start by checking out ngx_pagespeed, and mod_pagespeed will be pulled in as a testing dependency.  This is needed to build PSOL -- the server-independent optimization library:
 
 ```
 git clone git@github.com:pagespeed/ngx_pagespeed.git
 cd ngx_pagespeed
+git checkout USERNAME-new-branch-title
 scripts/build_ngx_pagespeed.sh --devel
 ```
+When you use this flow and edit inside mod_pagespeed, be sure you are working with mod_pagespeed at HEAD.
 
-When pushing to github for a pull request, prefix your branch with your username.  For example, I might call a branch `jefftk-fix-submodules`.
+```
+TODO(oschaaf): show minimal git command to update testing-dependencies/mod_pagespeed to HEAD.
+```
+
+If you are planning on working only in the core of PSOL or on the Apache-specific parts, you can check out mod_pagespeed directly, and start by building the debug binary and running unit tests and system tests.
+
+```
+git clone git@github.com:pagespeed/mod_pagespeed.git
+cd mod_pagespeed
+git submodule update --init --recursive
+git checkout USERNAME-new-branch-title
+cd devel
+# Build and run unit tests
+make -j8 apache_test
+# Build and run system-tests
+make -j8 apache_debug_smoke_test
+```
 
 # Developing
 
