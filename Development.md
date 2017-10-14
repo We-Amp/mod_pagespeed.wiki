@@ -51,7 +51,9 @@ When pushing to github for a pull request, prefix your branch with your username
 
 ## Committers
 
-If you're a mod_pagespeed committer, then you don't need to fork, but you do need to change the subresource urls from `https://` to `git://`  .  To make changes that will affect both mod_pagespeed and ngx_pagespeed, start by checking out ngx_pagespeed, and mod_pagespeed will be pulled in as a testing dependency.  This is needed to build PSOL -- the server-independent optimization library:
+If you're a mod_pagespeed committer, then you don't need to fork, but you do need to change the subresource urls from `https://` to `git://`.
+
+To make changes that will affect both mod_pagespeed and ngx_pagespeed, start by checking out ngx_pagespeed, and mod_pagespeed will be pulled in as a testing dependency.  This is needed to build PSOL -- the server-independent optimization library:
 
 ```
 git clone git@github.com:pagespeed/ngx_pagespeed.git
