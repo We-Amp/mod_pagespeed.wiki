@@ -1,12 +1,8 @@
 # Updating modpagespeed.com and ngxpagespeed.com
 
-Currently only team members at Google have logins on these servers, so if you're outside Google you'll need to ask someone else to make the change for you.
+Currently only team members at We-Amp have logins on these servers, so if you're outside We-Amp you'll need to ask someone else to make the change for you.
 
 modpagespeed.com and ngxpagespeed.com are served by VPSes on [GCE](https://cloud.google.com/compute/), and run mod_pagespeed and ngx_pagespeed respectively to demonstrate their functionality.  Additionally, modpagespeed.com serves the mod_pagespeed, ngx_pagespeed, and psol documentation.
-
-## Getting credentials
-
-We use a single shared login for each server.  The usernames and passwords are in Google's internal password storage tool; search for modpagespeed or ngxpagespeed.
 
 ## Deploying user-facing doc changes.
 
@@ -54,7 +50,7 @@ Verify that your new version is visible on the internet, by browing to http://mo
 
 #### modpagespeed.com/psol
 
-Install the PSOL documentation you scp'd to modpagepseed.com earlier:
+Install the PSOL documentation you scp'd to modpagespeed.com earlier:
 
 ```
 sudo mv ~/psol_doc.tar.gz /var/www/html/release_archive/$RELEASE/
@@ -109,4 +105,4 @@ Then if that succeeds run:
 
 ## Updating SSL certificates
 
-We get our certs via Google.  They'll remind us that our existing certs are expiring, and you should follow the instructions in the email.  This will leave you with `modpagespeed.com.chained.pem` (signed public key, with intermediates, from the ticket) and `modpagespeed.com.key` (private key, from the tool that generated the certificate signing request).  These are valid for both modpagespeed.com and ngxpagespeed.com.  Look at their existing webserver configs to find out where the current keys are, move the current keys to backup locations (foo -> foo.old) and put in the new certs.
+When the existing certs are expiring, you should follow the instructions in the email.  This will leave you with `modpagespeed.com.chained.pem` (signed public key, with intermediates, from the ticket) and `modpagespeed.com.key` (private key, from the tool that generated the certificate signing request).  These are valid for both modpagespeed.com and ngxpagespeed.com.  Look at their existing webserver configs to find out where the current keys are, move the current keys to backup locations (foo -> foo.old) and put in the new certs.
