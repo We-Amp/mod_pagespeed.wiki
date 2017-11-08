@@ -258,6 +258,16 @@ To run the siege load tests, just do `devel/siege/siege_all.sh`
 
 [TODO: doc how to run this with custom `.so`s.]
 
+## Tagging the release
+
+If the tests results look good, tag the mod_pagespeed release:
+For 1.13.35.1 I ran:
+
+```
+git tag -a "v1.13.35.1" -m "Release 1.13.35.1"
+git push origin v1.13.35.1
+```
+
 # ngx_pagespeed release
 
 Follow https://github.com/pagespeed/ngx_pagespeed/wiki/creating-a-release but don't tag `latest-beta` until we're ready to go live.
