@@ -29,6 +29,7 @@ TODO(oschaaf): describe interaction.
 At a high level:
 
 1. The first step should be to make sure that we do not break pages by making them violate SRI integrity hashes.
+In the html flow, we can leave html tags with integrity attributes alone. The in-place flow may be challenging though.
 2. The second step should be a filter that is able to strip input SRI attributes, but only if we can verify integrity on behalf of the user-agent. 
 3. The third step should be to add the capability of automatically adding integrity attributes
 4. The last step should be to add integrity attributes on any of resources we inject ourselves.
