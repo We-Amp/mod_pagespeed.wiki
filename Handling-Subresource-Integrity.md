@@ -33,4 +33,4 @@ At a high level:
 3. The third step should be to add the capability of automatically adding integrity attributes
 4. The last step should be to add integrity attributes on any of resources we inject ourselves.
 
-# TODO(oschaaf): think about CSP part to this.
+TODO(oschaaf): think about CSP part to this.
