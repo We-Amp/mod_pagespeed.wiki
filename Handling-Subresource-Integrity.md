@@ -10,6 +10,20 @@ Also, see https://github.com/apache/incubator-pagespeed-mod/wiki/Design-Doc:-Bra
 
 ## Interaction
 
+https://www.w3.org/TR/SRI/ states:
+
+4. Proxies
+
+Optimizing proxies and other intermediate servers which modify the responses must ensure
+that the digest associated with those responses stays in sync with the new content. 
+One option is to ensure that the integrity metadata associated with resources is updated. 
+Another would be simply to deliver only the canonical version of resources for which a
+page author has requested integrity verification.
+
+To help inform intermediate servers, those serving the resources should send
+along with the resource a Cache-Control header with a value of no-transform.
+ngx_pagespeed should respect Cache-Control: no-transform by default: https://www.modpagespeed.com/doc/configuration#notransform
+
 Basically, PageSpeed Optimization has two modes of operation:
 
 ### In-Place resource optimization. 
