@@ -6,6 +6,7 @@ Issues that are ready to be worked on, in descending order of priority.
 
 * handle pages that set a content-security policy [#876](https://github.com/pagespeed/mod_pagespeed/issues/876) [morlovich has a [spec](https://docs.google.com/document/d/1Z_lPCyq3YE0Pk7-39txq5bZFTS9CjPj8HjaZi4k6lLg/edit#)]
 * Handle redirects in resource fetching [#262](https://github.com/pagespeed/mod_pagespeed/issues/262) [under review](https://github.com/pagespeed/mod_pagespeed/pull/1436)
+* Subresource Integrity (SRI) support: [#1687](https://github.com/apache/incubator-pagespeed-mod/issues/1687) [in design]
 * Support Brotli [#1148](https://github.com/pagespeed/mod_pagespeed/issues/1148) [in progress: kees]
 * Support Alpine Linux [#1181](https://github.com/pagespeed/ngx_pagespeed/issues/1181) [in progress: ashishk-1]
 * ~~Update ngx_pagespeed docs for building a dynamic module~~ [#1440](https://github.com/pagespeed/ngx_pagespeed/issues/1440#issuecomment-315565106)
