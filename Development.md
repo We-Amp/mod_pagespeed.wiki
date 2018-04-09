@@ -15,8 +15,8 @@
 # update this to your ngx_pagespeed fork's url.
 NGX_PAGESPEED_FORK=git@github.com:apache/incubator-pagespeed-ngx.git
 
-git clone "$NGX_PAGESPEED_FORK"
-cd incubator-pagespeed-ngx
+git clone "$NGX_PAGESPEED_FORK" ngx_pagespeed
+cd ngx_pagespeed
 git submodule init
 git submodule update
 
@@ -65,8 +65,8 @@ If you're a mod_pagespeed committer, then you don't need to fork, but you do nee
 To make changes that will affect both mod_pagespeed and ngx_pagespeed, start by checking out ngx_pagespeed, and mod_pagespeed will be pulled in as a testing dependency.  This is needed to build PSOL -- the server-independent optimization library:
 
 ```
-git clone git@github.com:apache/incubator-pagespeed-ngx.git
-cd incubator-pagespeed-ngx
+git clone git@github.com:apache/incubator-pagespeed-ngx.git ngx_pagespeed
+cd ngx_pagespeed
 git checkout USERNAME-new-branch-title
 scripts/build_ngx_pagespeed.sh --devel
 ```
@@ -79,8 +79,8 @@ TODO(oschaaf): show minimal git command to update testing-dependencies/mod_pages
 If you are planning on working only in the core of PSOL or on the Apache-specific parts, you can check out mod_pagespeed directly, and start by building the debug binary and running unit tests and system tests.
 
 ```
-git clone git@github.com:apache/incubator-pagespeed-mod.git
-cd incubator-pagespeed-mod
+git clone git@github.com:apache/incubator-pagespeed-mod.git mod_pagespeed
+cd mod_pagespeed
 git submodule update --init --recursive
 git checkout USERNAME-new-branch-title
 cd devel
