@@ -16,7 +16,7 @@
 NGX_PAGESPEED_FORK=git@github.com:apache/incubator-pagespeed-ngx.git
 
 git clone "$NGX_PAGESPEED_FORK"
-cd ngx_pagespeed
+cd incubator-pagespeed-ngx
 git submodule init
 git submodule update
 
@@ -66,7 +66,7 @@ To make changes that will affect both mod_pagespeed and ngx_pagespeed, start by 
 
 ```
 git clone git@github.com:apache/incubator-pagespeed-ngx.git
-cd ngx_pagespeed
+cd incubator-pagespeed-ngx
 git checkout USERNAME-new-branch-title
 scripts/build_ngx_pagespeed.sh --devel
 ```
