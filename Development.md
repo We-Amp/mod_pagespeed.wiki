@@ -82,7 +82,7 @@ If you are planning on working only in the core of PSOL or on the Apache-specifi
 git clone git@github.com:apache/incubator-pagespeed-mod.git mod_pagespeed
 cd mod_pagespeed
 git submodule update --init --recursive
-git checkout USERNAME-new-branch-title
+git checkout -b USERNAME-new-branch-title
 cd devel
 # Build and run unit tests
 make -j8 apache_test
