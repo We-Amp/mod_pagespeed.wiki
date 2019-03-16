@@ -110,4 +110,4 @@ Some future prospects:
 
 * Hybrid evaluation and rewriting mode, in which only a fraction of `<style>` tags are inlined and the pingback data takes that fact into account.
 
-* Code sharing between different beacons.  In particular critical_css_beacon and critical_image_beacon are likely to share a great deal of code, and it might be possible for an instrumentation-mode page to not inject the critical_image_beacon code at all, and do all the work in the critical_css_beacon code instead.
+* Code sharing between different beacons.  In particular critical_css_beacon and critical_image_beacon are likely to share a great deal of code, and it might be possible for an instrumentation-mode page to not inject the critical_image_beacon code at all, and do all the work in the critical_css_beacon code instead. 
