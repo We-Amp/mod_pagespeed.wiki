@@ -20,6 +20,9 @@ cd ngx_pagespeed
 git submodule init
 git submodule update
 
+# Fix submodule URLs to point to GitHub
+find ./ -iname .gitmodules -exec sed -i s,git://git.apache.org,https://github.com/apache,g {} \;
+
 # Run these for working with the bleeding edge of of mod_pagespeed:
 # pushd testing-dependencies/mod_pagespeed
 # git checkout master
