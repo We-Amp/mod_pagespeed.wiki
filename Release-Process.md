@@ -135,7 +135,7 @@ Install the cloud sdk for talking to GCE (https://cloud.google.com/sdk/) and cre
 ```
 PATH=/path/to/cloud-sdk
 CLOUDSDK_COMPUTE_ZONE=us-central1-a
-BRANCH=34  # can't use a tag because CentOS git is too old to understand tags in "git clone -b BRANCH"
+BRANCH=36  # can't use a tag because CentOS git is too old to understand tags in "git clone -b BRANCH"
 gcloud config set project [gcloud project name]
 gcloud auth login
 git checkout $BRANCH
