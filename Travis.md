@@ -1,7 +1,7 @@
 We're integrated with [Travis](https://travis-ci.org/) to run tests in the cloud.  On every commit and every pull request Travis inspects the contents of `.travis.yml` (on each branch!) and runs tests.  It's set up for both mod_pagespeed and ngx_pagespeed:
 
-* mod_pagespeed: [travis dashboard](https://travis-ci.org/pagespeed/mod_pagespeed), [`.travis.yml`](https://github.com/pagespeed/mod_pagespeed/blob/master/.travis.yml)
-* ngx_pagespeed: [travis dashboard](https://travis-ci.org/pagespeed/ngx_pagespeed), [`.travis.yml`](https://github.com/pagespeed/ngx_pagespeed/blob/master/.travis.yml)
+* mod_pagespeed: [travis dashboard](https://travis-ci.org/pagespeed/mod_pagespeed), [`.travis.yml`](https://github.com/we-amp/mod_pagespeed/blob/master/.travis.yml)
+* ngx_pagespeed: [travis dashboard](https://travis-ci.org/pagespeed/ngx_pagespeed), [`.travis.yml`](https://github.com/we-amp/ngx_pagespeed/blob/master/.travis.yml)
 
 These are configured to send status emails to the [`pagespeed-ci@googlegroups.com`](https://groups.google.com/forum/#!forum/pagespeed-ci) mailing list, which anyone is welcome to join.  If you're developing a change and pushing intermediate results to github it's polite to change the notifications email in `.travis.yml` to your own email address, so that you don't spam everyone with your build/test failures.
 

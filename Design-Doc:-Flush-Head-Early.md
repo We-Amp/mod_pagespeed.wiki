@@ -8,7 +8,7 @@ Improve the time to first byte and time to render by flushing the head section o
 
 ## Non Goals
 
-* Stuffing subresources of the document in the head section so that the browser preloads those. The [Flush Subresources Early](https://github.com/pagespeed/mod_pagespeed/wiki/Design-Doc:-Flush-Subresources-Early) rewriter aims to do that.
+* Stuffing subresources of the document in the head section so that the browser preloads those. The [Flush Subresources Early](https://github.com/we-amp/mod_pagespeed/wiki/Design-Doc:-Flush-Subresources-Early) rewriter aims to do that.
 
 * Determining the static and dynamic parts of the page and flushing accordingly. Above the fold (Blink) rewriters already address that but require some configuration.
 

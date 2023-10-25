@@ -24,5 +24,5 @@ The configuration is as much a part of the test as the shell script tests, and i
 
 ## Planned Changes
 
-* Rework the Apache test configuration to be generated from a file that will also allow us to generate an Nginx test configuration.  Otto has written [initial code](https://github.com/pagespeed/ngx_pagespeed/pull/141) for this.
+* Rework the Apache test configuration to be generated from a file that will also allow us to generate an Nginx test configuration.  Otto has written [initial code](https://github.com/we-amp/ngx_pagespeed/pull/141) for this.
 * Split apache_system_test.sh into separate Apache-specific and shared files.

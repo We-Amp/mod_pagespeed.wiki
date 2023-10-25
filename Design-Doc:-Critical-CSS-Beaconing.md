@@ -12,7 +12,7 @@ Our goal is to inline the critical CSS (those CSS rules that affect content abov
 
 ## Design options
 
-One option is to just use [Phantom JS](http://phantomjs.org/) to render the page offline.  There are a number of reasons why this might be problematic; they are discussed [in a separate document.](https://github.com/pagespeed/mod_pagespeed/wiki/Design-Doc:-Beaconing-vs-PhantomJS)
+One option is to just use [Phantom JS](http://phantomjs.org/) to render the page offline.  There are a number of reasons why this might be problematic; they are discussed [in a separate document.](https://github.com/we-amp/mod_pagespeed/wiki/Design-Doc:-Beaconing-vs-PhantomJS)
 
 The other option is to use beacon data from page visitors to compute the critical CSS.  The problem is that only same-domain CSS rules are available to JavaScript code for security reasons.  This means that the external CSS referenced by a page must either be inlined or served from the same domain as the page itself.  This is at odds with common configurations of mod_pagespeed, where site owners explicitly request that rewritten resources be moved to a cookieless domain different from the domain on which the page itself resides.
 

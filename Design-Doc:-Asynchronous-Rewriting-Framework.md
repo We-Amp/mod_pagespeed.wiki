@@ -6,7 +6,7 @@ Joshua Marantz, April 2011
 
 When mod_pagespeed was released in November 2010, resource rewriting, particularly image compression, occurred in the line of user-facing HTML requests.  Since it had an asynchronous (threaded) HTTP fetching mechanism, this would typically mean that the first time an HTML page was viewed, it was rendered quickly but without any resource optimization, spawning parallel HTTP fetches for all resources.  Once these resources were fetched and cached, the next HTML request would be extremely slow: all of the images would be recompressed or resized as the HTML was streamed through the system.  The last byte of HTML would not be delivered until the images were all optimized.
 
-Spec on how this worked originally: https://github.com/pagespeed/mod_pagespeed/wiki/Rewrite-Result-Metadata-Caching
+Spec on how this worked originally: https://github.com/we-amp/mod_pagespeed/wiki/Rewrite-Result-Metadata-Caching
 
 This was a known problem at the time of launch, but it didn’t prevent the module from growing in popularity.  However we knew we needed to solve this second-request slowdown.  We were also wooing CDNs to try to adopt mod_pagespeed technology.  Discussions with all these teams helped us understand better how we needed to improve mod_pagespeed’s architecture to scale to CDNs and to work well as a proxy.  This process helped clarify two fundamental shortcomings of mod_pagespeed’s current architecture at the time:
 
@@ -43,7 +43,7 @@ The strategy is to minimize added latency for a client talking to a PSOL engine 
 
 For details on the caching structure, please see my blog: [http://modpagespeed.jmarantz.com/](http://modpagespeed.jmarantz.com/).
 
-The dynamic we are going for is that when parsing HTML, in each flush window (the html bytes passed through PSOL between each network FLUSH event), we may encounter dozens or hundreds of URLs.  Once we know the optimized form of each URL, we can look them all up in parallel in the (potentially) distributed caches.  We will need to block the flushing of rewritten HTML until these cache lookups return, so that we may discover the optimized URL form, as described in https://github.com/pagespeed/mod_pagespeed/wiki/DesignDoc:-Resource-Naming, and rewrite the HTML tags to reference them.
+The dynamic we are going for is that when parsing HTML, in each flush window (the html bytes passed through PSOL between each network FLUSH event), we may encounter dozens or hundreds of URLs.  Once we know the optimized form of each URL, we can look them all up in parallel in the (potentially) distributed caches.  We will need to block the flushing of rewritten HTML until these cache lookups return, so that we may discover the optimized URL form, as described in https://github.com/we-amp/mod_pagespeed/wiki/DesignDoc:-Resource-Naming, and rewrite the HTML tags to reference them.
 
 The simplest flow involves single-resource rewrites.  For example, replacing an image URL with an optimized version of it, sized to context, potentially transcoded to a better encoding, such as webp, given the current user-agent, and signed with the content-hash to allow it to be cached for a year.
 

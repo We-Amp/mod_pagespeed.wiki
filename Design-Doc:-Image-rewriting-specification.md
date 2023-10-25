@@ -2,7 +2,7 @@
 
 Joshua Marantz, November 2010
 
-Mostly current design doc: [Using Scanline as Intermediate Data for Image Rewriting](https://github.com/pagespeed/mod_pagespeed/wiki/DesignDoc:-Using-Scanline-as-Intermediate-Data-for-Image-Rewriting)
+Mostly current design doc: [Using Scanline as Intermediate Data for Image Rewriting](https://github.com/we-amp/mod_pagespeed/wiki/DesignDoc:-Using-Scanline-as-Intermediate-Data-for-Image-Rewriting)
 
 Often a web page contains scaled-down versions of images, but relies on the browser to re-scale the images at page load.  Even more often, a web site contains naively-compressed versions of images, and these image files often contain irrelevant metadata inserted by the image processing tool chain (such as the version of the software that generated the image, or information about the camera used).  This results in extra image data being sent; if instead we strip metadata, rescale, and recompress on the server side we can reduce the amount of image data on the wire, and thus latency and bandwidth demands.  We do this automatically in instaweb-apache.  This means that site maintainers don't need to add a separate image-recompression step to their work flow when performing site updates, and also means that images in the site can preserve metadata for editing without worries that this metadata will lead to increased bandwidth costs.  Server-side rescaling was used with success in Google products.
 

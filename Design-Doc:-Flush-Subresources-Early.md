@@ -60,7 +60,7 @@ Either image or object tag can be used depending on the browser support. This wi
 
 ## Related Efforts
 
-* [Flush Head Early](https://github.com/pagespeed/mod_pagespeed/wiki/Design-Doc:-Flush-Head-Early)
+* [Flush Head Early](https://github.com/we-amp/mod_pagespeed/wiki/Design-Doc:-Flush-Head-Early)
 
 ## Code Pointers
 

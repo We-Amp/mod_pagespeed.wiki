@@ -2,7 +2,7 @@
 
 Anupama Dutta, 2013-05-16 (draft)
 
-This document discusses a plan for cache-key-generation for the [rewritten HTML caching](https://github.com/pagespeed/mod_pagespeed/wiki/Design-Doc:-HTML-Caching-in-PageSpeed-Plan) feature. The solution proposed should be able to generate a cache-hit for ~94% of the HTML requests (based on internal logs data). In this solution, the cache fragmentation for a single URL will also be capped at 15 (to cover various device types and user-agent-based optimization possibilities).
+This document discusses a plan for cache-key-generation for the [rewritten HTML caching](https://github.com/we-amp/mod_pagespeed/wiki/Design-Doc:-HTML-Caching-in-PageSpeed-Plan) feature. The solution proposed should be able to generate a cache-hit for ~94% of the HTML requests (based on internal logs data). In this solution, the cache fragmentation for a single URL will also be capped at 15 (to cover various device types and user-agent-based optimization possibilities).
 
 ## Overview
 

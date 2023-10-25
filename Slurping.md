@@ -15,6 +15,6 @@ Restart Apache, then set your browser proxy to point to the mod_pagespeed server
 
 You may then set `ModPagespeedReadOnly` to 'on' and then you will only be served content that is already in the slurped directory.  Other requests will get a 404 (not found) error.  This typically happens for randomly-generated ad content, google analytics, and other non-reproducible behaviors.
 
-See also: `apache_debug_slurp_test` in [`devel/Makefile`](https://github.com/pagespeed/mod_pagespeed/blob/master/devel/Makefile) and [`devel/slurp_test.sh`](https://github.com/pagespeed/mod_pagespeed/blob/master/devel/slurp_test.sh)
+See also: `apache_debug_slurp_test` in [`devel/Makefile`](https://github.com/we-amp/mod_pagespeed/blob/master/devel/Makefile) and [`devel/slurp_test.sh`](https://github.com/we-amp/mod_pagespeed/blob/master/devel/slurp_test.sh)
 
 Note: slurping, and serving slurps, is not hooked up in ngx_pagespeed

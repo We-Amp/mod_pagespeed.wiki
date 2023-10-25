@@ -4,7 +4,7 @@ Anupama Dutta, 2013-04-08
 
 ## Background:
 
-Please read [Jeff Kaufman’s doc on this subject.](https://github.com/pagespeed/mod_pagespeed/wiki/Design-Doc:-HTML-Caching-in-PageSpeed) Jeff’s doc accurately captures the problems with HTML caching within Pagespeed, and potential solutions for the same.
+Please read [Jeff Kaufman’s doc on this subject.](https://github.com/we-amp/mod_pagespeed/wiki/Design-Doc:-HTML-Caching-in-PageSpeed) Jeff’s doc accurately captures the problems with HTML caching within Pagespeed, and potential solutions for the same.
 
 Since this HTML caching feature has many parts, here is a rough plan on how the complete set of features can be implemented in phases.
 
@@ -21,7 +21,7 @@ Example config changes can be seen [here](http://www.evanhoffman.com/evan/2012/0
 
 In order to use the nginx cache effectively for caching rewritten html, every HTML request should be processed in the following manner:
 
-a) The nginx proxy_cache configuration will construct a proxy_cache_key based on the user-agent of the request (using logic recommended by us). Refer to [this document](https://github.com/pagespeed/mod_pagespeed/wiki/Design-Doc:-UserAgent-classes-for-fragmenting-cached-rewritten-HTML) for details of how the UA influences what optimizations will be done and whether or not the response will be served from cache or not. 
+a) The nginx proxy_cache configuration will construct a proxy_cache_key based on the user-agent of the request (using logic recommended by us). Refer to [this document](https://github.com/we-amp/mod_pagespeed/wiki/Design-Doc:-UserAgent-classes-for-fragmenting-cached-rewritten-HTML) for details of how the UA influences what optimizations will be done and whether or not the response will be served from cache or not. 
 
 b) The nginx configuration will decide whether a cache lookup is relevant or not, and also decide whether to add a header indicating the UA-dependent-capabilities (e.g. webp, image inlining) that it wants to support.
 
@@ -33,7 +33,7 @@ d) Once the asynchronous (background) rewrites for the request are completed, th
 
 1. Generating cacheable rewritten HTML without UA dependent optimizations (with options for enabling the UA-dependent optimizations on client side maybe?) [Use case: news site pages cached on a CDN]
 
-2. Support beacon-dependent-rewriters (inline-images, inline-preview-images, lazyload-images, critical-css) by triggering a purge, whenever sufficient amount of beacon data is available for a given URL (for a given UA class) over and above the purge done for the completed async rewrites. So, every request may see different versions of the HTML in the cache (original, partially rewritten, fully rewritten without any beacon-dependent-rewriting-applied, absolutely-fully-rewritten with beacon data also applied.) This has now been implemented using a different approach, and the details are in [this document](https://github.com/pagespeed/mod_pagespeed/wiki/Design-Doc:-Beaconing-dependent-optimizations-and-downstream-caching).
+2. Support beacon-dependent-rewriters (inline-images, inline-preview-images, lazyload-images, critical-css) by triggering a purge, whenever sufficient amount of beacon data is available for a given URL (for a given UA class) over and above the purge done for the completed async rewrites. So, every request may see different versions of the HTML in the cache (original, partially rewritten, fully rewritten without any beacon-dependent-rewriting-applied, absolutely-fully-rewritten with beacon data also applied.) This has now been implemented using a different approach, and the details are in [this document](https://github.com/we-amp/mod_pagespeed/wiki/Design-Doc:-Beaconing-dependent-optimizations-and-downstream-caching).
 
 3. If there is a need/ feature request for computing the min-nested-resource-TTL and using this for the fully rewritten HTML, maybe try to incorporate this computation logic somewhere.
 
@@ -107,4 +107,4 @@ The structure of the flows and rewrite drivers involved here might be the same, 
 
 ### Cache invalidation by URL pattern in MPS:
 
-* https://github.com/pagespeed/mod_pagespeed/wiki/Design-Doc:-Flushing-individual-cache-entries-in-mod_pagespeed
+* https://github.com/we-amp/mod_pagespeed/wiki/Design-Doc:-Flushing-individual-cache-entries-in-mod_pagespeed

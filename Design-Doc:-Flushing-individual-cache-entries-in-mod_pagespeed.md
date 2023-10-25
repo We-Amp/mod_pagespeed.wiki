@@ -2,9 +2,9 @@
 
 Joshua Marantz, 2013-03-21
 
-Please see Ilya’s [requirements spec](https://github.com/pagespeed/mod_pagespeed/wiki/Design-Doc:-Cache-Purge-API) for a REST API.
+Please see Ilya’s [requirements spec](https://github.com/we-amp/mod_pagespeed/wiki/Design-Doc:-Cache-Purge-API) for a REST API.
 
-Also see Srihari’s [spec](https://github.com/pagespeed/mod_pagespeed/wiki/Design-Doc:-Cache-invalidation-of-URL-patterns) for cache invalidation of URLs by pattern.  Most of the heavy lifting is done here.
+Also see Srihari’s [spec](https://github.com/we-amp/mod_pagespeed/wiki/Design-Doc:-Cache-invalidation-of-URL-patterns) for cache invalidation of URLs by pattern.  Most of the heavy lifting is done here.
 
 I am hoping that mod_pagespeed and ngx_pagespeed can share implementation, mostly.  I am also hoping that the RESTful API can be compatible between MPS & NPS.
 

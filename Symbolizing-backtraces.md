@@ -35,7 +35,7 @@ Notice the relevant lines:
 
 ## Obtaining an unstripped library
 
-In order to symbolize, you will need an unstripped copy of the .so. Look for the mod_pagespeed release number in the crash reporter and download the corresponding unstripped file from [releases](https://github.com/pagespeed/mod_pagespeed/releases) on GitHub. If the file isn't there for your release, you'll need to ask a Googler to retrieve it from the build machine.
+In order to symbolize, you will need an unstripped copy of the .so. Look for the mod_pagespeed release number in the crash reporter and download the corresponding unstripped file from [releases](https://github.com/we-amp/mod_pagespeed/releases) on GitHub. If the file isn't there for your release, you'll need to ask a Googler to retrieve it from the build machine.
 
 The .tar.gz contains 4 files, for each combination of 32- vs 64-bit and Centos (rpm) or Ubuntu(deb). If you don't know, the crash reporter should contain information to help you pick the right one.
 

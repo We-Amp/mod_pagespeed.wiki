@@ -162,7 +162,7 @@ Then run:
 
 This will install deps, build a tarball, check that it compiles, and run tests on it.  It puts the tarball in `~/release/VERSION/`.
 
-[note: this is written assuming https://github.com/pagespeed/mod_pagespeed/pull/1474 lands without interface changes]
+[note: this is written assuming https://github.com/we-amp/mod_pagespeed/pull/1474 lands without interface changes]
 
 ## Verify status
 
@@ -218,7 +218,7 @@ CURRENT-mod_pagespeed.so
 
 ## Traditional load tests
 
-The traditional load test needs a corpus.  There's one that Google uses internally that can't be open sourced for IP reasons, but as of 2017-01-11 Maks is writing an open-source corpus generator: https://github.com/pagespeed/mod_pagespeed/pull/1473
+The traditional load test needs a corpus.  There's one that Google uses internally that can't be open sourced for IP reasons, but as of 2017-01-11 Maks is writing an open-source corpus generator: https://github.com/we-amp/mod_pagespeed/pull/1473
 
 For now I'll assume you have a corpus in `/path/to/corpus`
 
@@ -270,7 +270,7 @@ git push origin v1.13.35.1
 
 # ngx_pagespeed release
 
-Follow https://github.com/pagespeed/ngx_pagespeed/wiki/creating-a-release but don't tag `latest-beta` until we're ready to go live.
+Follow https://github.com/we-amp/ngx_pagespeed/wiki/creating-a-release but don't tag `latest-beta` until we're ready to go live.
 
 # Documentation changes
 
@@ -340,7 +340,7 @@ Now people at google need to follow the google-internal release docs to:
 * tell google to deploy the linux repo changes
 * update modpagespeed.com and ngxpagespeed.com to the new version
 * submit the release notes and documentation pull requests, and deploy them to modpagespeed.com
-* deploy the examples tarball to modpagespeed.com and ngxpagespeed.com following [our doc](https://github.com/pagespeed/mod_pagespeed/wiki/Updating-modpagespeed.com-and-ngxpagespeed.com#when-doing-a-release)
+* deploy the examples tarball to modpagespeed.com and ngxpagespeed.com following [our doc](https://github.com/we-amp/mod_pagespeed/wiki/Updating-modpagespeed.com-and-ngxpagespeed.com#when-doing-a-release)
 * send out the announcement emails to mod-pagespeed-announce and ngx-pagespeed-announce, ccing mod-pagespeed-discuss and ngx-pagespeed-discuss
 * retag `latest-[beta|stable]` for both mod_pagespeed and ngx_pagespeed
-* update https://github.com/pagespeed/mod_pagespeed/issues/968 with a new source tarball link
+* update https://github.com/we-amp/mod_pagespeed/issues/968 with a new source tarball link

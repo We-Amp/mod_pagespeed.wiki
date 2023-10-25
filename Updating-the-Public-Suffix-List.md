@@ -1,4 +1,4 @@
-PageSpeed ships with a copy of the [Public Suffix List](https://publicsuffix.org/) (PSL) via its dependency on [domain registry provider](https://github.com/pagespeed/domain-registry-provider) (DRP).  DRP was written at Google, and isn't used for anything else, so we've taken it on.  When we build PageSpeed binaries we compile-in a cached copy of the PSL from the pinned version of DRP.  So to update the PSL that we use we need to:
+PageSpeed ships with a copy of the [Public Suffix List](https://publicsuffix.org/) (PSL) via its dependency on [domain registry provider](https://github.com/we-amp/domain-registry-provider) (DRP).  DRP was written at Google, and isn't used for anything else, so we've taken it on.  When we build PageSpeed binaries we compile-in a cached copy of the PSL from the pinned version of DRP.  So to update the PSL that we use we need to:
 
 1. update DRP to the latest PSL
 2. update PageSpeed's dependency to the latest DRP
@@ -19,7 +19,7 @@ Scan through the diff to make sure it looks reasonable.
 
 Then edit `domain-registry-provider/src/third_party/effective_tld_names/README.drp` to update the downloaded date to today.
 
-Then commit, push to github, and get your change reviewed.  For example, here's the PR from the last time I did this: [domain-registry-provider#6](https://github.com/pagespeed/domain-registry-provider/pull/6).
+Then commit, push to github, and get your change reviewed.  For example, here's the PR from the last time I did this: [domain-registry-provider#6](https://github.com/we-amp/domain-registry-provider/pull/6).
 
 ## Updating PSOL's DRP dependency
 

@@ -35,7 +35,7 @@ If we can cache HTML within PageSpeed, we shield the backend, and we still have 
 
 Note that this case covers both single server and “pagespeed as a service” use cases - e.g., a CDN offering PageSpeed optimization at the edge (PageSpeed Service, EdgeCast, etc). 
 
-However, now that the HTML is cached by PageSpeed, (B) we also need a way to invalidate it on a per resource basis (aka, [Purge API](https://github.com/pagespeed/mod_pagespeed/wiki/Design-Doc:-Cache-Purge-API)) - - we can’t rely on just TTL’s. Example:
+However, now that the HTML is cached by PageSpeed, (B) we also need a way to invalidate it on a per resource basis (aka, [Purge API](https://github.com/we-amp/mod_pagespeed/wiki/Design-Doc:-Cache-Purge-API)) - - we can’t rely on just TTL’s. Example:
 
     PURGE /article.html
     Host: domain.com
@@ -114,5 +114,5 @@ This last case is the most complicated and involved. It would require a lot of h
 
 ## References
 
-* [HTML Caching in PageSpeed](https://github.com/pagespeed/mod_pagespeed/wiki/Design-Doc:-HTML-Caching-in-PageSpeed)
-* [HTML Caching in PageSpeed (Plan)](https://github.com/pagespeed/mod_pagespeed/wiki/Design-Doc:-HTML-Caching-in-PageSpeed-(Plan)])
+* [HTML Caching in PageSpeed](https://github.com/we-amp/mod_pagespeed/wiki/Design-Doc:-HTML-Caching-in-PageSpeed)
+* [HTML Caching in PageSpeed (Plan)](https://github.com/we-amp/mod_pagespeed/wiki/Design-Doc:-HTML-Caching-in-PageSpeed-(Plan)])

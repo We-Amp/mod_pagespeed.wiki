@@ -1,8 +1,8 @@
 Want to make code changes to PageSpeed?  Interested in how it works internally?  A good first step is to subscribe to [pagespeed-dev](https://groups.google.com/forum/#!forum/pagespeed-dev).  This is a place to ask technical questions about how PageSpeed works, follow development discussions, and propose changes you'd like to make.
 
-To get set up to develop code, see [Development](https://github.com/pagespeed/mod_pagespeed/wiki/Development).
+To get set up to develop code, see [Development](https://github.com/we-amp/mod_pagespeed/wiki/Development).
 
-If you have something that's been bothering you, go ahead and try fixing it.  If you'd like to help out and are wondering what's urgent, either pick something from the top of our [priorities list](https://github.com/pagespeed/mod_pagespeed/wiki/Work-Prioritization) or post to [pagespeed-dev](https://groups.google.com/forum/#!forum/pagespeed-dev) and describe the sort of thing you'd like to work on.
+If you have something that's been bothering you, go ahead and try fixing it.  If you'd like to help out and are wondering what's urgent, either pick something from the top of our [priorities list](https://github.com/we-amp/mod_pagespeed/wiki/Work-Prioritization) or post to [pagespeed-dev](https://groups.google.com/forum/#!forum/pagespeed-dev) and describe the sort of thing you'd like to work on.
 
 When writing code, we follow the [Google C++ style guide](https://google.github.io/styleguide/cppguide.html).  (The [linter](https://github.com/google/styleguide/tree/gh-pages/cpplint) might be helpful.) If this is your first change and that seems overwhelming, don't worry about it!  We can clean up style issues when we get to reviewing the change.  Run the tests as you go to make sure you haven't broken things, and in general if you change functionality you should add a test that fails when runs without your change.
 

@@ -5,7 +5,7 @@ Megha Mohabey, 2012-11-28
 ## Objective
 
 * Make Html cacheable by removing the noncacheable parts specified by the publisher.
-* Work seamlessly with [Split html rewriter](https://github.com/pagespeed/mod_pagespeed/wiki/Design-Doc:-Split-HTML-Rewriter) and other rewriters.
+* Work seamlessly with [Split html rewriter](https://github.com/we-amp/mod_pagespeed/wiki/Design-Doc:-Split-HTML-Rewriter) and other rewriters.
 
 ## Background
 
